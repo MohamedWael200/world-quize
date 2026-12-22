@@ -1,0 +1,7909 @@
+[
+  {
+    "iso": "ZWE",
+    "name_ar": "زيمبابوي",
+    "name_en": "Zimbabwe",
+    "alt_names": [
+      "زيمبابوي",
+      "جمهورية زيمبابوي",
+      "Zimbabwe",
+      "Republic of Zimbabwe",
+      "ZW"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Eastern Africa",
+    "capital": "Harare",
+    "neighbours": [
+      "BWA",
+      "MOZ",
+      "ZAF",
+      "ZMB"
+    ],
+    "lat": -20,
+    "lng": 30,
+    "area": 390757,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Eastern Africa.",
+      "عاصمتها هي مدينة Harare.",
+      "تحدها براً 4 دول مجاورة."
+    ],
+    "fact": "عاصمتها Harare."
+  },
+  {
+    "iso": "ZMB",
+    "name_ar": "زامبيا",
+    "name_en": "Zambia",
+    "alt_names": [
+      "زامبيا",
+      "جمهورية زامبيا",
+      "Zambia",
+      "Republic of Zambia",
+      "ZM"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Eastern Africa",
+    "capital": "Lusaka",
+    "neighbours": [
+      "AGO",
+      "BWA",
+      "COD",
+      "MWI",
+      "MOZ",
+      "NAM",
+      "TZA",
+      "ZWE"
+    ],
+    "lat": -15,
+    "lng": 30,
+    "area": 752612,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Eastern Africa.",
+      "عاصمتها هي مدينة Lusaka.",
+      "تحدها براً 8 دول مجاورة."
+    ],
+    "fact": "عاصمتها Lusaka."
+  },
+  {
+    "iso": "YEM",
+    "name_ar": "اليمن",
+    "name_en": "Yemen",
+    "alt_names": [
+      "اليمن",
+      "الجمهورية اليمنية",
+      "Yemen",
+      "Republic of Yemen",
+      "YE",
+      "Yemeni Republic",
+      "al-Jumhūriyyah al-Yamaniyyah"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Western Asia",
+    "capital": "Sana'a",
+    "neighbours": [
+      "OMN",
+      "SAU"
+    ],
+    "lat": 15,
+    "lng": 48,
+    "area": 527968,
+    "difficulty": "easy",
+    "is_arab_world": true,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Asia.",
+      "عاصمتها هي مدينة Sana'a.",
+      "تحدها براً 2 دول مجاورة."
+    ],
+    "fact": "عاصمتها Sana'a."
+  },
+  {
+    "iso": "VNM",
+    "name_ar": "فيتنام",
+    "name_en": "Vietnam",
+    "alt_names": [
+      "فيتنام",
+      "جمهورية فيتنام الاشتراكية",
+      "Vietnam",
+      "Socialist Republic of Vietnam",
+      "VN",
+      "Cộng hòa Xã hội chủ nghĩa Việt Nam",
+      "Viet Nam"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "South-Eastern Asia",
+    "capital": "Hanoi",
+    "neighbours": [
+      "KHM",
+      "CHN",
+      "LAO"
+    ],
+    "lat": 16.16666666,
+    "lng": 107.83333333,
+    "area": 331212,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم South-Eastern Asia.",
+      "عاصمتها هي مدينة Hanoi.",
+      "تحدها براً 3 دول مجاورة."
+    ],
+    "fact": "عاصمتها Hanoi."
+  },
+  {
+    "iso": "VEN",
+    "name_ar": "فنزويلا",
+    "name_en": "Venezuela",
+    "alt_names": [
+      "فنزويلا",
+      "جمهورية فنزويلا البوليفارية",
+      "Venezuela",
+      "Bolivarian Republic of Venezuela",
+      "VE",
+      "Venezuela, Bolivarian Republic of",
+      "República Bolivariana de Venezuela"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "South America",
+    "capital": "Caracas",
+    "neighbours": [
+      "BRA",
+      "COL",
+      "GUY"
+    ],
+    "lat": 8,
+    "lng": -66,
+    "area": 916445,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم South America.",
+      "عاصمتها هي مدينة Caracas.",
+      "تحدها براً 3 دول مجاورة."
+    ],
+    "fact": "عاصمتها Caracas."
+  },
+  {
+    "iso": "VAT",
+    "name_ar": "مدينة الفاتيكان",
+    "name_en": "Vatican City",
+    "alt_names": [
+      "مدينة الفاتيكان",
+      "دولة مدينة الفاتيكان",
+      "Vatican City",
+      "Vatican City State",
+      "VA",
+      "Holy See (Vatican City State)",
+      "Vatican",
+      "Stato della Città del Vaticano"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Southern Europe",
+    "capital": "Vatican City",
+    "neighbours": [
+      "ITA"
+    ],
+    "lat": 41.9,
+    "lng": 12.45,
+    "area": 0.44,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Southern Europe.",
+      "عاصمتها هي مدينة Vatican City.",
+      "تحدها براً 1 دول مجاورة."
+    ],
+    "fact": "عاصمتها Vatican City."
+  },
+  {
+    "iso": "VUT",
+    "name_ar": "فانواتو",
+    "name_en": "Vanuatu",
+    "alt_names": [
+      "فانواتو",
+      "جمهورية فانواتو",
+      "Vanuatu",
+      "Republic of Vanuatu",
+      "VU",
+      "Ripablik blong Vanuatu",
+      "République de Vanuatu"
+    ],
+    "continent": "Oceania",
+    "continent_ar": "أوقيانوسيا",
+    "region": "Melanesia",
+    "capital": "Port Vila",
+    "neighbours": [],
+    "lat": -16,
+    "lng": 167,
+    "area": 12189,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوقيانوسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Melanesia.",
+      "عاصمتها هي مدينة Port Vila.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Port Vila."
+  },
+  {
+    "iso": "UZB",
+    "name_ar": "أوزباكستان",
+    "name_en": "Uzbekistan",
+    "alt_names": [
+      "أوزباكستان",
+      "جمهورية أوزباكستان",
+      "Uzbekistan",
+      "Republic of Uzbekistan",
+      "UZ",
+      "O‘zbekiston Respublikasi",
+      "Ўзбекистон Республикаси"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Central Asia",
+    "capital": "Tashkent",
+    "neighbours": [
+      "AFG",
+      "KAZ",
+      "KGZ",
+      "TJK",
+      "TKM"
+    ],
+    "lat": 41,
+    "lng": 64,
+    "area": 447400,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Central Asia.",
+      "عاصمتها هي مدينة Tashkent.",
+      "تحدها براً 5 دول مجاورة."
+    ],
+    "fact": "عاصمتها Tashkent."
+  },
+  {
+    "iso": "URY",
+    "name_ar": "الأوروغواي",
+    "name_en": "Uruguay",
+    "alt_names": [
+      "الأوروغواي",
+      "جمهورية الأوروغواي الشرقية",
+      "Uruguay",
+      "Oriental Republic of Uruguay",
+      "UY",
+      "República Oriental del Uruguay"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "South America",
+    "capital": "Montevideo",
+    "neighbours": [
+      "ARG",
+      "BRA"
+    ],
+    "lat": -33,
+    "lng": -56,
+    "area": 181034,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم South America.",
+      "عاصمتها هي مدينة Montevideo.",
+      "تحدها براً 2 دول مجاورة."
+    ],
+    "fact": "عاصمتها Montevideo."
+  },
+  {
+    "iso": "FSM",
+    "name_ar": "ميكرونيسيا",
+    "name_en": "Micronesia",
+    "alt_names": [
+      "ميكرونيسيا",
+      "ولايات ميكرونيسيا المتحدة",
+      "Micronesia",
+      "Federated States of Micronesia",
+      "FM",
+      "Micronesia, Federated States of"
+    ],
+    "continent": "Oceania",
+    "continent_ar": "أوقيانوسيا",
+    "region": "Micronesia",
+    "capital": "Palikir",
+    "neighbours": [],
+    "lat": 6.91666666,
+    "lng": 158.25,
+    "area": 702,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوقيانوسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Micronesia.",
+      "عاصمتها هي مدينة Palikir.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Palikir."
+  },
+  {
+    "iso": "MHL",
+    "name_ar": "جزر مارشال",
+    "name_en": "Marshall Islands",
+    "alt_names": [
+      "جزر مارشال",
+      "جمهورية جزر مارشال",
+      "Marshall Islands",
+      "Republic of the Marshall Islands",
+      "MH",
+      "Aolepān Aorōkin M̧ajeļ"
+    ],
+    "continent": "Oceania",
+    "continent_ar": "أوقيانوسيا",
+    "region": "Micronesia",
+    "capital": "Majuro",
+    "neighbours": [],
+    "lat": 9,
+    "lng": 168,
+    "area": 181,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوقيانوسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Micronesia.",
+      "عاصمتها هي مدينة Majuro.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Majuro."
+  },
+  {
+    "iso": "MNP",
+    "name_ar": "جزر ماريانا الشمالية",
+    "name_en": "Northern Mariana Islands",
+    "alt_names": [
+      "جزر ماريانا الشمالية",
+      "كومونولث جزر ماريانا الشمالية",
+      "Northern Mariana Islands",
+      "Commonwealth of the Northern Mariana Islands",
+      "MP",
+      "Sankattan Siha Na Islas Mariånas"
+    ],
+    "continent": "Oceania",
+    "continent_ar": "أوقيانوسيا",
+    "region": "Micronesia",
+    "capital": "Saipan",
+    "neighbours": [],
+    "lat": 15.2,
+    "lng": 145.75,
+    "area": 464,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوقيانوسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Micronesia.",
+      "عاصمتها هي مدينة Saipan.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Saipan."
+  },
+  {
+    "iso": "VIR",
+    "name_ar": "جزر العذراء الامريكية",
+    "name_en": "United States Virgin Islands",
+    "alt_names": [
+      "جزر العذراء الامريكية",
+      "United States Virgin Islands",
+      "Virgin Islands of the United States",
+      "VI",
+      "Virgin Islands, U.S."
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "Caribbean",
+    "capital": "Charlotte Amalie",
+    "neighbours": [],
+    "lat": 18.35,
+    "lng": -64.933333,
+    "area": 347,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Caribbean.",
+      "عاصمتها هي مدينة Charlotte Amalie.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Charlotte Amalie."
+  },
+  {
+    "iso": "GUM",
+    "name_ar": "غوام",
+    "name_en": "Guam",
+    "alt_names": [
+      "غوام",
+      "Guam",
+      "GU",
+      "Guåhån"
+    ],
+    "continent": "Oceania",
+    "continent_ar": "أوقيانوسيا",
+    "region": "Micronesia",
+    "capital": "Hagåtña",
+    "neighbours": [],
+    "lat": 13.46666666,
+    "lng": 144.78333333,
+    "area": 549,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوقيانوسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Micronesia.",
+      "عاصمتها هي مدينة Hagåtña.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Hagåtña."
+  },
+  {
+    "iso": "ASM",
+    "name_ar": "ساموا الأمريكية",
+    "name_en": "American Samoa",
+    "alt_names": [
+      "ساموا الأمريكية",
+      "American Samoa",
+      "AS",
+      "Amerika Sāmoa",
+      "Amelika Sāmoa",
+      "Sāmoa Amelika"
+    ],
+    "continent": "Oceania",
+    "continent_ar": "أوقيانوسيا",
+    "region": "Polynesia",
+    "capital": "Pago Pago",
+    "neighbours": [],
+    "lat": -14.33333333,
+    "lng": -170,
+    "area": 199,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوقيانوسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Polynesia.",
+      "عاصمتها هي مدينة Pago Pago.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Pago Pago."
+  },
+  {
+    "iso": "PRI",
+    "name_ar": "بويرتوريكو",
+    "name_en": "Puerto Rico",
+    "alt_names": [
+      "بويرتوريكو",
+      "كومنولث بويرتوريكو",
+      "Puerto Rico",
+      "Commonwealth of Puerto Rico",
+      "PR",
+      "Estado Libre Asociado de Puerto Rico"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "Caribbean",
+    "capital": "San Juan",
+    "neighbours": [],
+    "lat": 18.25,
+    "lng": -66.5,
+    "area": 8870,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Caribbean.",
+      "عاصمتها هي مدينة San Juan.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها San Juan."
+  },
+  {
+    "iso": "USA",
+    "name_ar": "الولايات المتحدة",
+    "name_en": "United States",
+    "alt_names": [
+      "الولايات المتحدة",
+      "الولايات المتحدة الامريكية",
+      "United States",
+      "United States of America",
+      "US",
+      "USA"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "North America",
+    "capital": "Washington D.C.",
+    "neighbours": [
+      "CAN",
+      "MEX"
+    ],
+    "lat": 38,
+    "lng": -97,
+    "area": 9372610,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم North America.",
+      "عاصمتها هي مدينة Washington D.C..",
+      "تحدها براً 2 دول مجاورة."
+    ],
+    "fact": "عاصمتها Washington D.C.."
+  },
+  {
+    "iso": "SGS",
+    "name_ar": "جورجيا الجنوبية",
+    "name_en": "South Georgia",
+    "alt_names": [
+      "جورجيا الجنوبية",
+      "جورجيا الجنوبية وجزر ساندوتش الجنوبية",
+      "South Georgia",
+      "South Georgia and the South Sandwich Islands",
+      "GS"
+    ],
+    "continent": "Antarctic",
+    "continent_ar": "Antarctic",
+    "region": "",
+    "capital": "King Edward Point",
+    "neighbours": [],
+    "lat": -54.5,
+    "lng": -37,
+    "area": 3903,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Antarctic.",
+      "عاصمتها هي مدينة King Edward Point.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها King Edward Point."
+  },
+  {
+    "iso": "IOT",
+    "name_ar": "إقليم المحيط الهندي البريطاني",
+    "name_en": "British Indian Ocean Territory",
+    "alt_names": [
+      "إقليم المحيط الهندي البريطاني",
+      "British Indian Ocean Territory",
+      "IO"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Eastern Africa",
+    "capital": "Diego Garcia",
+    "neighbours": [],
+    "lat": -6,
+    "lng": 71.5,
+    "area": 60,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Eastern Africa.",
+      "عاصمتها هي مدينة Diego Garcia.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Diego Garcia."
+  },
+  {
+    "iso": "SHN",
+    "name_ar": "سانت هيلينا وأسينشين وتريستان دا كونا",
+    "name_en": "Saint Helena, Ascension and Tristan da Cunha",
+    "alt_names": [
+      "سانت هيلينا وأسينشين وتريستان دا كونا",
+      "Saint Helena, Ascension and Tristan da Cunha",
+      "Saint Helena",
+      "St. Helena, Ascension and Tristan da Cunha"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Western Africa",
+    "capital": "Jamestown",
+    "neighbours": [],
+    "lat": -15.95,
+    "lng": -5.72,
+    "area": 394,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Africa.",
+      "عاصمتها هي مدينة Jamestown.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Jamestown."
+  },
+  {
+    "iso": "PCN",
+    "name_ar": "جزر بيتكيرن",
+    "name_en": "Pitcairn Islands",
+    "alt_names": [
+      "جزر بيتكيرن",
+      "Pitcairn Islands",
+      "Pitcairn Group of Islands",
+      "PN",
+      "Pitcairn",
+      "Pitcairn Henderson Ducie and Oeno Islands"
+    ],
+    "continent": "Oceania",
+    "continent_ar": "أوقيانوسيا",
+    "region": "Polynesia",
+    "capital": "Adamstown",
+    "neighbours": [],
+    "lat": -25.06666666,
+    "lng": -130.1,
+    "area": 47,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوقيانوسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Polynesia.",
+      "عاصمتها هي مدينة Adamstown.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Adamstown."
+  },
+  {
+    "iso": "AIA",
+    "name_ar": "أنغويلا",
+    "name_en": "Anguilla",
+    "alt_names": [
+      "أنغويلا",
+      "Anguilla",
+      "AI"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "Caribbean",
+    "capital": "The Valley",
+    "neighbours": [],
+    "lat": 18.25,
+    "lng": -63.16666666,
+    "area": 91,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Caribbean.",
+      "عاصمتها هي مدينة The Valley.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها The Valley."
+  },
+  {
+    "iso": "FLK",
+    "name_ar": "جزر فوكلاند",
+    "name_en": "Falkland Islands",
+    "alt_names": [
+      "جزر فوكلاند",
+      "Falkland Islands",
+      "FK",
+      "Islas Malvinas",
+      "Falkland Islands (Malvinas)"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "South America",
+    "capital": "Stanley",
+    "neighbours": [],
+    "lat": -51.75,
+    "lng": -59,
+    "area": 12173,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم South America.",
+      "عاصمتها هي مدينة Stanley.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Stanley."
+  },
+  {
+    "iso": "CYM",
+    "name_ar": "جزر كايمان",
+    "name_en": "Cayman Islands",
+    "alt_names": [
+      "جزر كايمان",
+      "Cayman Islands",
+      "KY"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "Caribbean",
+    "capital": "George Town",
+    "neighbours": [],
+    "lat": 19.5,
+    "lng": -80.5,
+    "area": 264,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Caribbean.",
+      "عاصمتها هي مدينة George Town.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها George Town."
+  },
+  {
+    "iso": "BMU",
+    "name_ar": "برمودا",
+    "name_en": "Bermuda",
+    "alt_names": [
+      "برمودا",
+      "Bermuda",
+      "BM",
+      "The Islands of Bermuda",
+      "The Bermudas",
+      "Somers Isles"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "North America",
+    "capital": "Hamilton",
+    "neighbours": [],
+    "lat": 32.33333333,
+    "lng": -64.75,
+    "area": 54,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم North America.",
+      "عاصمتها هي مدينة Hamilton.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Hamilton."
+  },
+  {
+    "iso": "VGB",
+    "name_ar": "جزر العذراء",
+    "name_en": "British Virgin Islands",
+    "alt_names": [
+      "جزر العذراء",
+      "جزر العذراء البريطانية",
+      "British Virgin Islands",
+      "Virgin Islands",
+      "VG",
+      "Virgin Islands, British"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "Caribbean",
+    "capital": "Road Town",
+    "neighbours": [],
+    "lat": 18.431383,
+    "lng": -64.62305,
+    "area": 151,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Caribbean.",
+      "عاصمتها هي مدينة Road Town.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Road Town."
+  },
+  {
+    "iso": "TCA",
+    "name_ar": "جزر توركس وكايكوس",
+    "name_en": "Turks and Caicos Islands",
+    "alt_names": [
+      "جزر توركس وكايكوس",
+      "Turks and Caicos Islands",
+      "TC"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "Caribbean",
+    "capital": "Cockburn Town",
+    "neighbours": [],
+    "lat": 21.75,
+    "lng": -71.58333333,
+    "area": 948,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Caribbean.",
+      "عاصمتها هي مدينة Cockburn Town.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Cockburn Town."
+  },
+  {
+    "iso": "MSR",
+    "name_ar": "مونتسرات",
+    "name_en": "Montserrat",
+    "alt_names": [
+      "مونتسرات",
+      "Montserrat",
+      "MS"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "Caribbean",
+    "capital": "Plymouth",
+    "neighbours": [],
+    "lat": 16.75,
+    "lng": -62.2,
+    "area": 102,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Caribbean.",
+      "عاصمتها هي مدينة Plymouth.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Plymouth."
+  },
+  {
+    "iso": "JEY",
+    "name_ar": "جيرزي",
+    "name_en": "Jersey",
+    "alt_names": [
+      "جيرزي",
+      "Jersey",
+      "Bailiwick of Jersey",
+      "JE",
+      "Bailliage de Jersey",
+      "Bailliage dé Jèrri"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Northern Europe",
+    "capital": "Saint Helier",
+    "neighbours": [],
+    "lat": 49.25,
+    "lng": -2.16666666,
+    "area": 116,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Northern Europe.",
+      "عاصمتها هي مدينة Saint Helier.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Saint Helier."
+  },
+  {
+    "iso": "GGY",
+    "name_ar": "غيرنزي",
+    "name_en": "Guernsey",
+    "alt_names": [
+      "غيرنزي",
+      "Guernsey",
+      "Bailiwick of Guernsey",
+      "GG",
+      "Bailliage de Guernesey"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Northern Europe",
+    "capital": "St. Peter Port",
+    "neighbours": [],
+    "lat": 49.46666666,
+    "lng": -2.58333333,
+    "area": 78,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Northern Europe.",
+      "عاصمتها هي مدينة St. Peter Port.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها St. Peter Port."
+  },
+  {
+    "iso": "IMN",
+    "name_ar": "جزيرة مان",
+    "name_en": "Isle of Man",
+    "alt_names": [
+      "جزيرة مان",
+      "Isle of Man",
+      "IM",
+      "Ellan Vannin",
+      "Mann",
+      "Mannin"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Northern Europe",
+    "capital": "Douglas",
+    "neighbours": [],
+    "lat": 54.25,
+    "lng": -4.5,
+    "area": 572,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Northern Europe.",
+      "عاصمتها هي مدينة Douglas.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Douglas."
+  },
+  {
+    "iso": "GBR",
+    "name_ar": "المملكة المتحدة",
+    "name_en": "United Kingdom",
+    "alt_names": [
+      "المملكة المتحدة",
+      "المملكة المتحدة لبريطانيا العظمى وايرلندا الشمالية",
+      "United Kingdom",
+      "United Kingdom of Great Britain and Northern Ireland",
+      "GB",
+      "UK",
+      "Great Britain"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Northern Europe",
+    "capital": "London",
+    "neighbours": [
+      "IRL"
+    ],
+    "lat": 54,
+    "lng": -2,
+    "area": 242900,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Northern Europe.",
+      "عاصمتها هي مدينة London.",
+      "تحدها براً 1 دول مجاورة."
+    ],
+    "fact": "عاصمتها London."
+  },
+  {
+    "iso": "ARE",
+    "name_ar": "الإمارات",
+    "name_en": "United Arab Emirates",
+    "alt_names": [
+      "الإمارات",
+      "الإمارات العربية المتحدة",
+      "United Arab Emirates",
+      "AE",
+      "UAE",
+      "Emirates"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Western Asia",
+    "capital": "Abu Dhabi",
+    "neighbours": [
+      "OMN",
+      "SAU"
+    ],
+    "lat": 24,
+    "lng": 54,
+    "area": 83600,
+    "difficulty": "easy",
+    "is_arab_world": true,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Asia.",
+      "عاصمتها هي مدينة Abu Dhabi.",
+      "تحدها براً 2 دول مجاورة."
+    ],
+    "fact": "عاصمتها Abu Dhabi."
+  },
+  {
+    "iso": "UKR",
+    "name_ar": "أوكرانيا",
+    "name_en": "Ukraine",
+    "alt_names": [
+      "أوكرانيا",
+      "Ukraine",
+      "UA",
+      "Ukrayina"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Eastern Europe",
+    "capital": "Kyiv",
+    "neighbours": [
+      "BLR",
+      "HUN",
+      "MDA",
+      "POL",
+      "ROU",
+      "RUS",
+      "SVK"
+    ],
+    "lat": 49,
+    "lng": 32,
+    "area": 603500,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Eastern Europe.",
+      "عاصمتها هي مدينة Kyiv.",
+      "تحدها براً 7 دول مجاورة."
+    ],
+    "fact": "عاصمتها Kyiv."
+  },
+  {
+    "iso": "UGA",
+    "name_ar": "أوغندا",
+    "name_en": "Uganda",
+    "alt_names": [
+      "أوغندا",
+      "جمهورية أوغندا",
+      "Uganda",
+      "Republic of Uganda",
+      "UG",
+      "Jamhuri ya Uganda"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Eastern Africa",
+    "capital": "Kampala",
+    "neighbours": [
+      "COD",
+      "KEN",
+      "RWA",
+      "SSD",
+      "TZA"
+    ],
+    "lat": 1,
+    "lng": 32,
+    "area": 241550,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Eastern Africa.",
+      "عاصمتها هي مدينة Kampala.",
+      "تحدها براً 5 دول مجاورة."
+    ],
+    "fact": "عاصمتها Kampala."
+  },
+  {
+    "iso": "TKM",
+    "name_ar": "تركمانستان",
+    "name_en": "Turkmenistan",
+    "alt_names": [
+      "تركمانستان",
+      "Turkmenistan",
+      "TM"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Central Asia",
+    "capital": "Ashgabat",
+    "neighbours": [
+      "AFG",
+      "IRN",
+      "KAZ",
+      "UZB"
+    ],
+    "lat": 40,
+    "lng": 60,
+    "area": 488100,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Central Asia.",
+      "عاصمتها هي مدينة Ashgabat.",
+      "تحدها براً 4 دول مجاورة."
+    ],
+    "fact": "عاصمتها Ashgabat."
+  },
+  {
+    "iso": "TUR",
+    "name_ar": "تركيا",
+    "name_en": "Türkiye",
+    "alt_names": [
+      "تركيا",
+      "الجمهورية التركية",
+      "Türkiye",
+      "Republic of Türkiye",
+      "TR",
+      "Turkiye",
+      "Republic of Turkey",
+      "Türkiye Cumhuriyeti"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Western Asia",
+    "capital": "Ankara",
+    "neighbours": [
+      "ARM",
+      "AZE",
+      "BGR",
+      "GEO",
+      "GRC",
+      "IRN",
+      "IRQ",
+      "SYR"
+    ],
+    "lat": 39,
+    "lng": 35,
+    "area": 783562,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Asia.",
+      "عاصمتها هي مدينة Ankara.",
+      "تحدها براً 8 دول مجاورة."
+    ],
+    "fact": "عاصمتها Ankara."
+  },
+  {
+    "iso": "TUN",
+    "name_ar": "تونس",
+    "name_en": "Tunisia",
+    "alt_names": [
+      "تونس",
+      "الجمهورية التونسية",
+      "Tunisia",
+      "Tunisian Republic",
+      "TN",
+      "Republic of Tunisia",
+      "al-Jumhūriyyah at-Tūnisiyyah"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Northern Africa",
+    "capital": "Tunis",
+    "neighbours": [
+      "DZA",
+      "LBY"
+    ],
+    "lat": 34,
+    "lng": 9,
+    "area": 163610,
+    "difficulty": "easy",
+    "is_arab_world": true,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Northern Africa.",
+      "عاصمتها هي مدينة Tunis.",
+      "تحدها براً 2 دول مجاورة."
+    ],
+    "fact": "عاصمتها Tunis."
+  },
+  {
+    "iso": "TTO",
+    "name_ar": "ترينيداد وتوباغو",
+    "name_en": "Trinidad and Tobago",
+    "alt_names": [
+      "ترينيداد وتوباغو",
+      "جمهورية ترينيداد وتوباغو",
+      "Trinidad and Tobago",
+      "Republic of Trinidad and Tobago",
+      "TT"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "Caribbean",
+    "capital": "Port of Spain",
+    "neighbours": [],
+    "lat": 11,
+    "lng": -61,
+    "area": 5130,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Caribbean.",
+      "عاصمتها هي مدينة Port of Spain.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Port of Spain."
+  },
+  {
+    "iso": "TON",
+    "name_ar": "تونغا",
+    "name_en": "Tonga",
+    "alt_names": [
+      "تونغا",
+      "مملكة تونغا",
+      "Tonga",
+      "Kingdom of Tonga",
+      "TO"
+    ],
+    "continent": "Oceania",
+    "continent_ar": "أوقيانوسيا",
+    "region": "Polynesia",
+    "capital": "Nuku'alofa",
+    "neighbours": [],
+    "lat": -20,
+    "lng": -175,
+    "area": 747,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوقيانوسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Polynesia.",
+      "عاصمتها هي مدينة Nuku'alofa.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Nuku'alofa."
+  },
+  {
+    "iso": "TGO",
+    "name_ar": "توغو",
+    "name_en": "Togo",
+    "alt_names": [
+      "توغو",
+      "جمهورية توغو",
+      "Togo",
+      "Togolese Republic",
+      "TG",
+      "Togolese",
+      "République Togolaise"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Western Africa",
+    "capital": "Lomé",
+    "neighbours": [
+      "BEN",
+      "BFA",
+      "GHA"
+    ],
+    "lat": 8,
+    "lng": 1.16666666,
+    "area": 56785,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Africa.",
+      "عاصمتها هي مدينة Lomé.",
+      "تحدها براً 3 دول مجاورة."
+    ],
+    "fact": "عاصمتها Lomé."
+  },
+  {
+    "iso": "TLS",
+    "name_ar": "تيمور الشرقية",
+    "name_en": "Timor-Leste",
+    "alt_names": [
+      "تيمور الشرقية",
+      "جمهورية تيمور الشرقية الديمقراطية",
+      "Timor-Leste",
+      "Democratic Republic of Timor-Leste",
+      "TL",
+      "East Timor",
+      "Timor",
+      "República Democrática de Timor-Leste",
+      "Repúblika Demokrátika Timór-Leste",
+      "Timór Lorosa'e",
+      "Timor Lorosae"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "South-Eastern Asia",
+    "capital": "Dili",
+    "neighbours": [
+      "IDN"
+    ],
+    "lat": -8.83333333,
+    "lng": 125.91666666,
+    "area": 14874,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم South-Eastern Asia.",
+      "عاصمتها هي مدينة Dili.",
+      "تحدها براً 1 دول مجاورة."
+    ],
+    "fact": "عاصمتها Dili."
+  },
+  {
+    "iso": "THA",
+    "name_ar": "تايلند",
+    "name_en": "Thailand",
+    "alt_names": [
+      "تايلند",
+      "مملكة تايلند",
+      "Thailand",
+      "Kingdom of Thailand",
+      "TH",
+      "Prathet",
+      "Thai",
+      "ราชอาณาจักรไทย",
+      "Ratcha Anachak Thai"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "South-Eastern Asia",
+    "capital": "Bangkok",
+    "neighbours": [
+      "MMR",
+      "KHM",
+      "LAO",
+      "MYS"
+    ],
+    "lat": 15,
+    "lng": 100,
+    "area": 513120,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم South-Eastern Asia.",
+      "عاصمتها هي مدينة Bangkok.",
+      "تحدها براً 4 دول مجاورة."
+    ],
+    "fact": "عاصمتها Bangkok."
+  },
+  {
+    "iso": "TZA",
+    "name_ar": "تنزانيا",
+    "name_en": "Tanzania",
+    "alt_names": [
+      "تنزانيا",
+      "جمهورية تنزانيا الاتحادية",
+      "Tanzania",
+      "United Republic of Tanzania",
+      "TZ",
+      "Tanzania, United Republic of",
+      "Jamhuri ya Muungano wa Tanzania"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Eastern Africa",
+    "capital": "Dodoma",
+    "neighbours": [
+      "BDI",
+      "COD",
+      "KEN",
+      "MWI",
+      "MOZ",
+      "RWA",
+      "UGA",
+      "ZMB"
+    ],
+    "lat": -6,
+    "lng": 35,
+    "area": 945087,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Eastern Africa.",
+      "عاصمتها هي مدينة Dodoma.",
+      "تحدها براً 8 دول مجاورة."
+    ],
+    "fact": "عاصمتها Dodoma."
+  },
+  {
+    "iso": "TJK",
+    "name_ar": "طاجيكستان",
+    "name_en": "Tajikistan",
+    "alt_names": [
+      "طاجيكستان",
+      "جمهورية طاجيكستان",
+      "Tajikistan",
+      "Republic of Tajikistan",
+      "TJ",
+      "Toçikiston",
+      "Ҷумҳурии Тоҷикистон",
+      "Çumhuriyi Toçikiston"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Central Asia",
+    "capital": "Dushanbe",
+    "neighbours": [
+      "AFG",
+      "CHN",
+      "KGZ",
+      "UZB"
+    ],
+    "lat": 39,
+    "lng": 71,
+    "area": 143100,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Central Asia.",
+      "عاصمتها هي مدينة Dushanbe.",
+      "تحدها براً 4 دول مجاورة."
+    ],
+    "fact": "عاصمتها Dushanbe."
+  },
+  {
+    "iso": "TWN",
+    "name_ar": "تايوان",
+    "name_en": "Taiwan",
+    "alt_names": [
+      "تايوان",
+      "جمهورية الصين (تايوان)",
+      "Taiwan",
+      "Republic of China (Taiwan)",
+      "TW",
+      "Táiwān",
+      "Republic of China",
+      "中華民國",
+      "Zhōnghuá Mínguó",
+      "Chinese Taipei"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Eastern Asia",
+    "capital": "Taipei",
+    "neighbours": [],
+    "lat": 23.5,
+    "lng": 121,
+    "area": 36193,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Eastern Asia.",
+      "عاصمتها هي مدينة Taipei.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Taipei."
+  },
+  {
+    "iso": "SYR",
+    "name_ar": "سوريا",
+    "name_en": "Syria",
+    "alt_names": [
+      "سوريا",
+      "الجمهورية العربية السورية",
+      "Syria",
+      "Syrian Arab Republic",
+      "SY",
+      "Al-Jumhūrīyah Al-ʻArabīyah As-Sūrīyah"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Western Asia",
+    "capital": "Damascus",
+    "neighbours": [
+      "IRQ",
+      "ISR",
+      "JOR",
+      "LBN",
+      "TUR"
+    ],
+    "lat": 35,
+    "lng": 38,
+    "area": 185180,
+    "difficulty": "easy",
+    "is_arab_world": true,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Asia.",
+      "عاصمتها هي مدينة Damascus.",
+      "تحدها براً 5 دول مجاورة."
+    ],
+    "fact": "عاصمتها Damascus."
+  },
+  {
+    "iso": "CHE",
+    "name_ar": "سويسرا",
+    "name_en": "Switzerland",
+    "alt_names": [
+      "سويسرا",
+      "الاتحاد السويسري",
+      "Switzerland",
+      "Swiss Confederation",
+      "CH",
+      "Schweiz",
+      "Suisse",
+      "Svizzera",
+      "Svizra"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Western Europe",
+    "capital": "Bern",
+    "neighbours": [
+      "AUT",
+      "FRA",
+      "ITA",
+      "LIE",
+      "DEU"
+    ],
+    "lat": 47,
+    "lng": 8,
+    "area": 41284,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Europe.",
+      "عاصمتها هي مدينة Bern.",
+      "تحدها براً 5 دول مجاورة."
+    ],
+    "fact": "عاصمتها Bern."
+  },
+  {
+    "iso": "SWE",
+    "name_ar": "السويد",
+    "name_en": "Sweden",
+    "alt_names": [
+      "السويد",
+      "مملكة السويد",
+      "Sweden",
+      "Kingdom of Sweden",
+      "SE",
+      "Konungariket Sverige"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Northern Europe",
+    "capital": "Stockholm",
+    "neighbours": [
+      "FIN",
+      "NOR"
+    ],
+    "lat": 62,
+    "lng": 15,
+    "area": 450295,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Northern Europe.",
+      "عاصمتها هي مدينة Stockholm.",
+      "تحدها براً 2 دول مجاورة."
+    ],
+    "fact": "عاصمتها Stockholm."
+  },
+  {
+    "iso": "SWZ",
+    "name_ar": "إسواتيني",
+    "name_en": "Eswatini",
+    "alt_names": [
+      "إسواتيني",
+      "مملكة إسواتيني",
+      "Eswatini",
+      "Kingdom of Eswatini",
+      "SZ",
+      "Swaziland",
+      "weSwatini",
+      "Swatini",
+      "Ngwane",
+      "Umbuso weSwatini"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Southern Africa",
+    "capital": "Lobamba",
+    "neighbours": [
+      "MOZ",
+      "ZAF"
+    ],
+    "lat": -26.5,
+    "lng": 31.5,
+    "area": 17364,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Southern Africa.",
+      "عاصمتها هي مدينة Lobamba.",
+      "تحدها براً 2 دول مجاورة."
+    ],
+    "fact": "عاصمتها Lobamba."
+  },
+  {
+    "iso": "SUR",
+    "name_ar": "سورينام",
+    "name_en": "Suriname",
+    "alt_names": [
+      "سورينام",
+      "جمهورية سورينام",
+      "Suriname",
+      "Republic of Suriname",
+      "SR",
+      "Sarnam",
+      "Sranangron",
+      "Republiek Suriname"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "South America",
+    "capital": "Paramaribo",
+    "neighbours": [
+      "BRA",
+      "GUF",
+      "GUY"
+    ],
+    "lat": 4,
+    "lng": -56,
+    "area": 163820,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم South America.",
+      "عاصمتها هي مدينة Paramaribo.",
+      "تحدها براً 3 دول مجاورة."
+    ],
+    "fact": "عاصمتها Paramaribo."
+  },
+  {
+    "iso": "SSD",
+    "name_ar": "جنوب السودان",
+    "name_en": "South Sudan",
+    "alt_names": [
+      "جنوب السودان",
+      "جمهورية جنوب السودان",
+      "South Sudan",
+      "Republic of South Sudan",
+      "SS"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Middle Africa",
+    "capital": "Juba",
+    "neighbours": [
+      "CAF",
+      "COD",
+      "ETH",
+      "KEN",
+      "SDN",
+      "UGA"
+    ],
+    "lat": 7,
+    "lng": 30,
+    "area": 619745,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Middle Africa.",
+      "عاصمتها هي مدينة Juba.",
+      "تحدها براً 6 دول مجاورة."
+    ],
+    "fact": "عاصمتها Juba."
+  },
+  {
+    "iso": "SDN",
+    "name_ar": "السودان",
+    "name_en": "Sudan",
+    "alt_names": [
+      "السودان",
+      "جمهورية السودان",
+      "Sudan",
+      "Republic of the Sudan",
+      "SD",
+      "Jumhūrīyat as-Sūdān"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Northern Africa",
+    "capital": "Khartoum",
+    "neighbours": [
+      "CAF",
+      "TCD",
+      "EGY",
+      "ERI",
+      "ETH",
+      "LBY",
+      "SSD"
+    ],
+    "lat": 15,
+    "lng": 30,
+    "area": 1886068,
+    "difficulty": "easy",
+    "is_arab_world": true,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Northern Africa.",
+      "عاصمتها هي مدينة Khartoum.",
+      "تحدها براً 7 دول مجاورة."
+    ],
+    "fact": "عاصمتها Khartoum."
+  },
+  {
+    "iso": "LKA",
+    "name_ar": "سريلانكا",
+    "name_en": "Sri Lanka",
+    "alt_names": [
+      "سريلانكا",
+      "جمهورية سريلانكا الديمقراطية الشعبية",
+      "Sri Lanka",
+      "Democratic Socialist Republic of Sri Lanka",
+      "LK",
+      "ilaṅkai"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Southern Asia",
+    "capital": "Colombo",
+    "neighbours": [],
+    "lat": 7,
+    "lng": 81,
+    "area": 65610,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Southern Asia.",
+      "عاصمتها هي مدينة Colombo.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Colombo."
+  },
+  {
+    "iso": "ESP",
+    "name_ar": "إسبانيا",
+    "name_en": "Spain",
+    "alt_names": [
+      "إسبانيا",
+      "مملكة إسبانيا",
+      "Spain",
+      "Kingdom of Spain",
+      "ES",
+      "Reino de España"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Southern Europe",
+    "capital": "Madrid",
+    "neighbours": [
+      "AND",
+      "FRA",
+      "GIB",
+      "PRT",
+      "MAR"
+    ],
+    "lat": 40,
+    "lng": -4,
+    "area": 505992,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Southern Europe.",
+      "عاصمتها هي مدينة Madrid.",
+      "تحدها براً 5 دول مجاورة."
+    ],
+    "fact": "عاصمتها Madrid."
+  },
+  {
+    "iso": "KOR",
+    "name_ar": "كوريا الجنوبية",
+    "name_en": "South Korea",
+    "alt_names": [
+      "كوريا الجنوبية",
+      "جمهورية كوريا",
+      "South Korea",
+      "Republic of Korea",
+      "KR",
+      "Korea, Republic of",
+      "남한",
+      "남조선"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Eastern Asia",
+    "capital": "Seoul",
+    "neighbours": [
+      "PRK"
+    ],
+    "lat": 37,
+    "lng": 127.5,
+    "area": 100210,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Eastern Asia.",
+      "عاصمتها هي مدينة Seoul.",
+      "تحدها براً 1 دول مجاورة."
+    ],
+    "fact": "عاصمتها Seoul."
+  },
+  {
+    "iso": "ZAF",
+    "name_ar": "جنوب أفريقيا",
+    "name_en": "South Africa",
+    "alt_names": [
+      "جنوب أفريقيا",
+      "جمهورية جنوب أفريقيا",
+      "South Africa",
+      "Republic of South Africa",
+      "ZA",
+      "RSA",
+      "Suid-Afrika"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Southern Africa",
+    "capital": "Pretoria",
+    "neighbours": [
+      "BWA",
+      "LSO",
+      "MOZ",
+      "NAM",
+      "SWZ",
+      "ZWE"
+    ],
+    "lat": -29,
+    "lng": 24,
+    "area": 1221037,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Southern Africa.",
+      "عاصمتها هي مدينة Pretoria.",
+      "تحدها براً 6 دول مجاورة."
+    ],
+    "fact": "عاصمتها Pretoria."
+  },
+  {
+    "iso": "SOM",
+    "name_ar": "الصومال",
+    "name_en": "Somalia",
+    "alt_names": [
+      "الصومال",
+      "جمهورية الصومال الفيدرالية",
+      "Somalia",
+      "Federal Republic of Somalia",
+      "SO",
+      "aṣ-Ṣūmāl",
+      "Jamhuuriyadda Federaalka Soomaaliya",
+      "Jumhūriyyat aṣ-Ṣūmāl al-Fiderāliyya"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Eastern Africa",
+    "capital": "Mogadishu",
+    "neighbours": [
+      "DJI",
+      "ETH",
+      "KEN"
+    ],
+    "lat": 10,
+    "lng": 49,
+    "area": 637657,
+    "difficulty": "easy",
+    "is_arab_world": true,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Eastern Africa.",
+      "عاصمتها هي مدينة Mogadishu.",
+      "تحدها براً 3 دول مجاورة."
+    ],
+    "fact": "عاصمتها Mogadishu."
+  },
+  {
+    "iso": "SLB",
+    "name_ar": "جزر سليمان",
+    "name_en": "Solomon Islands",
+    "alt_names": [
+      "جزر سليمان",
+      "Solomon Islands",
+      "SB"
+    ],
+    "continent": "Oceania",
+    "continent_ar": "أوقيانوسيا",
+    "region": "Melanesia",
+    "capital": "Honiara",
+    "neighbours": [],
+    "lat": -8,
+    "lng": 159,
+    "area": 28896,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوقيانوسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Melanesia.",
+      "عاصمتها هي مدينة Honiara.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Honiara."
+  },
+  {
+    "iso": "SVK",
+    "name_ar": "سلوفاكيا",
+    "name_en": "Slovakia",
+    "alt_names": [
+      "سلوفاكيا",
+      "جمهورية سلوفاكيا",
+      "Slovakia",
+      "Slovak Republic",
+      "SK",
+      "Slovenská republika"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Central Europe",
+    "capital": "Bratislava",
+    "neighbours": [
+      "AUT",
+      "CZE",
+      "HUN",
+      "POL",
+      "UKR"
+    ],
+    "lat": 48.66666666,
+    "lng": 19.5,
+    "area": 49037,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Central Europe.",
+      "عاصمتها هي مدينة Bratislava.",
+      "تحدها براً 5 دول مجاورة."
+    ],
+    "fact": "عاصمتها Bratislava."
+  },
+  {
+    "iso": "SVN",
+    "name_ar": "سلوفينيا",
+    "name_en": "Slovenia",
+    "alt_names": [
+      "سلوفينيا",
+      "جمهورية سلوفينيا",
+      "Slovenia",
+      "Republic of Slovenia",
+      "SI",
+      "Republika Slovenija"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Central Europe",
+    "capital": "Ljubljana",
+    "neighbours": [
+      "AUT",
+      "HRV",
+      "ITA",
+      "HUN"
+    ],
+    "lat": 46.11666666,
+    "lng": 14.81666666,
+    "area": 20273,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Central Europe.",
+      "عاصمتها هي مدينة Ljubljana.",
+      "تحدها براً 4 دول مجاورة."
+    ],
+    "fact": "عاصمتها Ljubljana."
+  },
+  {
+    "iso": "SGP",
+    "name_ar": "سنغافورة",
+    "name_en": "Singapore",
+    "alt_names": [
+      "سنغافورة",
+      "جمهورية سنغافورة",
+      "Singapore",
+      "Republic of Singapore",
+      "SG",
+      "Singapura",
+      "Republik Singapura",
+      "新加坡共和国"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "South-Eastern Asia",
+    "capital": "Singapore",
+    "neighbours": [],
+    "lat": 1.36666666,
+    "lng": 103.8,
+    "area": 710,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم South-Eastern Asia.",
+      "عاصمتها هي مدينة Singapore.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Singapore."
+  },
+  {
+    "iso": "SLE",
+    "name_ar": "سيراليون",
+    "name_en": "Sierra Leone",
+    "alt_names": [
+      "سيراليون",
+      "جمهورية سيراليون",
+      "Sierra Leone",
+      "Republic of Sierra Leone",
+      "SL"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Western Africa",
+    "capital": "Freetown",
+    "neighbours": [
+      "GIN",
+      "LBR"
+    ],
+    "lat": 8.5,
+    "lng": -11.5,
+    "area": 71740,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Africa.",
+      "عاصمتها هي مدينة Freetown.",
+      "تحدها براً 2 دول مجاورة."
+    ],
+    "fact": "عاصمتها Freetown."
+  },
+  {
+    "iso": "SYC",
+    "name_ar": "سيشل",
+    "name_en": "Seychelles",
+    "alt_names": [
+      "سيشل",
+      "جمهورية سيشل",
+      "Seychelles",
+      "Republic of Seychelles",
+      "SC",
+      "Repiblik Sesel",
+      "République des Seychelles"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Eastern Africa",
+    "capital": "Victoria",
+    "neighbours": [],
+    "lat": -4.58333333,
+    "lng": 55.66666666,
+    "area": 452,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Eastern Africa.",
+      "عاصمتها هي مدينة Victoria.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Victoria."
+  },
+  {
+    "iso": "SRB",
+    "name_ar": "صيربيا",
+    "name_en": "Serbia",
+    "alt_names": [
+      "صيربيا",
+      "جمهورية صيربيا",
+      "Serbia",
+      "Republic of Serbia",
+      "RS",
+      "Srbija",
+      "Republika Srbija",
+      "Србија",
+      "Република Србија"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Southeast Europe",
+    "capital": "Belgrade",
+    "neighbours": [
+      "BIH",
+      "BGR",
+      "HRV",
+      "HUN",
+      "UNK",
+      "MKD",
+      "MNE",
+      "ROU"
+    ],
+    "lat": 44,
+    "lng": 21,
+    "area": 88361,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Southeast Europe.",
+      "عاصمتها هي مدينة Belgrade.",
+      "تحدها براً 8 دول مجاورة."
+    ],
+    "fact": "عاصمتها Belgrade."
+  },
+  {
+    "iso": "SEN",
+    "name_ar": "السنغال",
+    "name_en": "Senegal",
+    "alt_names": [
+      "السنغال",
+      "جمهورية السنغال",
+      "Senegal",
+      "Republic of Senegal",
+      "SN",
+      "République du Sénégal"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Western Africa",
+    "capital": "Dakar",
+    "neighbours": [
+      "GMB",
+      "GIN",
+      "GNB",
+      "MLI",
+      "MRT"
+    ],
+    "lat": 14,
+    "lng": -14,
+    "area": 196722,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Africa.",
+      "عاصمتها هي مدينة Dakar.",
+      "تحدها براً 5 دول مجاورة."
+    ],
+    "fact": "عاصمتها Dakar."
+  },
+  {
+    "iso": "SAU",
+    "name_ar": "السعودية",
+    "name_en": "Saudi Arabia",
+    "alt_names": [
+      "السعودية",
+      "المملكة العربية السعودية",
+      "Saudi Arabia",
+      "Kingdom of Saudi Arabia",
+      "Saudi",
+      "SA",
+      "Al-Mamlakah al-‘Arabiyyah as-Su‘ūdiyyah"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Western Asia",
+    "capital": "Riyadh",
+    "neighbours": [
+      "IRQ",
+      "JOR",
+      "KWT",
+      "OMN",
+      "QAT",
+      "ARE",
+      "YEM"
+    ],
+    "lat": 25,
+    "lng": 45,
+    "area": 2149690,
+    "difficulty": "easy",
+    "is_arab_world": true,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Asia.",
+      "عاصمتها هي مدينة Riyadh.",
+      "تحدها براً 7 دول مجاورة."
+    ],
+    "fact": "عاصمتها Riyadh."
+  },
+  {
+    "iso": "STP",
+    "name_ar": "ساو تومي وبرينسيب",
+    "name_en": "São Tomé and Príncipe",
+    "alt_names": [
+      "ساو تومي وبرينسيب",
+      "جمهورية ساو تومي وبرينسيب الديمقراطية",
+      "São Tomé and Príncipe",
+      "Democratic Republic of São Tomé and Príncipe",
+      "ST",
+      "Sao Tome and Principe",
+      "República Democrática de São Tomé e Príncipe"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Middle Africa",
+    "capital": "São Tomé",
+    "neighbours": [],
+    "lat": 1,
+    "lng": 7,
+    "area": 964,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Middle Africa.",
+      "عاصمتها هي مدينة São Tomé.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها São Tomé."
+  },
+  {
+    "iso": "SMR",
+    "name_ar": "سان مارينو",
+    "name_en": "San Marino",
+    "alt_names": [
+      "سان مارينو",
+      "جمهورية سان مارينو",
+      "San Marino",
+      "Most Serene Republic of San Marino",
+      "SM",
+      "Republic of San Marino",
+      "Repubblica di San Marino"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Southern Europe",
+    "capital": "City of San Marino",
+    "neighbours": [
+      "ITA"
+    ],
+    "lat": 43.76666666,
+    "lng": 12.41666666,
+    "area": 61,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Southern Europe.",
+      "عاصمتها هي مدينة City of San Marino.",
+      "تحدها براً 1 دول مجاورة."
+    ],
+    "fact": "عاصمتها City of San Marino."
+  },
+  {
+    "iso": "WSM",
+    "name_ar": "ساموا",
+    "name_en": "Samoa",
+    "alt_names": [
+      "ساموا",
+      "دولة ساموا المستقلة",
+      "Samoa",
+      "Independent State of Samoa",
+      "WS",
+      "Malo Saʻoloto Tutoʻatasi o Sāmoa"
+    ],
+    "continent": "Oceania",
+    "continent_ar": "أوقيانوسيا",
+    "region": "Polynesia",
+    "capital": "Apia",
+    "neighbours": [],
+    "lat": -13.58333333,
+    "lng": -172.33333333,
+    "area": 2842,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوقيانوسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Polynesia.",
+      "عاصمتها هي مدينة Apia.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Apia."
+  },
+  {
+    "iso": "VCT",
+    "name_ar": "سانت فينسنت والغرينادين",
+    "name_en": "Saint Vincent and the Grenadines",
+    "alt_names": [
+      "سانت فينسنت والغرينادين",
+      "Saint Vincent and the Grenadines",
+      "VC"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "Caribbean",
+    "capital": "Kingstown",
+    "neighbours": [],
+    "lat": 13.25,
+    "lng": -61.2,
+    "area": 389,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Caribbean.",
+      "عاصمتها هي مدينة Kingstown.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Kingstown."
+  },
+  {
+    "iso": "LCA",
+    "name_ar": "سانت لوسيا",
+    "name_en": "Saint Lucia",
+    "alt_names": [
+      "سانت لوسيا",
+      "Saint Lucia",
+      "LC"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "Caribbean",
+    "capital": "Castries",
+    "neighbours": [],
+    "lat": 13.88333333,
+    "lng": -60.96666666,
+    "area": 616,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Caribbean.",
+      "عاصمتها هي مدينة Castries.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Castries."
+  },
+  {
+    "iso": "KNA",
+    "name_ar": "سانت كيتس ونيفيس",
+    "name_en": "Saint Kitts and Nevis",
+    "alt_names": [
+      "سانت كيتس ونيفيس",
+      "اتحاد القديس كريستوفر ونيفيس",
+      "Saint Kitts and Nevis",
+      "Federation of Saint Christopher and Nevis",
+      "KN"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "Caribbean",
+    "capital": "Basseterre",
+    "neighbours": [],
+    "lat": 17.33333333,
+    "lng": -62.75,
+    "area": 261,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Caribbean.",
+      "عاصمتها هي مدينة Basseterre.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Basseterre."
+  },
+  {
+    "iso": "RWA",
+    "name_ar": "رواندا",
+    "name_en": "Rwanda",
+    "alt_names": [
+      "رواندا",
+      "جمهورية رواندا",
+      "Rwanda",
+      "Republic of Rwanda",
+      "RW",
+      "Repubulika y'u Rwanda",
+      "République du Rwanda"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Eastern Africa",
+    "capital": "Kigali",
+    "neighbours": [
+      "BDI",
+      "COD",
+      "TZA",
+      "UGA"
+    ],
+    "lat": -2,
+    "lng": 30,
+    "area": 26338,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Eastern Africa.",
+      "عاصمتها هي مدينة Kigali.",
+      "تحدها براً 4 دول مجاورة."
+    ],
+    "fact": "عاصمتها Kigali."
+  },
+  {
+    "iso": "RUS",
+    "name_ar": "روسيا",
+    "name_en": "Russia",
+    "alt_names": [
+      "روسيا",
+      "روسيا الاتحادية",
+      "Russia",
+      "Russian Federation",
+      "RU",
+      "Российская Федерация"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Eastern Europe",
+    "capital": "Moscow",
+    "neighbours": [
+      "AZE",
+      "BLR",
+      "CHN",
+      "EST",
+      "FIN",
+      "GEO",
+      "KAZ",
+      "PRK",
+      "LVA",
+      "LTU",
+      "MNG",
+      "NOR",
+      "POL",
+      "UKR"
+    ],
+    "lat": 60,
+    "lng": 100,
+    "area": 17098242,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Eastern Europe.",
+      "عاصمتها هي مدينة Moscow.",
+      "تحدها براً 14 دول مجاورة."
+    ],
+    "fact": "عاصمتها Moscow."
+  },
+  {
+    "iso": "ROU",
+    "name_ar": "رومانيا",
+    "name_en": "Romania",
+    "alt_names": [
+      "رومانيا",
+      "Romania",
+      "RO",
+      "Rumania",
+      "Roumania",
+      "România"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Southeast Europe",
+    "capital": "Bucharest",
+    "neighbours": [
+      "BGR",
+      "HUN",
+      "MDA",
+      "SRB",
+      "UKR"
+    ],
+    "lat": 46,
+    "lng": 25,
+    "area": 238391,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Southeast Europe.",
+      "عاصمتها هي مدينة Bucharest.",
+      "تحدها براً 5 دول مجاورة."
+    ],
+    "fact": "عاصمتها Bucharest."
+  },
+  {
+    "iso": "QAT",
+    "name_ar": "قطر",
+    "name_en": "Qatar",
+    "alt_names": [
+      "قطر",
+      "دولة قطر",
+      "Qatar",
+      "State of Qatar",
+      "QA",
+      "Dawlat Qaṭar"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Western Asia",
+    "capital": "Doha",
+    "neighbours": [
+      "SAU"
+    ],
+    "lat": 25.5,
+    "lng": 51.25,
+    "area": 11586,
+    "difficulty": "easy",
+    "is_arab_world": true,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Asia.",
+      "عاصمتها هي مدينة Doha.",
+      "تحدها براً 1 دول مجاورة."
+    ],
+    "fact": "عاصمتها Doha."
+  },
+  {
+    "iso": "PRT",
+    "name_ar": "البرتغال",
+    "name_en": "Portugal",
+    "alt_names": [
+      "البرتغال",
+      "الجمهورية البرتغالية",
+      "Portugal",
+      "Portuguese Republic",
+      "PT",
+      "Portuguesa",
+      "República Portuguesa"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Southern Europe",
+    "capital": "Lisbon",
+    "neighbours": [
+      "ESP"
+    ],
+    "lat": 39.5,
+    "lng": -8,
+    "area": 92090,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Southern Europe.",
+      "عاصمتها هي مدينة Lisbon.",
+      "تحدها براً 1 دول مجاورة."
+    ],
+    "fact": "عاصمتها Lisbon."
+  },
+  {
+    "iso": "POL",
+    "name_ar": "بولندا",
+    "name_en": "Poland",
+    "alt_names": [
+      "بولندا",
+      "الجمهورية البولندية",
+      "Poland",
+      "Republic of Poland",
+      "PL",
+      "Rzeczpospolita Polska"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Central Europe",
+    "capital": "Warsaw",
+    "neighbours": [
+      "BLR",
+      "CZE",
+      "DEU",
+      "LTU",
+      "RUS",
+      "SVK",
+      "UKR"
+    ],
+    "lat": 52,
+    "lng": 20,
+    "area": 312679,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Central Europe.",
+      "عاصمتها هي مدينة Warsaw.",
+      "تحدها براً 7 دول مجاورة."
+    ],
+    "fact": "عاصمتها Warsaw."
+  },
+  {
+    "iso": "PHL",
+    "name_ar": "الفلبين",
+    "name_en": "Philippines",
+    "alt_names": [
+      "الفلبين",
+      "جمهورية الفلبين",
+      "Philippines",
+      "Republic of the Philippines",
+      "PH",
+      "Repúblika ng Pilipinas"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "South-Eastern Asia",
+    "capital": "Manila",
+    "neighbours": [],
+    "lat": 13,
+    "lng": 122,
+    "area": 342353,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم South-Eastern Asia.",
+      "عاصمتها هي مدينة Manila.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Manila."
+  },
+  {
+    "iso": "PER",
+    "name_ar": "بيرو",
+    "name_en": "Peru",
+    "alt_names": [
+      "بيرو",
+      "جمهورية بيرو",
+      "Peru",
+      "Republic of Peru",
+      "PE",
+      "República del Perú"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "South America",
+    "capital": "Lima",
+    "neighbours": [
+      "BOL",
+      "BRA",
+      "CHL",
+      "COL",
+      "ECU"
+    ],
+    "lat": -10,
+    "lng": -76,
+    "area": 1285216,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم South America.",
+      "عاصمتها هي مدينة Lima.",
+      "تحدها براً 5 دول مجاورة."
+    ],
+    "fact": "عاصمتها Lima."
+  },
+  {
+    "iso": "PRY",
+    "name_ar": "باراغواي",
+    "name_en": "Paraguay",
+    "alt_names": [
+      "باراغواي",
+      "جمهورية باراغواي",
+      "Paraguay",
+      "Republic of Paraguay",
+      "PY",
+      "República del Paraguay",
+      "Tetã Paraguái"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "South America",
+    "capital": "Asunción",
+    "neighbours": [
+      "ARG",
+      "BOL",
+      "BRA"
+    ],
+    "lat": -23,
+    "lng": -58,
+    "area": 406752,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم South America.",
+      "عاصمتها هي مدينة Asunción.",
+      "تحدها براً 3 دول مجاورة."
+    ],
+    "fact": "عاصمتها Asunción."
+  },
+  {
+    "iso": "PNG",
+    "name_ar": "بابوا غينيا الجديدة",
+    "name_en": "Papua New Guinea",
+    "alt_names": [
+      "بابوا غينيا الجديدة",
+      "دولة بابوا غينيا الجديدة",
+      "Papua New Guinea",
+      "Independent State of Papua New Guinea",
+      "PG",
+      "Independen Stet bilong Papua Niugini"
+    ],
+    "continent": "Oceania",
+    "continent_ar": "أوقيانوسيا",
+    "region": "Melanesia",
+    "capital": "Port Moresby",
+    "neighbours": [
+      "IDN"
+    ],
+    "lat": -6,
+    "lng": 147,
+    "area": 462840,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوقيانوسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Melanesia.",
+      "عاصمتها هي مدينة Port Moresby.",
+      "تحدها براً 1 دول مجاورة."
+    ],
+    "fact": "عاصمتها Port Moresby."
+  },
+  {
+    "iso": "PAN",
+    "name_ar": "بنما",
+    "name_en": "Panama",
+    "alt_names": [
+      "بنما",
+      "جمهورية بنما",
+      "Panama",
+      "Republic of Panama",
+      "PA",
+      "República de Panamá"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "Central America",
+    "capital": "Panama City",
+    "neighbours": [
+      "COL",
+      "CRI"
+    ],
+    "lat": 9,
+    "lng": -80,
+    "area": 75417,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Central America.",
+      "عاصمتها هي مدينة Panama City.",
+      "تحدها براً 2 دول مجاورة."
+    ],
+    "fact": "عاصمتها Panama City."
+  },
+  {
+    "iso": "PLW",
+    "name_ar": "بالاو",
+    "name_en": "Palau",
+    "alt_names": [
+      "بالاو",
+      "جمهورية بالاو",
+      "Palau",
+      "Republic of Palau",
+      "PW",
+      "Beluu er a Belau"
+    ],
+    "continent": "Oceania",
+    "continent_ar": "أوقيانوسيا",
+    "region": "Micronesia",
+    "capital": "Ngerulmud",
+    "neighbours": [],
+    "lat": 7.5,
+    "lng": 134.5,
+    "area": 459,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوقيانوسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Micronesia.",
+      "عاصمتها هي مدينة Ngerulmud.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Ngerulmud."
+  },
+  {
+    "iso": "PAK",
+    "name_ar": "باكستان",
+    "name_en": "Pakistan",
+    "alt_names": [
+      "باكستان",
+      "جمهورية باكستان الإسلامية",
+      "Pakistan",
+      "Islamic Republic of Pakistan",
+      "PK",
+      "Pākistān",
+      "Islāmī Jumhūriya'eh Pākistān"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Southern Asia",
+    "capital": "Islamabad",
+    "neighbours": [
+      "AFG",
+      "CHN",
+      "IND",
+      "IRN"
+    ],
+    "lat": 30,
+    "lng": 70,
+    "area": 881912,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Southern Asia.",
+      "عاصمتها هي مدينة Islamabad.",
+      "تحدها براً 4 دول مجاورة."
+    ],
+    "fact": "عاصمتها Islamabad."
+  },
+  {
+    "iso": "OMN",
+    "name_ar": "عمان",
+    "name_en": "Oman",
+    "alt_names": [
+      "عمان",
+      "سلطنة عمان",
+      "Oman",
+      "Sultanate of Oman",
+      "OM",
+      "Salṭanat ʻUmān"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Western Asia",
+    "capital": "Muscat",
+    "neighbours": [
+      "SAU",
+      "ARE",
+      "YEM"
+    ],
+    "lat": 21,
+    "lng": 57,
+    "area": 309500,
+    "difficulty": "easy",
+    "is_arab_world": true,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Asia.",
+      "عاصمتها هي مدينة Muscat.",
+      "تحدها براً 3 دول مجاورة."
+    ],
+    "fact": "عاصمتها Muscat."
+  },
+  {
+    "iso": "NOR",
+    "name_ar": "النرويج",
+    "name_en": "Norway",
+    "alt_names": [
+      "النرويج",
+      "مملكة النرويج",
+      "Norway",
+      "Kingdom of Norway",
+      "NO",
+      "Norge",
+      "Noreg",
+      "Kongeriket Norge",
+      "Kongeriket Noreg"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Northern Europe",
+    "capital": "Oslo",
+    "neighbours": [
+      "FIN",
+      "SWE",
+      "RUS"
+    ],
+    "lat": 62,
+    "lng": 10,
+    "area": 323802,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Northern Europe.",
+      "عاصمتها هي مدينة Oslo.",
+      "تحدها براً 3 دول مجاورة."
+    ],
+    "fact": "عاصمتها Oslo."
+  },
+  {
+    "iso": "PRK",
+    "name_ar": "كوريا الشمالية",
+    "name_en": "North Korea",
+    "alt_names": [
+      "كوريا الشمالية",
+      "جمهورية كوريا الديمقراطية الشعبية",
+      "North Korea",
+      "Democratic People's Republic of Korea",
+      "KP",
+      "DPRK",
+      "조선민주주의인민공화국",
+      "Chosŏn Minjujuŭi Inmin Konghwaguk",
+      "Korea, Democratic People's Republic of",
+      "북한",
+      "북조선"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Eastern Asia",
+    "capital": "Pyongyang",
+    "neighbours": [
+      "CHN",
+      "KOR",
+      "RUS"
+    ],
+    "lat": 40,
+    "lng": 127,
+    "area": 120538,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Eastern Asia.",
+      "عاصمتها هي مدينة Pyongyang.",
+      "تحدها براً 3 دول مجاورة."
+    ],
+    "fact": "عاصمتها Pyongyang."
+  },
+  {
+    "iso": "NGA",
+    "name_ar": "نيجيريا",
+    "name_en": "Nigeria",
+    "alt_names": [
+      "نيجيريا",
+      "جمهورية نيجيريا الاتحادية",
+      "Nigeria",
+      "Federal Republic of Nigeria",
+      "NG",
+      "Nijeriya",
+      "Naíjíríà"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Western Africa",
+    "capital": "Abuja",
+    "neighbours": [
+      "BEN",
+      "CMR",
+      "TCD",
+      "NER"
+    ],
+    "lat": 10,
+    "lng": 8,
+    "area": 923768,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Africa.",
+      "عاصمتها هي مدينة Abuja.",
+      "تحدها براً 4 دول مجاورة."
+    ],
+    "fact": "عاصمتها Abuja."
+  },
+  {
+    "iso": "NER",
+    "name_ar": "النيجر",
+    "name_en": "Niger",
+    "alt_names": [
+      "النيجر",
+      "جمهورية النيجر",
+      "Niger",
+      "Republic of Niger",
+      "NE",
+      "Nijar"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Western Africa",
+    "capital": "Niamey",
+    "neighbours": [
+      "DZA",
+      "BEN",
+      "BFA",
+      "TCD",
+      "LBY",
+      "MLI",
+      "NGA"
+    ],
+    "lat": 16,
+    "lng": 8,
+    "area": 1267000,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Africa.",
+      "عاصمتها هي مدينة Niamey.",
+      "تحدها براً 7 دول مجاورة."
+    ],
+    "fact": "عاصمتها Niamey."
+  },
+  {
+    "iso": "NIC",
+    "name_ar": "نيكاراغوا",
+    "name_en": "Nicaragua",
+    "alt_names": [
+      "نيكاراغوا",
+      "جمهورية نيكاراغوا",
+      "Nicaragua",
+      "Republic of Nicaragua",
+      "NI",
+      "República de Nicaragua"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "Central America",
+    "capital": "Managua",
+    "neighbours": [
+      "CRI",
+      "HND"
+    ],
+    "lat": 13,
+    "lng": -85,
+    "area": 130373,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Central America.",
+      "عاصمتها هي مدينة Managua.",
+      "تحدها براً 2 دول مجاورة."
+    ],
+    "fact": "عاصمتها Managua."
+  },
+  {
+    "iso": "NZL",
+    "name_ar": "نيوزيلندا",
+    "name_en": "New Zealand",
+    "alt_names": [
+      "نيوزيلندا",
+      "New Zealand",
+      "NZ",
+      "Aotearoa"
+    ],
+    "continent": "Oceania",
+    "continent_ar": "أوقيانوسيا",
+    "region": "Australia and New Zealand",
+    "capital": "Wellington",
+    "neighbours": [],
+    "lat": -41,
+    "lng": 174,
+    "area": 270467,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوقيانوسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Australia and New Zealand.",
+      "عاصمتها هي مدينة Wellington.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Wellington."
+  },
+  {
+    "iso": "NIU",
+    "name_ar": "نييوي",
+    "name_en": "Niue",
+    "alt_names": [
+      "نييوي",
+      "Niue",
+      "NU"
+    ],
+    "continent": "Oceania",
+    "continent_ar": "أوقيانوسيا",
+    "region": "Polynesia",
+    "capital": "Alofi",
+    "neighbours": [],
+    "lat": -19.03333333,
+    "lng": -169.86666666,
+    "area": 260,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوقيانوسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Polynesia.",
+      "عاصمتها هي مدينة Alofi.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Alofi."
+  },
+  {
+    "iso": "COK",
+    "name_ar": "جزر كوك",
+    "name_en": "Cook Islands",
+    "alt_names": [
+      "جزر كوك",
+      "Cook Islands",
+      "CK",
+      "Kūki 'Āirani"
+    ],
+    "continent": "Oceania",
+    "continent_ar": "أوقيانوسيا",
+    "region": "Polynesia",
+    "capital": "Avarua",
+    "neighbours": [],
+    "lat": -21.23333333,
+    "lng": -159.76666666,
+    "area": 236,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوقيانوسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Polynesia.",
+      "عاصمتها هي مدينة Avarua.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Avarua."
+  },
+  {
+    "iso": "NLD",
+    "name_ar": "هولندا",
+    "name_en": "Netherlands",
+    "alt_names": [
+      "هولندا",
+      "Netherlands",
+      "Kingdom of the Netherlands",
+      "NL",
+      "Holland",
+      "Nederland",
+      "The Netherlands"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Western Europe",
+    "capital": "Amsterdam",
+    "neighbours": [
+      "BEL",
+      "DEU"
+    ],
+    "lat": 52.5,
+    "lng": 5.75,
+    "area": 41850,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Europe.",
+      "عاصمتها هي مدينة Amsterdam.",
+      "تحدها براً 2 دول مجاورة."
+    ],
+    "fact": "عاصمتها Amsterdam."
+  },
+  {
+    "iso": "ABW",
+    "name_ar": "أروبا",
+    "name_en": "Aruba",
+    "alt_names": [
+      "أروبا",
+      "Aruba",
+      "AW"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "Caribbean",
+    "capital": "Oranjestad",
+    "neighbours": [],
+    "lat": 12.5,
+    "lng": -69.96666666,
+    "area": 180,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Caribbean.",
+      "عاصمتها هي مدينة Oranjestad.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Oranjestad."
+  },
+  {
+    "iso": "CUW",
+    "name_ar": "كوراساو",
+    "name_en": "Curaçao",
+    "alt_names": [
+      "كوراساو",
+      "دولة كوراساو",
+      "Curaçao",
+      "Country of Curaçao",
+      "CW",
+      "Curacao",
+      "Kòrsou",
+      "Land Curaçao",
+      "Pais Kòrsou"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "Caribbean",
+    "capital": "Willemstad",
+    "neighbours": [],
+    "lat": 12.116667,
+    "lng": -68.933333,
+    "area": 444,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Caribbean.",
+      "عاصمتها هي مدينة Willemstad.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Willemstad."
+  },
+  {
+    "iso": "NPL",
+    "name_ar": "نيبال",
+    "name_en": "Nepal",
+    "alt_names": [
+      "نيبال",
+      "جمهورية نيبال الديمقراطية الاتحادية",
+      "Nepal",
+      "Federal Democratic Republic of Nepal",
+      "NP",
+      "Loktāntrik Ganatantra Nepāl"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Southern Asia",
+    "capital": "Kathmandu",
+    "neighbours": [
+      "CHN",
+      "IND"
+    ],
+    "lat": 28,
+    "lng": 84,
+    "area": 147181,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Southern Asia.",
+      "عاصمتها هي مدينة Kathmandu.",
+      "تحدها براً 2 دول مجاورة."
+    ],
+    "fact": "عاصمتها Kathmandu."
+  },
+  {
+    "iso": "NRU",
+    "name_ar": "ناورو",
+    "name_en": "Nauru",
+    "alt_names": [
+      "ناورو",
+      "جمهورية ناورو",
+      "Nauru",
+      "Republic of Nauru",
+      "NR",
+      "Naoero",
+      "Pleasant Island",
+      "Ripublik Naoero"
+    ],
+    "continent": "Oceania",
+    "continent_ar": "أوقيانوسيا",
+    "region": "Micronesia",
+    "capital": "Yaren",
+    "neighbours": [],
+    "lat": -0.53333333,
+    "lng": 166.91666666,
+    "area": 21,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوقيانوسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Micronesia.",
+      "عاصمتها هي مدينة Yaren.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Yaren."
+  },
+  {
+    "iso": "NAM",
+    "name_ar": "ناميبيا",
+    "name_en": "Namibia",
+    "alt_names": [
+      "ناميبيا",
+      "جمهورية ناميبيا",
+      "Namibia",
+      "Republic of Namibia",
+      "NA",
+      "Namibië"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Southern Africa",
+    "capital": "Windhoek",
+    "neighbours": [
+      "AGO",
+      "BWA",
+      "ZAF",
+      "ZMB"
+    ],
+    "lat": -22,
+    "lng": 17,
+    "area": 825615,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Southern Africa.",
+      "عاصمتها هي مدينة Windhoek.",
+      "تحدها براً 4 دول مجاورة."
+    ],
+    "fact": "عاصمتها Windhoek."
+  },
+  {
+    "iso": "MOZ",
+    "name_ar": "موزمبيق",
+    "name_en": "Mozambique",
+    "alt_names": [
+      "موزمبيق",
+      "جمهورية موزمبيق",
+      "Mozambique",
+      "Republic of Mozambique",
+      "MZ",
+      "República de Moçambique"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Eastern Africa",
+    "capital": "Maputo",
+    "neighbours": [
+      "MWI",
+      "ZAF",
+      "SWZ",
+      "TZA",
+      "ZMB",
+      "ZWE"
+    ],
+    "lat": -18.25,
+    "lng": 35,
+    "area": 801590,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Eastern Africa.",
+      "عاصمتها هي مدينة Maputo.",
+      "تحدها براً 6 دول مجاورة."
+    ],
+    "fact": "عاصمتها Maputo."
+  },
+  {
+    "iso": "MAR",
+    "name_ar": "المغرب",
+    "name_en": "Morocco",
+    "alt_names": [
+      "المغرب",
+      "المملكة المغربية",
+      "Morocco",
+      "Kingdom of Morocco",
+      "MA",
+      "Al-Mamlakah al-Maġribiyah"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Northern Africa",
+    "capital": "Rabat",
+    "neighbours": [
+      "DZA",
+      "ESH",
+      "ESP"
+    ],
+    "lat": 32,
+    "lng": -5,
+    "area": 446550,
+    "difficulty": "easy",
+    "is_arab_world": true,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Northern Africa.",
+      "عاصمتها هي مدينة Rabat.",
+      "تحدها براً 3 دول مجاورة."
+    ],
+    "fact": "عاصمتها Rabat."
+  },
+  {
+    "iso": "ESH",
+    "name_ar": "الصحراء الغربية",
+    "name_en": "Western Sahara",
+    "alt_names": [
+      "الصحراء الغربية",
+      "الجمهورية العربية الصحراوية الديمقراطية",
+      "Western Sahara",
+      "Sahrawi Arab Democratic Republic",
+      "EH",
+      "Taneẓroft Tutrimt"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Northern Africa",
+    "capital": "El Aaiún",
+    "neighbours": [
+      "DZA",
+      "MRT",
+      "MAR"
+    ],
+    "lat": 24.5,
+    "lng": -13,
+    "area": 266000,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Northern Africa.",
+      "عاصمتها هي مدينة El Aaiún.",
+      "تحدها براً 3 دول مجاورة."
+    ],
+    "fact": "عاصمتها El Aaiún."
+  },
+  {
+    "iso": "MNE",
+    "name_ar": "الجبل الاسود",
+    "name_en": "Montenegro",
+    "alt_names": [
+      "الجبل الاسود",
+      "Montenegro",
+      "ME",
+      "Crna Gora"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Southeast Europe",
+    "capital": "Podgorica",
+    "neighbours": [
+      "ALB",
+      "BIH",
+      "HRV",
+      "UNK",
+      "SRB"
+    ],
+    "lat": 42.5,
+    "lng": 19.3,
+    "area": 13812,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Southeast Europe.",
+      "عاصمتها هي مدينة Podgorica.",
+      "تحدها براً 5 دول مجاورة."
+    ],
+    "fact": "عاصمتها Podgorica."
+  },
+  {
+    "iso": "MNG",
+    "name_ar": "منغوليا",
+    "name_en": "Mongolia",
+    "alt_names": [
+      "منغوليا",
+      "جمهورية منغوليا",
+      "Mongolia",
+      "MN"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Eastern Asia",
+    "capital": "Ulan Bator",
+    "neighbours": [
+      "CHN",
+      "RUS"
+    ],
+    "lat": 46,
+    "lng": 105,
+    "area": 1564110,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Eastern Asia.",
+      "عاصمتها هي مدينة Ulan Bator.",
+      "تحدها براً 2 دول مجاورة."
+    ],
+    "fact": "عاصمتها Ulan Bator."
+  },
+  {
+    "iso": "MDA",
+    "name_ar": "مولدوڤا",
+    "name_en": "Moldova",
+    "alt_names": [
+      "مولدوڤا",
+      "جمهورية مولدوڤا",
+      "Moldova",
+      "Republic of Moldova",
+      "MD",
+      "Moldova, Republic of",
+      "Republica Moldova"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Eastern Europe",
+    "capital": "Chișinău",
+    "neighbours": [
+      "ROU",
+      "UKR"
+    ],
+    "lat": 47,
+    "lng": 29,
+    "area": 33846,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Eastern Europe.",
+      "عاصمتها هي مدينة Chișinău.",
+      "تحدها براً 2 دول مجاورة."
+    ],
+    "fact": "عاصمتها Chișinău."
+  },
+  {
+    "iso": "MCO",
+    "name_ar": "موناكو",
+    "name_en": "Monaco",
+    "alt_names": [
+      "موناكو",
+      "إمارة موناكو",
+      "Monaco",
+      "Principality of Monaco",
+      "MC",
+      "Principauté de Monaco"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Western Europe",
+    "capital": "Monaco",
+    "neighbours": [
+      "FRA"
+    ],
+    "lat": 43.73333333,
+    "lng": 7.4,
+    "area": 2.02,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Europe.",
+      "عاصمتها هي مدينة Monaco.",
+      "تحدها براً 1 دول مجاورة."
+    ],
+    "fact": "عاصمتها Monaco."
+  },
+  {
+    "iso": "MEX",
+    "name_ar": "المكسيك",
+    "name_en": "Mexico",
+    "alt_names": [
+      "المكسيك",
+      "الولايات المتحدة المكسيكية",
+      "Mexico",
+      "United Mexican States",
+      "MX",
+      "Mexicanos",
+      "Estados Unidos Mexicanos"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "North America",
+    "capital": "Mexico City",
+    "neighbours": [
+      "BLZ",
+      "GTM",
+      "USA"
+    ],
+    "lat": 23,
+    "lng": -102,
+    "area": 1964375,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم North America.",
+      "عاصمتها هي مدينة Mexico City.",
+      "تحدها براً 3 دول مجاورة."
+    ],
+    "fact": "عاصمتها Mexico City."
+  },
+  {
+    "iso": "MUS",
+    "name_ar": "موريشيوس",
+    "name_en": "Mauritius",
+    "alt_names": [
+      "موريشيوس",
+      "جمهورية موريشيوس",
+      "Mauritius",
+      "Republic of Mauritius",
+      "MU",
+      "République de Maurice"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Eastern Africa",
+    "capital": "Port Louis",
+    "neighbours": [],
+    "lat": -20.28333333,
+    "lng": 57.55,
+    "area": 2040,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Eastern Africa.",
+      "عاصمتها هي مدينة Port Louis.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Port Louis."
+  },
+  {
+    "iso": "MRT",
+    "name_ar": "موريتانيا",
+    "name_en": "Mauritania",
+    "alt_names": [
+      "موريتانيا",
+      "الجمهورية الإسلامية الموريتانية",
+      "Mauritania",
+      "Islamic Republic of Mauritania",
+      "MR",
+      "al-Jumhūriyyah al-ʾIslāmiyyah al-Mūrītāniyyah"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Western Africa",
+    "capital": "Nouakchott",
+    "neighbours": [
+      "DZA",
+      "MLI",
+      "SEN",
+      "ESH"
+    ],
+    "lat": 20,
+    "lng": -12,
+    "area": 1030700,
+    "difficulty": "easy",
+    "is_arab_world": true,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Africa.",
+      "عاصمتها هي مدينة Nouakchott.",
+      "تحدها براً 4 دول مجاورة."
+    ],
+    "fact": "عاصمتها Nouakchott."
+  },
+  {
+    "iso": "MLT",
+    "name_ar": "مالطا",
+    "name_en": "Malta",
+    "alt_names": [
+      "مالطا",
+      "جمهورية مالطا",
+      "Malta",
+      "Republic of Malta",
+      "MT",
+      "Repubblika ta' Malta"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Southern Europe",
+    "capital": "Valletta",
+    "neighbours": [],
+    "lat": 35.83333333,
+    "lng": 14.58333333,
+    "area": 316,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Southern Europe.",
+      "عاصمتها هي مدينة Valletta.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Valletta."
+  },
+  {
+    "iso": "MLI",
+    "name_ar": "مالي",
+    "name_en": "Mali",
+    "alt_names": [
+      "مالي",
+      "جمهورية مالي",
+      "Mali",
+      "Republic of Mali",
+      "ML",
+      "République du Mali"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Western Africa",
+    "capital": "Bamako",
+    "neighbours": [
+      "DZA",
+      "BFA",
+      "GIN",
+      "CIV",
+      "MRT",
+      "NER",
+      "SEN"
+    ],
+    "lat": 17,
+    "lng": -4,
+    "area": 1240192,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Africa.",
+      "عاصمتها هي مدينة Bamako.",
+      "تحدها براً 7 دول مجاورة."
+    ],
+    "fact": "عاصمتها Bamako."
+  },
+  {
+    "iso": "MDV",
+    "name_ar": "المالديف",
+    "name_en": "Maldives",
+    "alt_names": [
+      "المالديف",
+      "جمهورية المالديف",
+      "Maldives",
+      "Republic of the Maldives",
+      "MV",
+      "Maldive Islands",
+      "Dhivehi Raajjeyge Jumhooriyya"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Southern Asia",
+    "capital": "Malé",
+    "neighbours": [],
+    "lat": 3.25,
+    "lng": 73,
+    "area": 300,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Southern Asia.",
+      "عاصمتها هي مدينة Malé.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Malé."
+  },
+  {
+    "iso": "MYS",
+    "name_ar": "ماليزيا",
+    "name_en": "Malaysia",
+    "alt_names": [
+      "ماليزيا",
+      "Malaysia",
+      "MY"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "South-Eastern Asia",
+    "capital": "Kuala Lumpur",
+    "neighbours": [
+      "BRN",
+      "IDN",
+      "THA"
+    ],
+    "lat": 2.5,
+    "lng": 112.5,
+    "area": 330803,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم South-Eastern Asia.",
+      "عاصمتها هي مدينة Kuala Lumpur.",
+      "تحدها براً 3 دول مجاورة."
+    ],
+    "fact": "عاصمتها Kuala Lumpur."
+  },
+  {
+    "iso": "MWI",
+    "name_ar": "مالاوي",
+    "name_en": "Malawi",
+    "alt_names": [
+      "مالاوي",
+      "جمهورية مالاوي",
+      "Malawi",
+      "Republic of Malawi",
+      "MW"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Eastern Africa",
+    "capital": "Lilongwe",
+    "neighbours": [
+      "MOZ",
+      "TZA",
+      "ZMB"
+    ],
+    "lat": -13.5,
+    "lng": 34,
+    "area": 118484,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Eastern Africa.",
+      "عاصمتها هي مدينة Lilongwe.",
+      "تحدها براً 3 دول مجاورة."
+    ],
+    "fact": "عاصمتها Lilongwe."
+  },
+  {
+    "iso": "MDG",
+    "name_ar": "مدغشقر",
+    "name_en": "Madagascar",
+    "alt_names": [
+      "مدغشقر",
+      "جمهورية مدغشقر",
+      "Madagascar",
+      "Republic of Madagascar",
+      "MG",
+      "Repoblikan'i Madagasikara",
+      "République de Madagascar"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Eastern Africa",
+    "capital": "Antananarivo",
+    "neighbours": [],
+    "lat": -20,
+    "lng": 47,
+    "area": 587041,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Eastern Africa.",
+      "عاصمتها هي مدينة Antananarivo.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Antananarivo."
+  },
+  {
+    "iso": "MKD",
+    "name_ar": "شمال مقدونيا",
+    "name_en": "North Macedonia",
+    "alt_names": [
+      "شمال مقدونيا",
+      "جمهورية شمال مقدونيا",
+      "North Macedonia",
+      "Republic of North Macedonia",
+      "MK",
+      "The former Yugoslav Republic of Macedonia",
+      "Macedonia, The Former Yugoslav Republic of",
+      "Република Северна Македонија",
+      "Macedonia"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Southeast Europe",
+    "capital": "Skopje",
+    "neighbours": [
+      "ALB",
+      "BGR",
+      "GRC",
+      "UNK",
+      "SRB"
+    ],
+    "lat": 41.83333333,
+    "lng": 22,
+    "area": 25713,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Southeast Europe.",
+      "عاصمتها هي مدينة Skopje.",
+      "تحدها براً 5 دول مجاورة."
+    ],
+    "fact": "عاصمتها Skopje."
+  },
+  {
+    "iso": "LUX",
+    "name_ar": "لوكسمبورغ",
+    "name_en": "Luxembourg",
+    "alt_names": [
+      "لوكسمبورغ",
+      "دوقية لوكسمبورغ",
+      "Luxembourg",
+      "Grand Duchy of Luxembourg",
+      "LU",
+      "Grand-Duché de Luxembourg",
+      "Großherzogtum Luxemburg",
+      "Groussherzogtum Lëtzebuerg"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Western Europe",
+    "capital": "Luxembourg",
+    "neighbours": [
+      "BEL",
+      "FRA",
+      "DEU"
+    ],
+    "lat": 49.75,
+    "lng": 6.16666666,
+    "area": 2586,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Europe.",
+      "عاصمتها هي مدينة Luxembourg.",
+      "تحدها براً 3 دول مجاورة."
+    ],
+    "fact": "عاصمتها Luxembourg."
+  },
+  {
+    "iso": "LTU",
+    "name_ar": "ليتوانيا",
+    "name_en": "Lithuania",
+    "alt_names": [
+      "ليتوانيا",
+      "جمهورية ليتوانيا",
+      "Lithuania",
+      "Republic of Lithuania",
+      "LT",
+      "Lietuvos Respublika"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Northern Europe",
+    "capital": "Vilnius",
+    "neighbours": [
+      "BLR",
+      "LVA",
+      "POL",
+      "RUS"
+    ],
+    "lat": 56,
+    "lng": 24,
+    "area": 65300,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Northern Europe.",
+      "عاصمتها هي مدينة Vilnius.",
+      "تحدها براً 4 دول مجاورة."
+    ],
+    "fact": "عاصمتها Vilnius."
+  },
+  {
+    "iso": "LIE",
+    "name_ar": "ليختنشتاين",
+    "name_en": "Liechtenstein",
+    "alt_names": [
+      "ليختنشتاين",
+      "إمارة ليختنشتاين",
+      "Liechtenstein",
+      "Principality of Liechtenstein",
+      "LI",
+      "Fürstentum Liechtenstein"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Western Europe",
+    "capital": "Vaduz",
+    "neighbours": [
+      "AUT",
+      "CHE"
+    ],
+    "lat": 47.26666666,
+    "lng": 9.53333333,
+    "area": 160,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Europe.",
+      "عاصمتها هي مدينة Vaduz.",
+      "تحدها براً 2 دول مجاورة."
+    ],
+    "fact": "عاصمتها Vaduz."
+  },
+  {
+    "iso": "LBY",
+    "name_ar": "ليبيا",
+    "name_en": "Libya",
+    "alt_names": [
+      "ليبيا",
+      "دولة ليبيا",
+      "Libya",
+      "State of Libya",
+      "LY",
+      "Dawlat Libya"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Northern Africa",
+    "capital": "Tripoli",
+    "neighbours": [
+      "DZA",
+      "TCD",
+      "EGY",
+      "NER",
+      "SDN",
+      "TUN"
+    ],
+    "lat": 25,
+    "lng": 17,
+    "area": 1759540,
+    "difficulty": "easy",
+    "is_arab_world": true,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Northern Africa.",
+      "عاصمتها هي مدينة Tripoli.",
+      "تحدها براً 6 دول مجاورة."
+    ],
+    "fact": "عاصمتها Tripoli."
+  },
+  {
+    "iso": "LBR",
+    "name_ar": "ليبيريا",
+    "name_en": "Liberia",
+    "alt_names": [
+      "ليبيريا",
+      "جمهورية ليبيريا",
+      "Liberia",
+      "Republic of Liberia",
+      "LR"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Western Africa",
+    "capital": "Monrovia",
+    "neighbours": [
+      "GIN",
+      "CIV",
+      "SLE"
+    ],
+    "lat": 6.5,
+    "lng": -9.5,
+    "area": 111369,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Africa.",
+      "عاصمتها هي مدينة Monrovia.",
+      "تحدها براً 3 دول مجاورة."
+    ],
+    "fact": "عاصمتها Monrovia."
+  },
+  {
+    "iso": "LSO",
+    "name_ar": "ليسوتو",
+    "name_en": "Lesotho",
+    "alt_names": [
+      "ليسوتو",
+      "مملكة ليسوتو",
+      "Lesotho",
+      "Kingdom of Lesotho",
+      "LS",
+      "Muso oa Lesotho"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Southern Africa",
+    "capital": "Maseru",
+    "neighbours": [
+      "ZAF"
+    ],
+    "lat": -29.5,
+    "lng": 28.5,
+    "area": 30355,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Southern Africa.",
+      "عاصمتها هي مدينة Maseru.",
+      "تحدها براً 1 دول مجاورة."
+    ],
+    "fact": "عاصمتها Maseru."
+  },
+  {
+    "iso": "LBN",
+    "name_ar": "لبنان",
+    "name_en": "Lebanon",
+    "alt_names": [
+      "لبنان",
+      "الجمهورية اللبنانية",
+      "Lebanon",
+      "Lebanese Republic",
+      "LB",
+      "Al-Jumhūrīyah Al-Libnānīyah"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Western Asia",
+    "capital": "Beirut",
+    "neighbours": [
+      "ISR",
+      "SYR"
+    ],
+    "lat": 33.83333333,
+    "lng": 35.83333333,
+    "area": 10452,
+    "difficulty": "easy",
+    "is_arab_world": true,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Asia.",
+      "عاصمتها هي مدينة Beirut.",
+      "تحدها براً 2 دول مجاورة."
+    ],
+    "fact": "عاصمتها Beirut."
+  },
+  {
+    "iso": "LVA",
+    "name_ar": "لاتفيا",
+    "name_en": "Latvia",
+    "alt_names": [
+      "لاتفيا",
+      "جمهورية لاتفيا",
+      "Latvia",
+      "Republic of Latvia",
+      "LV",
+      "Latvijas Republika"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Northern Europe",
+    "capital": "Riga",
+    "neighbours": [
+      "BLR",
+      "EST",
+      "LTU",
+      "RUS"
+    ],
+    "lat": 57,
+    "lng": 25,
+    "area": 64559,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Northern Europe.",
+      "عاصمتها هي مدينة Riga.",
+      "تحدها براً 4 دول مجاورة."
+    ],
+    "fact": "عاصمتها Riga."
+  },
+  {
+    "iso": "LAO",
+    "name_ar": "لاوس",
+    "name_en": "Laos",
+    "alt_names": [
+      "لاوس",
+      "جمهورية لاوس الديمقراطية الشعبية",
+      "Laos",
+      "Lao People's Democratic Republic",
+      "LA",
+      "Lao",
+      "Sathalanalat Paxathipatai Paxaxon Lao"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "South-Eastern Asia",
+    "capital": "Vientiane",
+    "neighbours": [
+      "MMR",
+      "KHM",
+      "CHN",
+      "THA",
+      "VNM"
+    ],
+    "lat": 18,
+    "lng": 105,
+    "area": 236800,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم South-Eastern Asia.",
+      "عاصمتها هي مدينة Vientiane.",
+      "تحدها براً 5 دول مجاورة."
+    ],
+    "fact": "عاصمتها Vientiane."
+  },
+  {
+    "iso": "KGZ",
+    "name_ar": "قيرغيزستان",
+    "name_en": "Kyrgyzstan",
+    "alt_names": [
+      "قيرغيزستان",
+      "الجمهورية القيرغيزية",
+      "Kyrgyzstan",
+      "Kyrgyz Republic",
+      "KG",
+      "Киргизия",
+      "Кыргыз Республикасы",
+      "Kyrgyz Respublikasy"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Central Asia",
+    "capital": "Bishkek",
+    "neighbours": [
+      "CHN",
+      "KAZ",
+      "TJK",
+      "UZB"
+    ],
+    "lat": 41,
+    "lng": 75,
+    "area": 199951,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Central Asia.",
+      "عاصمتها هي مدينة Bishkek.",
+      "تحدها براً 4 دول مجاورة."
+    ],
+    "fact": "عاصمتها Bishkek."
+  },
+  {
+    "iso": "KWT",
+    "name_ar": "الكويت",
+    "name_en": "Kuwait",
+    "alt_names": [
+      "الكويت",
+      "دولة الكويت",
+      "Kuwait",
+      "State of Kuwait",
+      "KW",
+      "Dawlat al-Kuwait"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Western Asia",
+    "capital": "Kuwait City",
+    "neighbours": [
+      "IRQ",
+      "SAU"
+    ],
+    "lat": 29.5,
+    "lng": 45.75,
+    "area": 17818,
+    "difficulty": "easy",
+    "is_arab_world": true,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Asia.",
+      "عاصمتها هي مدينة Kuwait City.",
+      "تحدها براً 2 دول مجاورة."
+    ],
+    "fact": "عاصمتها Kuwait City."
+  },
+  {
+    "iso": "KIR",
+    "name_ar": "كيريباتي",
+    "name_en": "Kiribati",
+    "alt_names": [
+      "كيريباتي",
+      "جمهورية كيريباتي",
+      "Kiribati",
+      "Independent and Sovereign Republic of Kiribati",
+      "KI",
+      "Republic of Kiribati",
+      "Ribaberiki Kiribati"
+    ],
+    "continent": "Oceania",
+    "continent_ar": "أوقيانوسيا",
+    "region": "Micronesia",
+    "capital": "South Tarawa",
+    "neighbours": [],
+    "lat": 1.41666666,
+    "lng": 173,
+    "area": 811,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوقيانوسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Micronesia.",
+      "عاصمتها هي مدينة South Tarawa.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها South Tarawa."
+  },
+  {
+    "iso": "KEN",
+    "name_ar": "كينيا",
+    "name_en": "Kenya",
+    "alt_names": [
+      "كينيا",
+      "جمهورية كينيا",
+      "Kenya",
+      "Republic of Kenya",
+      "KE",
+      "Jamhuri ya Kenya"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Eastern Africa",
+    "capital": "Nairobi",
+    "neighbours": [
+      "ETH",
+      "SOM",
+      "SSD",
+      "TZA",
+      "UGA"
+    ],
+    "lat": 1,
+    "lng": 38,
+    "area": 580367,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Eastern Africa.",
+      "عاصمتها هي مدينة Nairobi.",
+      "تحدها براً 5 دول مجاورة."
+    ],
+    "fact": "عاصمتها Nairobi."
+  },
+  {
+    "iso": "KAZ",
+    "name_ar": "كازاخستان",
+    "name_en": "Kazakhstan",
+    "alt_names": [
+      "كازاخستان",
+      "جمهورية كازاخستان",
+      "Kazakhstan",
+      "Republic of Kazakhstan",
+      "KZ",
+      "Qazaqstan",
+      "Казахстан",
+      "Қазақстан Республикасы",
+      "Qazaqstan Respublïkası",
+      "Республика Казахстан",
+      "Respublika Kazakhstan"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Central Asia",
+    "capital": "Astana",
+    "neighbours": [
+      "CHN",
+      "KGZ",
+      "RUS",
+      "TKM",
+      "UZB"
+    ],
+    "lat": 48,
+    "lng": 68,
+    "area": 2724900,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Central Asia.",
+      "عاصمتها هي مدينة Astana.",
+      "تحدها براً 5 دول مجاورة."
+    ],
+    "fact": "عاصمتها Astana."
+  },
+  {
+    "iso": "JOR",
+    "name_ar": "الأردن",
+    "name_en": "Jordan",
+    "alt_names": [
+      "الأردن",
+      "المملكة الأردنية الهاشمية",
+      "Jordan",
+      "Hashemite Kingdom of Jordan",
+      "JO",
+      "al-Mamlakah al-Urdunīyah al-Hāshimīyah"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Western Asia",
+    "capital": "Amman",
+    "neighbours": [
+      "IRQ",
+      "ISR",
+      "PSE",
+      "SAU",
+      "SYR"
+    ],
+    "lat": 31,
+    "lng": 36,
+    "area": 89342,
+    "difficulty": "easy",
+    "is_arab_world": true,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Asia.",
+      "عاصمتها هي مدينة Amman.",
+      "تحدها براً 5 دول مجاورة."
+    ],
+    "fact": "عاصمتها Amman."
+  },
+  {
+    "iso": "JPN",
+    "name_ar": "اليابان",
+    "name_en": "Japan",
+    "alt_names": [
+      "اليابان",
+      "Japan",
+      "JP",
+      "Nippon",
+      "Nihon"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Eastern Asia",
+    "capital": "Tokyo",
+    "neighbours": [],
+    "lat": 36,
+    "lng": 138,
+    "area": 377930,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Eastern Asia.",
+      "عاصمتها هي مدينة Tokyo.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Tokyo."
+  },
+  {
+    "iso": "JAM",
+    "name_ar": "جامايكا",
+    "name_en": "Jamaica",
+    "alt_names": [
+      "جامايكا",
+      "Jamaica",
+      "JM"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "Caribbean",
+    "capital": "Kingston",
+    "neighbours": [],
+    "lat": 18.25,
+    "lng": -77.5,
+    "area": 10991,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Caribbean.",
+      "عاصمتها هي مدينة Kingston.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Kingston."
+  },
+  {
+    "iso": "ITA",
+    "name_ar": "إيطاليا",
+    "name_en": "Italy",
+    "alt_names": [
+      "إيطاليا",
+      "الجمهورية الإيطالية",
+      "Italy",
+      "Italian Republic",
+      "IT",
+      "Repubblica italiana"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Southern Europe",
+    "capital": "Rome",
+    "neighbours": [
+      "AUT",
+      "FRA",
+      "SMR",
+      "SVN",
+      "CHE",
+      "VAT"
+    ],
+    "lat": 42.83333333,
+    "lng": 12.83333333,
+    "area": 301336,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Southern Europe.",
+      "عاصمتها هي مدينة Rome.",
+      "تحدها براً 6 دول مجاورة."
+    ],
+    "fact": "عاصمتها Rome."
+  },
+  {
+    "iso": "ISR",
+    "name_ar": "إسرائيل",
+    "name_en": "Israel",
+    "alt_names": [
+      "إسرائيل",
+      "دولة إسرائيل",
+      "Israel",
+      "State of Israel",
+      "IL",
+      "Medīnat Yisrā'el"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Western Asia",
+    "capital": "Jerusalem",
+    "neighbours": [
+      "EGY",
+      "JOR",
+      "LBN",
+      "PSE",
+      "SYR"
+    ],
+    "lat": 31.47,
+    "lng": 35.13,
+    "area": 20770,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Asia.",
+      "عاصمتها هي مدينة Jerusalem.",
+      "تحدها براً 5 دول مجاورة."
+    ],
+    "fact": "عاصمتها Jerusalem."
+  },
+  {
+    "iso": "PSE",
+    "name_ar": "فلسطين",
+    "name_en": "Palestine",
+    "alt_names": [
+      "فلسطين",
+      "دولة فلسطين",
+      "Palestine",
+      "State of Palestine",
+      "PS",
+      "Palestine, State of",
+      "Dawlat Filasṭin"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Western Asia",
+    "capital": "Ramallah",
+    "neighbours": [
+      "ISR",
+      "EGY",
+      "JOR"
+    ],
+    "lat": 31.9,
+    "lng": 35.2,
+    "area": 6220,
+    "difficulty": "easy",
+    "is_arab_world": true,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Asia.",
+      "عاصمتها هي مدينة Ramallah.",
+      "تحدها براً 3 دول مجاورة."
+    ],
+    "fact": "عاصمتها Ramallah."
+  },
+  {
+    "iso": "IRL",
+    "name_ar": "أيرلندا",
+    "name_en": "Ireland",
+    "alt_names": [
+      "أيرلندا",
+      "جمهورية أيرلندا",
+      "Ireland",
+      "Republic of Ireland",
+      "IE",
+      "Éire",
+      "Poblacht na hÉireann"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Northern Europe",
+    "capital": "Dublin",
+    "neighbours": [
+      "GBR"
+    ],
+    "lat": 53,
+    "lng": -8,
+    "area": 70273,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Northern Europe.",
+      "عاصمتها هي مدينة Dublin.",
+      "تحدها براً 1 دول مجاورة."
+    ],
+    "fact": "عاصمتها Dublin."
+  },
+  {
+    "iso": "IRQ",
+    "name_ar": "العراق",
+    "name_en": "Iraq",
+    "alt_names": [
+      "العراق",
+      "جمهورية العراق",
+      "Iraq",
+      "Republic of Iraq",
+      "IQ",
+      "Jumhūriyyat al-‘Irāq"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Western Asia",
+    "capital": "Baghdad",
+    "neighbours": [
+      "IRN",
+      "JOR",
+      "KWT",
+      "SAU",
+      "SYR",
+      "TUR"
+    ],
+    "lat": 33,
+    "lng": 44,
+    "area": 438317,
+    "difficulty": "easy",
+    "is_arab_world": true,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Asia.",
+      "عاصمتها هي مدينة Baghdad.",
+      "تحدها براً 6 دول مجاورة."
+    ],
+    "fact": "عاصمتها Baghdad."
+  },
+  {
+    "iso": "IRN",
+    "name_ar": "إيران",
+    "name_en": "Iran",
+    "alt_names": [
+      "إيران",
+      "جمهورية إيران الإسلامية",
+      "Iran",
+      "Islamic Republic of Iran",
+      "IR",
+      "Iran, Islamic Republic of",
+      "Jomhuri-ye Eslāmi-ye Irān"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Southern Asia",
+    "capital": "Tehran",
+    "neighbours": [
+      "AFG",
+      "ARM",
+      "AZE",
+      "IRQ",
+      "PAK",
+      "TUR",
+      "TKM"
+    ],
+    "lat": 32,
+    "lng": 53,
+    "area": 1648195,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Southern Asia.",
+      "عاصمتها هي مدينة Tehran.",
+      "تحدها براً 7 دول مجاورة."
+    ],
+    "fact": "عاصمتها Tehran."
+  },
+  {
+    "iso": "IDN",
+    "name_ar": "إندونيسيا",
+    "name_en": "Indonesia",
+    "alt_names": [
+      "إندونيسيا",
+      "جمهورية إندونيسيا",
+      "Indonesia",
+      "Republic of Indonesia",
+      "ID",
+      "Republik Indonesia"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "South-Eastern Asia",
+    "capital": "Jakarta",
+    "neighbours": [
+      "TLS",
+      "MYS",
+      "PNG"
+    ],
+    "lat": -5,
+    "lng": 120,
+    "area": 1904569,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم South-Eastern Asia.",
+      "عاصمتها هي مدينة Jakarta.",
+      "تحدها براً 3 دول مجاورة."
+    ],
+    "fact": "عاصمتها Jakarta."
+  },
+  {
+    "iso": "IND",
+    "name_ar": "الهند",
+    "name_en": "India",
+    "alt_names": [
+      "الهند",
+      "جمهورية الهند",
+      "India",
+      "Republic of India",
+      "IN",
+      "Bhārat",
+      "Bharat Ganrajya",
+      "இந்தியா"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Southern Asia",
+    "capital": "New Delhi",
+    "neighbours": [
+      "BGD",
+      "BTN",
+      "MMR",
+      "CHN",
+      "NPL",
+      "PAK"
+    ],
+    "lat": 20,
+    "lng": 77,
+    "area": 3287590,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Southern Asia.",
+      "عاصمتها هي مدينة New Delhi.",
+      "تحدها براً 6 دول مجاورة."
+    ],
+    "fact": "عاصمتها New Delhi."
+  },
+  {
+    "iso": "ISL",
+    "name_ar": "آيسلندا",
+    "name_en": "Iceland",
+    "alt_names": [
+      "آيسلندا",
+      "Iceland",
+      "IS",
+      "Island",
+      "Republic of Iceland",
+      "Lýðveldið Ísland"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Northern Europe",
+    "capital": "Reykjavik",
+    "neighbours": [],
+    "lat": 65,
+    "lng": -18,
+    "area": 103000,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Northern Europe.",
+      "عاصمتها هي مدينة Reykjavik.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Reykjavik."
+  },
+  {
+    "iso": "HUN",
+    "name_ar": "المجر",
+    "name_en": "Hungary",
+    "alt_names": [
+      "المجر",
+      "الجمهورية المجرية",
+      "Hungary",
+      "HU"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Central Europe",
+    "capital": "Budapest",
+    "neighbours": [
+      "AUT",
+      "HRV",
+      "ROU",
+      "SRB",
+      "SVK",
+      "SVN",
+      "UKR"
+    ],
+    "lat": 47,
+    "lng": 20,
+    "area": 93028,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Central Europe.",
+      "عاصمتها هي مدينة Budapest.",
+      "تحدها براً 7 دول مجاورة."
+    ],
+    "fact": "عاصمتها Budapest."
+  },
+  {
+    "iso": "HND",
+    "name_ar": "هندوراس",
+    "name_en": "Honduras",
+    "alt_names": [
+      "هندوراس",
+      "جمهورية هندوراس",
+      "Honduras",
+      "Republic of Honduras",
+      "HN",
+      "República de Honduras"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "Central America",
+    "capital": "Tegucigalpa",
+    "neighbours": [
+      "GTM",
+      "SLV",
+      "NIC"
+    ],
+    "lat": 15,
+    "lng": -86.5,
+    "area": 112492,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Central America.",
+      "عاصمتها هي مدينة Tegucigalpa.",
+      "تحدها براً 3 دول مجاورة."
+    ],
+    "fact": "عاصمتها Tegucigalpa."
+  },
+  {
+    "iso": "HTI",
+    "name_ar": "هايتي",
+    "name_en": "Haiti",
+    "alt_names": [
+      "هايتي",
+      "جمهورية هايتي",
+      "Haiti",
+      "Republic of Haiti",
+      "HT",
+      "République d'Haïti",
+      "Repiblik Ayiti"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "Caribbean",
+    "capital": "Port-au-Prince",
+    "neighbours": [
+      "DOM"
+    ],
+    "lat": 19,
+    "lng": -72.41666666,
+    "area": 27750,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Caribbean.",
+      "عاصمتها هي مدينة Port-au-Prince.",
+      "تحدها براً 1 دول مجاورة."
+    ],
+    "fact": "عاصمتها Port-au-Prince."
+  },
+  {
+    "iso": "GUY",
+    "name_ar": "غيانا",
+    "name_en": "Guyana",
+    "alt_names": [
+      "غيانا",
+      "جمهورية غيانا التعاونية",
+      "Guyana",
+      "Co-operative Republic of Guyana",
+      "GY"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "South America",
+    "capital": "Georgetown",
+    "neighbours": [
+      "BRA",
+      "SUR",
+      "VEN"
+    ],
+    "lat": 5,
+    "lng": -59,
+    "area": 214969,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم South America.",
+      "عاصمتها هي مدينة Georgetown.",
+      "تحدها براً 3 دول مجاورة."
+    ],
+    "fact": "عاصمتها Georgetown."
+  },
+  {
+    "iso": "GNB",
+    "name_ar": "غينيا بيساو",
+    "name_en": "Guinea-Bissau",
+    "alt_names": [
+      "غينيا بيساو",
+      "جمهورية غينيا بيساو",
+      "Guinea-Bissau",
+      "Republic of Guinea-Bissau",
+      "GW",
+      "República da Guiné-Bissau"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Western Africa",
+    "capital": "Bissau",
+    "neighbours": [
+      "GIN",
+      "SEN"
+    ],
+    "lat": 12,
+    "lng": -15,
+    "area": 36125,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Africa.",
+      "عاصمتها هي مدينة Bissau.",
+      "تحدها براً 2 دول مجاورة."
+    ],
+    "fact": "عاصمتها Bissau."
+  },
+  {
+    "iso": "GIN",
+    "name_ar": "غينيا",
+    "name_en": "Guinea",
+    "alt_names": [
+      "غينيا",
+      "جمهورية غينيا",
+      "Guinea",
+      "Republic of Guinea",
+      "GN",
+      "République de Guinée"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Western Africa",
+    "capital": "Conakry",
+    "neighbours": [
+      "CIV",
+      "GNB",
+      "LBR",
+      "MLI",
+      "SEN",
+      "SLE"
+    ],
+    "lat": 11,
+    "lng": -10,
+    "area": 245857,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Africa.",
+      "عاصمتها هي مدينة Conakry.",
+      "تحدها براً 6 دول مجاورة."
+    ],
+    "fact": "عاصمتها Conakry."
+  },
+  {
+    "iso": "GTM",
+    "name_ar": "غواتيمالا",
+    "name_en": "Guatemala",
+    "alt_names": [
+      "غواتيمالا",
+      "جمهورية غواتيمالا",
+      "Guatemala",
+      "Republic of Guatemala",
+      "GT"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "Central America",
+    "capital": "Guatemala City",
+    "neighbours": [
+      "BLZ",
+      "SLV",
+      "HND",
+      "MEX"
+    ],
+    "lat": 15.5,
+    "lng": -90.25,
+    "area": 108889,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Central America.",
+      "عاصمتها هي مدينة Guatemala City.",
+      "تحدها براً 4 دول مجاورة."
+    ],
+    "fact": "عاصمتها Guatemala City."
+  },
+  {
+    "iso": "GRD",
+    "name_ar": "غرينادا",
+    "name_en": "Grenada",
+    "alt_names": [
+      "غرينادا",
+      "Grenada",
+      "GD"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "Caribbean",
+    "capital": "St. George's",
+    "neighbours": [],
+    "lat": 12.11666666,
+    "lng": -61.66666666,
+    "area": 344,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Caribbean.",
+      "عاصمتها هي مدينة St. George's.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها St. George's."
+  },
+  {
+    "iso": "GRC",
+    "name_ar": "اليونان",
+    "name_en": "Greece",
+    "alt_names": [
+      "اليونان",
+      "الجمهورية الهيلينية",
+      "Greece",
+      "Hellenic Republic",
+      "GR",
+      "Elláda",
+      "Ελληνική Δημοκρατία"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Southern Europe",
+    "capital": "Athens",
+    "neighbours": [
+      "ALB",
+      "BGR",
+      "TUR",
+      "MKD"
+    ],
+    "lat": 39,
+    "lng": 22,
+    "area": 131990,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Southern Europe.",
+      "عاصمتها هي مدينة Athens.",
+      "تحدها براً 4 دول مجاورة."
+    ],
+    "fact": "عاصمتها Athens."
+  },
+  {
+    "iso": "GHA",
+    "name_ar": "غانا",
+    "name_en": "Ghana",
+    "alt_names": [
+      "غانا",
+      "جمهورية غانا",
+      "Ghana",
+      "Republic of Ghana",
+      "GH"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Western Africa",
+    "capital": "Accra",
+    "neighbours": [
+      "BFA",
+      "CIV",
+      "TGO"
+    ],
+    "lat": 8,
+    "lng": -2,
+    "area": 238533,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Africa.",
+      "عاصمتها هي مدينة Accra.",
+      "تحدها براً 3 دول مجاورة."
+    ],
+    "fact": "عاصمتها Accra."
+  },
+  {
+    "iso": "DEU",
+    "name_ar": "ألمانيا",
+    "name_en": "Germany",
+    "alt_names": [
+      "ألمانيا",
+      "جمهورية ألمانيا الاتحادية",
+      "Germany",
+      "Federal Republic of Germany",
+      "DE",
+      "Bundesrepublik Deutschland"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Western Europe",
+    "capital": "Berlin",
+    "neighbours": [
+      "AUT",
+      "BEL",
+      "CZE",
+      "DNK",
+      "FRA",
+      "LUX",
+      "NLD",
+      "POL",
+      "CHE"
+    ],
+    "lat": 51,
+    "lng": 9,
+    "area": 357114,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Europe.",
+      "عاصمتها هي مدينة Berlin.",
+      "تحدها براً 9 دول مجاورة."
+    ],
+    "fact": "عاصمتها Berlin."
+  },
+  {
+    "iso": "GEO",
+    "name_ar": "جورجيا",
+    "name_en": "Georgia",
+    "alt_names": [
+      "جورجيا",
+      "Georgia",
+      "GE",
+      "Sakartvelo"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Western Asia",
+    "capital": "Tbilisi",
+    "neighbours": [
+      "ARM",
+      "AZE",
+      "RUS",
+      "TUR"
+    ],
+    "lat": 42,
+    "lng": 43.5,
+    "area": 69700,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Asia.",
+      "عاصمتها هي مدينة Tbilisi.",
+      "تحدها براً 4 دول مجاورة."
+    ],
+    "fact": "عاصمتها Tbilisi."
+  },
+  {
+    "iso": "GMB",
+    "name_ar": "غامبيا",
+    "name_en": "Gambia",
+    "alt_names": [
+      "غامبيا",
+      "جمهورية غامبيا",
+      "Gambia",
+      "Republic of the Gambia",
+      "GM"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Western Africa",
+    "capital": "Banjul",
+    "neighbours": [
+      "SEN"
+    ],
+    "lat": 13.46666666,
+    "lng": -16.56666666,
+    "area": 10689,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Africa.",
+      "عاصمتها هي مدينة Banjul.",
+      "تحدها براً 1 دول مجاورة."
+    ],
+    "fact": "عاصمتها Banjul."
+  },
+  {
+    "iso": "GAB",
+    "name_ar": "الغابون",
+    "name_en": "Gabon",
+    "alt_names": [
+      "الغابون",
+      "جمهورية الغابون",
+      "Gabon",
+      "Gabonese Republic",
+      "GA",
+      "République Gabonaise"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Middle Africa",
+    "capital": "Libreville",
+    "neighbours": [
+      "CMR",
+      "COG",
+      "GNQ"
+    ],
+    "lat": -1,
+    "lng": 11.75,
+    "area": 267668,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Middle Africa.",
+      "عاصمتها هي مدينة Libreville.",
+      "تحدها براً 3 دول مجاورة."
+    ],
+    "fact": "عاصمتها Libreville."
+  },
+  {
+    "iso": "FRA",
+    "name_ar": "فرنسا",
+    "name_en": "France",
+    "alt_names": [
+      "فرنسا",
+      "الجمهورية الفرنسية",
+      "France",
+      "French Republic",
+      "FR",
+      "République française"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Western Europe",
+    "capital": "Paris",
+    "neighbours": [
+      "AND",
+      "BEL",
+      "DEU",
+      "ITA",
+      "LUX",
+      "MCO",
+      "ESP",
+      "CHE"
+    ],
+    "lat": 46,
+    "lng": 2,
+    "area": 551695,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Europe.",
+      "عاصمتها هي مدينة Paris.",
+      "تحدها براً 8 دول مجاورة."
+    ],
+    "fact": "عاصمتها Paris."
+  },
+  {
+    "iso": "SPM",
+    "name_ar": "سان بيير وميكلون",
+    "name_en": "Saint Pierre and Miquelon",
+    "alt_names": [
+      "سان بيير وميكلون",
+      "Saint Pierre and Miquelon",
+      "PM",
+      "Collectivité territoriale de Saint-Pierre-et-Miquelon"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "North America",
+    "capital": "Saint-Pierre",
+    "neighbours": [],
+    "lat": 46.83333333,
+    "lng": -56.33333333,
+    "area": 242,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم North America.",
+      "عاصمتها هي مدينة Saint-Pierre.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Saint-Pierre."
+  },
+  {
+    "iso": "WLF",
+    "name_ar": "واليس وفوتونا",
+    "name_en": "Wallis and Futuna",
+    "alt_names": [
+      "واليس وفوتونا",
+      "إقليم جزر واليس وفوتونا",
+      "Wallis and Futuna",
+      "Territory of the Wallis and Futuna Islands",
+      "WF",
+      "Territoire des îles Wallis et Futuna"
+    ],
+    "continent": "Oceania",
+    "continent_ar": "أوقيانوسيا",
+    "region": "Polynesia",
+    "capital": "Mata-Utu",
+    "neighbours": [],
+    "lat": -13.3,
+    "lng": -176.2,
+    "area": 142,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوقيانوسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Polynesia.",
+      "عاصمتها هي مدينة Mata-Utu.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Mata-Utu."
+  },
+  {
+    "iso": "MAF",
+    "name_ar": "سانت مارتن",
+    "name_en": "Saint Martin",
+    "alt_names": [
+      "سانت مارتن",
+      "Saint Martin",
+      "MF",
+      "Collectivity of Saint Martin",
+      "Collectivité de Saint-Martin",
+      "Saint Martin (French part)"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "Caribbean",
+    "capital": "Marigot",
+    "neighbours": [
+      "SXM"
+    ],
+    "lat": 18.08333333,
+    "lng": -63.95,
+    "area": 53,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Caribbean.",
+      "عاصمتها هي مدينة Marigot.",
+      "تحدها براً 1 دول مجاورة."
+    ],
+    "fact": "عاصمتها Marigot."
+  },
+  {
+    "iso": "BLM",
+    "name_ar": "سان بارتليمي",
+    "name_en": "Saint Barthélemy",
+    "alt_names": [
+      "سان بارتليمي",
+      "التجمع الإقليمي لسانت بارتيليمي",
+      "Saint Barthélemy",
+      "Collectivity of Saint Barthélemy",
+      "BL",
+      "St. Barthelemy",
+      "Collectivité de Saint-Barthélemy"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "Caribbean",
+    "capital": "Gustavia",
+    "neighbours": [],
+    "lat": 18.5,
+    "lng": -63.41666666,
+    "area": 21,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Caribbean.",
+      "عاصمتها هي مدينة Gustavia.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Gustavia."
+  },
+  {
+    "iso": "PYF",
+    "name_ar": "بولينزيا الفرنسية",
+    "name_en": "French Polynesia",
+    "alt_names": [
+      "بولينزيا الفرنسية",
+      "French Polynesia",
+      "PF",
+      "Polynésie française",
+      "Pōrīnetia Farāni"
+    ],
+    "continent": "Oceania",
+    "continent_ar": "أوقيانوسيا",
+    "region": "Polynesia",
+    "capital": "Papeetē",
+    "neighbours": [],
+    "lat": -15,
+    "lng": -140,
+    "area": 4167,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوقيانوسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Polynesia.",
+      "عاصمتها هي مدينة Papeetē.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Papeetē."
+  },
+  {
+    "iso": "NCL",
+    "name_ar": "كاليدونيا الجديدة",
+    "name_en": "New Caledonia",
+    "alt_names": [
+      "كاليدونيا الجديدة",
+      "New Caledonia",
+      "NC"
+    ],
+    "continent": "Oceania",
+    "continent_ar": "أوقيانوسيا",
+    "region": "Melanesia",
+    "capital": "Nouméa",
+    "neighbours": [],
+    "lat": -21.5,
+    "lng": 165.5,
+    "area": 18575,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوقيانوسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Melanesia.",
+      "عاصمتها هي مدينة Nouméa.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Nouméa."
+  },
+  {
+    "iso": "ATF",
+    "name_ar": "أراض فرنسية جنوبية وأنتارتيكية",
+    "name_en": "French Southern and Antarctic Lands",
+    "alt_names": [
+      "أراض فرنسية جنوبية وأنتارتيكية",
+      "مقاطعات وأقاليم ما وراء البحار الفرنسية",
+      "French Southern and Antarctic Lands",
+      "Territory of the French Southern and Antarctic Lands",
+      "TF",
+      "French Southern Territories"
+    ],
+    "continent": "Antarctic",
+    "continent_ar": "Antarctic",
+    "region": "",
+    "capital": "Port-aux-Français",
+    "neighbours": [],
+    "lat": -49.25,
+    "lng": 69.167,
+    "area": 7747,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Antarctic.",
+      "عاصمتها هي مدينة Port-aux-Français.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Port-aux-Français."
+  },
+  {
+    "iso": "ALA",
+    "name_ar": "جزر أولاند",
+    "name_en": "Åland Islands",
+    "alt_names": [
+      "جزر أولاند",
+      "Åland Islands",
+      "AX",
+      "Aaland",
+      "Aland",
+      "Ahvenanmaa"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Northern Europe",
+    "capital": "Mariehamn",
+    "neighbours": [],
+    "lat": 60.116667,
+    "lng": 19.9,
+    "area": 1580,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Northern Europe.",
+      "عاصمتها هي مدينة Mariehamn.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Mariehamn."
+  },
+  {
+    "iso": "FIN",
+    "name_ar": "فنلندا",
+    "name_en": "Finland",
+    "alt_names": [
+      "فنلندا",
+      "جمهورية فنلندا",
+      "Finland",
+      "Republic of Finland",
+      "FI",
+      "Suomi",
+      "Suomen tasavalta",
+      "Republiken Finland"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Northern Europe",
+    "capital": "Helsinki",
+    "neighbours": [
+      "NOR",
+      "SWE",
+      "RUS"
+    ],
+    "lat": 64,
+    "lng": 26,
+    "area": 338424,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Northern Europe.",
+      "عاصمتها هي مدينة Helsinki.",
+      "تحدها براً 3 دول مجاورة."
+    ],
+    "fact": "عاصمتها Helsinki."
+  },
+  {
+    "iso": "FJI",
+    "name_ar": "فيجي",
+    "name_en": "Fiji",
+    "alt_names": [
+      "فيجي",
+      "جمهورية جزر فيجي",
+      "Fiji",
+      "Republic of Fiji",
+      "FJ",
+      "Viti",
+      "Matanitu ko Viti",
+      "Fijī Gaṇarājya"
+    ],
+    "continent": "Oceania",
+    "continent_ar": "أوقيانوسيا",
+    "region": "Melanesia",
+    "capital": "Suva",
+    "neighbours": [],
+    "lat": -18,
+    "lng": 175,
+    "area": 18272,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوقيانوسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Melanesia.",
+      "عاصمتها هي مدينة Suva.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Suva."
+  },
+  {
+    "iso": "ETH",
+    "name_ar": "إثيوبيا",
+    "name_en": "Ethiopia",
+    "alt_names": [
+      "إثيوبيا",
+      "جمهورية إثيوبيا الفدرالية الديموقراطية",
+      "Ethiopia",
+      "Federal Democratic Republic of Ethiopia",
+      "ET",
+      "ʾĪtyōṗṗyā",
+      "የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Eastern Africa",
+    "capital": "Addis Ababa",
+    "neighbours": [
+      "DJI",
+      "ERI",
+      "KEN",
+      "SOM",
+      "SSD",
+      "SDN"
+    ],
+    "lat": 8,
+    "lng": 38,
+    "area": 1104300,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Eastern Africa.",
+      "عاصمتها هي مدينة Addis Ababa.",
+      "تحدها براً 6 دول مجاورة."
+    ],
+    "fact": "عاصمتها Addis Ababa."
+  },
+  {
+    "iso": "EST",
+    "name_ar": "إستونيا",
+    "name_en": "Estonia",
+    "alt_names": [
+      "إستونيا",
+      "جمهورية إستونيا",
+      "Estonia",
+      "Republic of Estonia",
+      "EE",
+      "Eesti",
+      "Eesti Vabariik"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Northern Europe",
+    "capital": "Tallinn",
+    "neighbours": [
+      "LVA",
+      "RUS"
+    ],
+    "lat": 59,
+    "lng": 26,
+    "area": 45227,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Northern Europe.",
+      "عاصمتها هي مدينة Tallinn.",
+      "تحدها براً 2 دول مجاورة."
+    ],
+    "fact": "عاصمتها Tallinn."
+  },
+  {
+    "iso": "ERI",
+    "name_ar": "إريتريا",
+    "name_en": "Eritrea",
+    "alt_names": [
+      "إريتريا",
+      "دولة إريتريا",
+      "Eritrea",
+      "State of Eritrea",
+      "ER",
+      "ሃገረ ኤርትራ",
+      "Dawlat Iritriyá",
+      "ʾErtrā",
+      "Iritriyā"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Eastern Africa",
+    "capital": "Asmara",
+    "neighbours": [
+      "DJI",
+      "ETH",
+      "SDN"
+    ],
+    "lat": 15,
+    "lng": 39,
+    "area": 117600,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Eastern Africa.",
+      "عاصمتها هي مدينة Asmara.",
+      "تحدها براً 3 دول مجاورة."
+    ],
+    "fact": "عاصمتها Asmara."
+  },
+  {
+    "iso": "GNQ",
+    "name_ar": "غينيا الاستوائية",
+    "name_en": "Equatorial Guinea",
+    "alt_names": [
+      "غينيا الاستوائية",
+      "جمهورية غينيا الاستوائية",
+      "Equatorial Guinea",
+      "Republic of Equatorial Guinea",
+      "GQ",
+      "República de Guinea Ecuatorial",
+      "République de Guinée équatoriale",
+      "República da Guiné Equatorial"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Middle Africa",
+    "capital": "Ciudad de la Paz",
+    "neighbours": [
+      "CMR",
+      "GAB"
+    ],
+    "lat": 2,
+    "lng": 10,
+    "area": 28051,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Middle Africa.",
+      "عاصمتها هي مدينة Ciudad de la Paz.",
+      "تحدها براً 2 دول مجاورة."
+    ],
+    "fact": "عاصمتها Ciudad de la Paz."
+  },
+  {
+    "iso": "SLV",
+    "name_ar": "السلفادور",
+    "name_en": "El Salvador",
+    "alt_names": [
+      "السلفادور",
+      "جمهورية السلفادور",
+      "El Salvador",
+      "Republic of El Salvador",
+      "SV",
+      "República de El Salvador"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "Central America",
+    "capital": "San Salvador",
+    "neighbours": [
+      "GTM",
+      "HND"
+    ],
+    "lat": 13.83333333,
+    "lng": -88.91666666,
+    "area": 21041,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Central America.",
+      "عاصمتها هي مدينة San Salvador.",
+      "تحدها براً 2 دول مجاورة."
+    ],
+    "fact": "عاصمتها San Salvador."
+  },
+  {
+    "iso": "EGY",
+    "name_ar": "مصر",
+    "name_en": "Egypt",
+    "alt_names": [
+      "مصر",
+      "جمهورية مصر العربية",
+      "Egypt",
+      "Arab Republic of Egypt",
+      "EG"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Northern Africa",
+    "capital": "Cairo",
+    "neighbours": [
+      "ISR",
+      "LBY",
+      "PSE",
+      "SDN"
+    ],
+    "lat": 27,
+    "lng": 30,
+    "area": 1002450,
+    "difficulty": "easy",
+    "is_arab_world": true,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Northern Africa.",
+      "عاصمتها هي مدينة Cairo.",
+      "تحدها براً 4 دول مجاورة."
+    ],
+    "fact": "عاصمتها Cairo."
+  },
+  {
+    "iso": "ECU",
+    "name_ar": "الإكوادور",
+    "name_en": "Ecuador",
+    "alt_names": [
+      "الإكوادور",
+      "جمهورية الإكوادور",
+      "Ecuador",
+      "Republic of Ecuador",
+      "EC",
+      "República del Ecuador"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "South America",
+    "capital": "Quito",
+    "neighbours": [
+      "COL",
+      "PER"
+    ],
+    "lat": -2,
+    "lng": -77.5,
+    "area": 276841,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم South America.",
+      "عاصمتها هي مدينة Quito.",
+      "تحدها براً 2 دول مجاورة."
+    ],
+    "fact": "عاصمتها Quito."
+  },
+  {
+    "iso": "DOM",
+    "name_ar": "جمهورية الدومينيكان",
+    "name_en": "Dominican Republic",
+    "alt_names": [
+      "جمهورية الدومينيكان",
+      "Dominican Republic",
+      "DO"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "Caribbean",
+    "capital": "Santo Domingo",
+    "neighbours": [
+      "HTI"
+    ],
+    "lat": 19,
+    "lng": -70.66666666,
+    "area": 48671,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Caribbean.",
+      "عاصمتها هي مدينة Santo Domingo.",
+      "تحدها براً 1 دول مجاورة."
+    ],
+    "fact": "عاصمتها Santo Domingo."
+  },
+  {
+    "iso": "DMA",
+    "name_ar": "دومينيكا",
+    "name_en": "Dominica",
+    "alt_names": [
+      "دومينيكا",
+      "كومونولث دومينيكا",
+      "Dominica",
+      "Commonwealth of Dominica",
+      "DM",
+      "Dominique",
+      "Wai‘tu kubuli"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "Caribbean",
+    "capital": "Roseau",
+    "neighbours": [],
+    "lat": 15.41666666,
+    "lng": -61.33333333,
+    "area": 751,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Caribbean.",
+      "عاصمتها هي مدينة Roseau.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Roseau."
+  },
+  {
+    "iso": "DJI",
+    "name_ar": "جيبوتي",
+    "name_en": "Djibouti",
+    "alt_names": [
+      "جيبوتي",
+      "جمهورية جيبوتي",
+      "Djibouti",
+      "Republic of Djibouti",
+      "DJ",
+      "Jabuuti",
+      "Gabuuti",
+      "République de Djibouti",
+      "Gabuutih Ummuuno",
+      "Jamhuuriyadda Jabuuti"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Eastern Africa",
+    "capital": "Djibouti",
+    "neighbours": [
+      "ERI",
+      "ETH",
+      "SOM"
+    ],
+    "lat": 11.5,
+    "lng": 43,
+    "area": 23200,
+    "difficulty": "easy",
+    "is_arab_world": true,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Eastern Africa.",
+      "عاصمتها هي مدينة Djibouti.",
+      "تحدها براً 3 دول مجاورة."
+    ],
+    "fact": "عاصمتها Djibouti."
+  },
+  {
+    "iso": "GRL",
+    "name_ar": "جرينلاند",
+    "name_en": "Greenland",
+    "alt_names": [
+      "جرينلاند",
+      "Greenland",
+      "GL",
+      "Grønland"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "North America",
+    "capital": "Nuuk",
+    "neighbours": [],
+    "lat": 72,
+    "lng": -40,
+    "area": 2166086,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم North America.",
+      "عاصمتها هي مدينة Nuuk.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Nuuk."
+  },
+  {
+    "iso": "FRO",
+    "name_ar": "جزر فارو",
+    "name_en": "Faroe Islands",
+    "alt_names": [
+      "جزر فارو",
+      "Faroe Islands",
+      "FO",
+      "Føroyar",
+      "Færøerne",
+      "Faeroe Islands"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Northern Europe",
+    "capital": "Tórshavn",
+    "neighbours": [],
+    "lat": 62,
+    "lng": -7,
+    "area": 1393,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Northern Europe.",
+      "عاصمتها هي مدينة Tórshavn.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Tórshavn."
+  },
+  {
+    "iso": "DNK",
+    "name_ar": "الدنمارك",
+    "name_en": "Denmark",
+    "alt_names": [
+      "الدنمارك",
+      "مملكة الدنمارك",
+      "Denmark",
+      "Kingdom of Denmark",
+      "DK",
+      "Danmark",
+      "Kongeriget Danmark"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Northern Europe",
+    "capital": "Copenhagen",
+    "neighbours": [
+      "DEU"
+    ],
+    "lat": 56,
+    "lng": 10,
+    "area": 43094,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Northern Europe.",
+      "عاصمتها هي مدينة Copenhagen.",
+      "تحدها براً 1 دول مجاورة."
+    ],
+    "fact": "عاصمتها Copenhagen."
+  },
+  {
+    "iso": "CZE",
+    "name_ar": "التشيك",
+    "name_en": "Czechia",
+    "alt_names": [
+      "التشيك",
+      "جمهورية التشيك",
+      "Czechia",
+      "Czech Republic",
+      "CZ",
+      "Česká republika",
+      "Česko"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Central Europe",
+    "capital": "Prague",
+    "neighbours": [
+      "AUT",
+      "DEU",
+      "POL",
+      "SVK"
+    ],
+    "lat": 49.75,
+    "lng": 15.5,
+    "area": 78865,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Central Europe.",
+      "عاصمتها هي مدينة Prague.",
+      "تحدها براً 4 دول مجاورة."
+    ],
+    "fact": "عاصمتها Prague."
+  },
+  {
+    "iso": "CYP",
+    "name_ar": "قبرص",
+    "name_en": "Cyprus",
+    "alt_names": [
+      "قبرص",
+      "جمهورية قبرص",
+      "Cyprus",
+      "Republic of Cyprus",
+      "CY",
+      "Kýpros",
+      "Kıbrıs",
+      "Κυπριακή Δημοκρατία",
+      "Kıbrıs Cumhuriyeti"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Southern Europe",
+    "capital": "Nicosia",
+    "neighbours": [],
+    "lat": 35,
+    "lng": 33,
+    "area": 9251,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Southern Europe.",
+      "عاصمتها هي مدينة Nicosia.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Nicosia."
+  },
+  {
+    "iso": "CUB",
+    "name_ar": "كوبا",
+    "name_en": "Cuba",
+    "alt_names": [
+      "كوبا",
+      "جمهورية كوبا",
+      "Cuba",
+      "Republic of Cuba",
+      "CU",
+      "República de Cuba"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "Caribbean",
+    "capital": "Havana",
+    "neighbours": [],
+    "lat": 21.5,
+    "lng": -80,
+    "area": 109884,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Caribbean.",
+      "عاصمتها هي مدينة Havana.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Havana."
+  },
+  {
+    "iso": "HRV",
+    "name_ar": "كرواتيا",
+    "name_en": "Croatia",
+    "alt_names": [
+      "كرواتيا",
+      "جمهورية كرواتيا",
+      "Croatia",
+      "Republic of Croatia",
+      "HR",
+      "Hrvatska",
+      "Republika Hrvatska"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Southeast Europe",
+    "capital": "Zagreb",
+    "neighbours": [
+      "BIH",
+      "HUN",
+      "MNE",
+      "SRB",
+      "SVN"
+    ],
+    "lat": 45.16666666,
+    "lng": 15.5,
+    "area": 56594,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Southeast Europe.",
+      "عاصمتها هي مدينة Zagreb.",
+      "تحدها براً 5 دول مجاورة."
+    ],
+    "fact": "عاصمتها Zagreb."
+  },
+  {
+    "iso": "CIV",
+    "name_ar": "ساحل العاج",
+    "name_en": "Ivory Coast",
+    "alt_names": [
+      "ساحل العاج",
+      "جمهورية ساحل العاج",
+      "Ivory Coast",
+      "Republic of Côte d'Ivoire",
+      "CI",
+      "Côte d'Ivoire",
+      "Cote d'Ivoire",
+      "République de Côte d'Ivoire"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Western Africa",
+    "capital": "Yamoussoukro",
+    "neighbours": [
+      "BFA",
+      "GHA",
+      "GIN",
+      "LBR",
+      "MLI"
+    ],
+    "lat": 8,
+    "lng": -5,
+    "area": 322463,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Africa.",
+      "عاصمتها هي مدينة Yamoussoukro.",
+      "تحدها براً 5 دول مجاورة."
+    ],
+    "fact": "عاصمتها Yamoussoukro."
+  },
+  {
+    "iso": "CRI",
+    "name_ar": "كوستاريكا",
+    "name_en": "Costa Rica",
+    "alt_names": [
+      "كوستاريكا",
+      "جمهورية كوستاريكا",
+      "Costa Rica",
+      "Republic of Costa Rica",
+      "CR",
+      "República de Costa Rica"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "Central America",
+    "capital": "San José",
+    "neighbours": [
+      "NIC",
+      "PAN"
+    ],
+    "lat": 10,
+    "lng": -84,
+    "area": 51100,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Central America.",
+      "عاصمتها هي مدينة San José.",
+      "تحدها براً 2 دول مجاورة."
+    ],
+    "fact": "عاصمتها San José."
+  },
+  {
+    "iso": "COD",
+    "name_ar": "الكونغو",
+    "name_en": "DR Congo",
+    "alt_names": [
+      "الكونغو",
+      "جمهورية الكونغو الديمقراطية",
+      "DR Congo",
+      "Democratic Republic of the Congo",
+      "CD",
+      "Congo-Kinshasa",
+      "Congo, the Democratic Republic of the",
+      "Democratic Republic of Congo",
+      "DRC"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Middle Africa",
+    "capital": "Kinshasa",
+    "neighbours": [
+      "AGO",
+      "BDI",
+      "CAF",
+      "COG",
+      "RWA",
+      "SSD",
+      "TZA",
+      "UGA",
+      "ZMB"
+    ],
+    "lat": 0,
+    "lng": 25,
+    "area": 2344858,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Middle Africa.",
+      "عاصمتها هي مدينة Kinshasa.",
+      "تحدها براً 9 دول مجاورة."
+    ],
+    "fact": "عاصمتها Kinshasa."
+  },
+  {
+    "iso": "COG",
+    "name_ar": "جمهورية الكونغو",
+    "name_en": "Congo",
+    "alt_names": [
+      "جمهورية الكونغو",
+      "Congo",
+      "Republic of the Congo",
+      "CG",
+      "Congo-Brazzaville"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Middle Africa",
+    "capital": "Brazzaville",
+    "neighbours": [
+      "AGO",
+      "CMR",
+      "CAF",
+      "COD",
+      "GAB"
+    ],
+    "lat": -1,
+    "lng": 15,
+    "area": 342000,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Middle Africa.",
+      "عاصمتها هي مدينة Brazzaville.",
+      "تحدها براً 5 دول مجاورة."
+    ],
+    "fact": "عاصمتها Brazzaville."
+  },
+  {
+    "iso": "COM",
+    "name_ar": "جزر القمر",
+    "name_en": "Comoros",
+    "alt_names": [
+      "جزر القمر",
+      "الإتحاد القمري",
+      "Comoros",
+      "Union of the Comoros",
+      "KM",
+      "Union des Comores",
+      "Udzima wa Komori",
+      "al-Ittiḥād al-Qumurī"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Eastern Africa",
+    "capital": "Moroni",
+    "neighbours": [],
+    "lat": -12.16666666,
+    "lng": 44.25,
+    "area": 1862,
+    "difficulty": "easy",
+    "is_arab_world": true,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Eastern Africa.",
+      "عاصمتها هي مدينة Moroni.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Moroni."
+  },
+  {
+    "iso": "COL",
+    "name_ar": "كولومبيا",
+    "name_en": "Colombia",
+    "alt_names": [
+      "كولومبيا",
+      "جمهورية كولومبيا",
+      "Colombia",
+      "Republic of Colombia",
+      "CO",
+      "República de Colombia"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "South America",
+    "capital": "Bogotá",
+    "neighbours": [
+      "BRA",
+      "ECU",
+      "PAN",
+      "PER",
+      "VEN"
+    ],
+    "lat": 4,
+    "lng": -72,
+    "area": 1141748,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم South America.",
+      "عاصمتها هي مدينة Bogotá.",
+      "تحدها براً 5 دول مجاورة."
+    ],
+    "fact": "عاصمتها Bogotá."
+  },
+  {
+    "iso": "CHN",
+    "name_ar": "الصين",
+    "name_en": "China",
+    "alt_names": [
+      "الصين",
+      "جمهورية الصين الشعبية",
+      "China",
+      "People's Republic of China",
+      "CN",
+      "Zhōngguó",
+      "Zhongguo",
+      "Zhonghua",
+      "中华人民共和国",
+      "Zhōnghuá Rénmín Gònghéguó"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Eastern Asia",
+    "capital": "Beijing",
+    "neighbours": [
+      "AFG",
+      "BTN",
+      "MMR",
+      "HKG",
+      "IND",
+      "KAZ",
+      "NPL",
+      "PRK",
+      "KGZ",
+      "LAO",
+      "MAC",
+      "MNG",
+      "PAK",
+      "RUS",
+      "TJK",
+      "VNM"
+    ],
+    "lat": 35,
+    "lng": 105,
+    "area": 9706961,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Eastern Asia.",
+      "عاصمتها هي مدينة Beijing.",
+      "تحدها براً 16 دول مجاورة."
+    ],
+    "fact": "عاصمتها Beijing."
+  },
+  {
+    "iso": "MAC",
+    "name_ar": "ماكاو",
+    "name_en": "Macau",
+    "alt_names": [
+      "ماكاو",
+      "منطقة ماكاو الإدارية التابعة لجمهورية الصين الشعبية",
+      "Macau",
+      "Macao Special Administrative Region of the People's Republic of China",
+      "MO",
+      "澳门",
+      "Macao",
+      "中華人民共和國澳門特別行政區",
+      "Região Administrativa Especial de Macau da República Popular da China"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Eastern Asia",
+    "capital": "",
+    "neighbours": [
+      "CHN"
+    ],
+    "lat": 22.16666666,
+    "lng": 113.55,
+    "area": 30,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Eastern Asia.",
+      "تحدها براً 1 دول مجاورة."
+    ],
+    "fact": ""
+  },
+  {
+    "iso": "HKG",
+    "name_ar": "هونغ كونغ",
+    "name_en": "Hong Kong",
+    "alt_names": [
+      "هونغ كونغ",
+      "منطقة هونغ كونغ الادارية التابعة لجمهورية الصين الشعبية",
+      "Hong Kong",
+      "Hong Kong Special Administrative Region of the People's Republic of China",
+      "HK"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Eastern Asia",
+    "capital": "City of Victoria",
+    "neighbours": [
+      "CHN"
+    ],
+    "lat": 22.267,
+    "lng": 114.188,
+    "area": 1104,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Eastern Asia.",
+      "عاصمتها هي مدينة City of Victoria.",
+      "تحدها براً 1 دول مجاورة."
+    ],
+    "fact": "عاصمتها City of Victoria."
+  },
+  {
+    "iso": "CHL",
+    "name_ar": "تشيلي",
+    "name_en": "Chile",
+    "alt_names": [
+      "تشيلي",
+      "جمهورية تشيلي",
+      "Chile",
+      "Republic of Chile",
+      "CL",
+      "República de Chile"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "South America",
+    "capital": "Santiago",
+    "neighbours": [
+      "ARG",
+      "BOL",
+      "PER"
+    ],
+    "lat": -30,
+    "lng": -71,
+    "area": 756102,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم South America.",
+      "عاصمتها هي مدينة Santiago.",
+      "تحدها براً 3 دول مجاورة."
+    ],
+    "fact": "عاصمتها Santiago."
+  },
+  {
+    "iso": "TCD",
+    "name_ar": "تشاد",
+    "name_en": "Chad",
+    "alt_names": [
+      "تشاد",
+      "جمهورية تشاد",
+      "Chad",
+      "Republic of Chad",
+      "TD",
+      "Tchad",
+      "République du Tchad"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Middle Africa",
+    "capital": "N'Djamena",
+    "neighbours": [
+      "CMR",
+      "CAF",
+      "LBY",
+      "NER",
+      "NGA",
+      "SDN"
+    ],
+    "lat": 15,
+    "lng": 19,
+    "area": 1284000,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Middle Africa.",
+      "عاصمتها هي مدينة N'Djamena.",
+      "تحدها براً 6 دول مجاورة."
+    ],
+    "fact": "عاصمتها N'Djamena."
+  },
+  {
+    "iso": "CAF",
+    "name_ar": "جمهورية أفريقيا الوسطى",
+    "name_en": "Central African Republic",
+    "alt_names": [
+      "جمهورية أفريقيا الوسطى",
+      "Central African Republic",
+      "CF",
+      "République centrafricaine"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Middle Africa",
+    "capital": "Bangui",
+    "neighbours": [
+      "CMR",
+      "TCD",
+      "COD",
+      "COG",
+      "SSD",
+      "SDN"
+    ],
+    "lat": 7,
+    "lng": 21,
+    "area": 622984,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Middle Africa.",
+      "عاصمتها هي مدينة Bangui.",
+      "تحدها براً 6 دول مجاورة."
+    ],
+    "fact": "عاصمتها Bangui."
+  },
+  {
+    "iso": "CPV",
+    "name_ar": "كابو فيردي",
+    "name_en": "Cape Verde",
+    "alt_names": [
+      "كابو فيردي",
+      "جمهورية كابو فيردي",
+      "Cape Verde",
+      "Republic of Cabo Verde",
+      "CV",
+      "República de Cabo Verde"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Western Africa",
+    "capital": "Praia",
+    "neighbours": [],
+    "lat": 16,
+    "lng": -24,
+    "area": 4033,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Africa.",
+      "عاصمتها هي مدينة Praia.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Praia."
+  },
+  {
+    "iso": "CAN",
+    "name_ar": "كندا",
+    "name_en": "Canada",
+    "alt_names": [
+      "كندا",
+      "Canada",
+      "CA"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "North America",
+    "capital": "Ottawa",
+    "neighbours": [
+      "USA"
+    ],
+    "lat": 60,
+    "lng": -95,
+    "area": 9984670,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم North America.",
+      "عاصمتها هي مدينة Ottawa.",
+      "تحدها براً 1 دول مجاورة."
+    ],
+    "fact": "عاصمتها Ottawa."
+  },
+  {
+    "iso": "CMR",
+    "name_ar": "الكاميرون",
+    "name_en": "Cameroon",
+    "alt_names": [
+      "الكاميرون",
+      "جمهورية الكاميرون",
+      "Cameroon",
+      "Republic of Cameroon",
+      "CM",
+      "République du Cameroun"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Middle Africa",
+    "capital": "Yaoundé",
+    "neighbours": [
+      "CAF",
+      "TCD",
+      "COG",
+      "GNQ",
+      "GAB",
+      "NGA"
+    ],
+    "lat": 6,
+    "lng": 12,
+    "area": 475442,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Middle Africa.",
+      "عاصمتها هي مدينة Yaoundé.",
+      "تحدها براً 6 دول مجاورة."
+    ],
+    "fact": "عاصمتها Yaoundé."
+  },
+  {
+    "iso": "KHM",
+    "name_ar": "كمبوديا",
+    "name_en": "Cambodia",
+    "alt_names": [
+      "كمبوديا",
+      "مملكة كمبوديا",
+      "Cambodia",
+      "Kingdom of Cambodia",
+      "KH"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "South-Eastern Asia",
+    "capital": "Phnom Penh",
+    "neighbours": [
+      "LAO",
+      "THA",
+      "VNM"
+    ],
+    "lat": 13,
+    "lng": 105,
+    "area": 181035,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم South-Eastern Asia.",
+      "عاصمتها هي مدينة Phnom Penh.",
+      "تحدها براً 3 دول مجاورة."
+    ],
+    "fact": "عاصمتها Phnom Penh."
+  },
+  {
+    "iso": "MMR",
+    "name_ar": "ميانمار",
+    "name_en": "Myanmar",
+    "alt_names": [
+      "ميانمار",
+      "جمهورية اتحاد ميانمار",
+      "Myanmar",
+      "Republic of the Union of Myanmar",
+      "MM",
+      "Burma",
+      "Pyidaunzu Thanmăda Myăma Nainngandaw"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "South-Eastern Asia",
+    "capital": "Naypyidaw",
+    "neighbours": [
+      "BGD",
+      "CHN",
+      "IND",
+      "LAO",
+      "THA"
+    ],
+    "lat": 22,
+    "lng": 98,
+    "area": 676578,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم South-Eastern Asia.",
+      "عاصمتها هي مدينة Naypyidaw.",
+      "تحدها براً 5 دول مجاورة."
+    ],
+    "fact": "عاصمتها Naypyidaw."
+  },
+  {
+    "iso": "BDI",
+    "name_ar": "بوروندي",
+    "name_en": "Burundi",
+    "alt_names": [
+      "بوروندي",
+      "جمهورية بوروندي",
+      "Burundi",
+      "Republic of Burundi",
+      "BI",
+      "Republika y'Uburundi",
+      "République du Burundi"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Eastern Africa",
+    "capital": "Gitega",
+    "neighbours": [
+      "COD",
+      "RWA",
+      "TZA"
+    ],
+    "lat": -3.5,
+    "lng": 30,
+    "area": 27834,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Eastern Africa.",
+      "عاصمتها هي مدينة Gitega.",
+      "تحدها براً 3 دول مجاورة."
+    ],
+    "fact": "عاصمتها Gitega."
+  },
+  {
+    "iso": "BFA",
+    "name_ar": "بوركينا فاسو",
+    "name_en": "Burkina Faso",
+    "alt_names": [
+      "بوركينا فاسو",
+      "Burkina Faso",
+      "BF"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Western Africa",
+    "capital": "Ouagadougou",
+    "neighbours": [
+      "BEN",
+      "CIV",
+      "GHA",
+      "MLI",
+      "NER",
+      "TGO"
+    ],
+    "lat": 13,
+    "lng": -2,
+    "area": 272967,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Africa.",
+      "عاصمتها هي مدينة Ouagadougou.",
+      "تحدها براً 6 دول مجاورة."
+    ],
+    "fact": "عاصمتها Ouagadougou."
+  },
+  {
+    "iso": "BGR",
+    "name_ar": "بلغاريا",
+    "name_en": "Bulgaria",
+    "alt_names": [
+      "بلغاريا",
+      "جمهورية بلغاريا",
+      "Bulgaria",
+      "Republic of Bulgaria",
+      "BG",
+      "Република България"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Southeast Europe",
+    "capital": "Sofia",
+    "neighbours": [
+      "GRC",
+      "MKD",
+      "ROU",
+      "SRB",
+      "TUR"
+    ],
+    "lat": 43,
+    "lng": 25,
+    "area": 110879,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Southeast Europe.",
+      "عاصمتها هي مدينة Sofia.",
+      "تحدها براً 5 دول مجاورة."
+    ],
+    "fact": "عاصمتها Sofia."
+  },
+  {
+    "iso": "BRN",
+    "name_ar": "بروناي",
+    "name_en": "Brunei",
+    "alt_names": [
+      "بروناي",
+      "بروناي دار السلام",
+      "Brunei",
+      "Nation of Brunei, Abode of Peace",
+      "BN",
+      "Brunei Darussalam",
+      "Nation of Brunei",
+      "the Abode of Peace"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "South-Eastern Asia",
+    "capital": "Bandar Seri Begawan",
+    "neighbours": [
+      "MYS"
+    ],
+    "lat": 4.5,
+    "lng": 114.66666666,
+    "area": 5765,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم South-Eastern Asia.",
+      "عاصمتها هي مدينة Bandar Seri Begawan.",
+      "تحدها براً 1 دول مجاورة."
+    ],
+    "fact": "عاصمتها Bandar Seri Begawan."
+  },
+  {
+    "iso": "BRA",
+    "name_ar": "البرازيل",
+    "name_en": "Brazil",
+    "alt_names": [
+      "البرازيل",
+      "جمهورية البرازيل الاتحادية",
+      "Brazil",
+      "Federative Republic of Brazil",
+      "BR",
+      "Brasil",
+      "República Federativa do Brasil"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "South America",
+    "capital": "Brasília",
+    "neighbours": [
+      "ARG",
+      "BOL",
+      "COL",
+      "GUF",
+      "GUY",
+      "PRY",
+      "PER",
+      "SUR",
+      "URY",
+      "VEN"
+    ],
+    "lat": -10,
+    "lng": -55,
+    "area": 8515767,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم South America.",
+      "عاصمتها هي مدينة Brasília.",
+      "تحدها براً 10 دول مجاورة."
+    ],
+    "fact": "عاصمتها Brasília."
+  },
+  {
+    "iso": "BWA",
+    "name_ar": "بوتسوانا",
+    "name_en": "Botswana",
+    "alt_names": [
+      "بوتسوانا",
+      "جمهورية بوتسوانا",
+      "Botswana",
+      "Republic of Botswana",
+      "BW",
+      "Lefatshe la Botswana"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Southern Africa",
+    "capital": "Gaborone",
+    "neighbours": [
+      "NAM",
+      "ZAF",
+      "ZMB",
+      "ZWE"
+    ],
+    "lat": -22,
+    "lng": 24,
+    "area": 582000,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Southern Africa.",
+      "عاصمتها هي مدينة Gaborone.",
+      "تحدها براً 4 دول مجاورة."
+    ],
+    "fact": "عاصمتها Gaborone."
+  },
+  {
+    "iso": "BIH",
+    "name_ar": "البوسنة والهرسك",
+    "name_en": "Bosnia and Herzegovina",
+    "alt_names": [
+      "البوسنة والهرسك",
+      "Bosnia and Herzegovina",
+      "BA",
+      "Bosnia-Herzegovina",
+      "Босна и Херцеговина"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Southeast Europe",
+    "capital": "Sarajevo",
+    "neighbours": [
+      "HRV",
+      "MNE",
+      "SRB"
+    ],
+    "lat": 44,
+    "lng": 18,
+    "area": 51209,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Southeast Europe.",
+      "عاصمتها هي مدينة Sarajevo.",
+      "تحدها براً 3 دول مجاورة."
+    ],
+    "fact": "عاصمتها Sarajevo."
+  },
+  {
+    "iso": "BOL",
+    "name_ar": "بوليفيا",
+    "name_en": "Bolivia",
+    "alt_names": [
+      "بوليفيا",
+      "دولة بوليفيا المتعددة القوميات",
+      "Bolivia",
+      "Plurinational State of Bolivia",
+      "BO",
+      "Buliwya",
+      "Wuliwya",
+      "Bolivia, Plurinational State of",
+      "Estado Plurinacional de Bolivia",
+      "Buliwya Mamallaqta",
+      "Wuliwya Suyu",
+      "Tetã Volívia"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "South America",
+    "capital": "Sucre",
+    "neighbours": [
+      "ARG",
+      "BRA",
+      "CHL",
+      "PRY",
+      "PER"
+    ],
+    "lat": -17,
+    "lng": -65,
+    "area": 1098581,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم South America.",
+      "عاصمتها هي مدينة Sucre.",
+      "تحدها براً 5 دول مجاورة."
+    ],
+    "fact": "عاصمتها Sucre."
+  },
+  {
+    "iso": "BTN",
+    "name_ar": "بوتان",
+    "name_en": "Bhutan",
+    "alt_names": [
+      "بوتان",
+      "مملكة بوتان",
+      "Bhutan",
+      "Kingdom of Bhutan",
+      "BT"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Southern Asia",
+    "capital": "Thimphu",
+    "neighbours": [
+      "CHN",
+      "IND"
+    ],
+    "lat": 27.5,
+    "lng": 90.5,
+    "area": 38394,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Southern Asia.",
+      "عاصمتها هي مدينة Thimphu.",
+      "تحدها براً 2 دول مجاورة."
+    ],
+    "fact": "عاصمتها Thimphu."
+  },
+  {
+    "iso": "BEN",
+    "name_ar": "بنين",
+    "name_en": "Benin",
+    "alt_names": [
+      "بنين",
+      "جمهورية بنين",
+      "Benin",
+      "Republic of Benin",
+      "BJ",
+      "République du Bénin"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Western Africa",
+    "capital": "Porto-Novo",
+    "neighbours": [
+      "BFA",
+      "NER",
+      "NGA",
+      "TGO"
+    ],
+    "lat": 9.5,
+    "lng": 2.25,
+    "area": 112622,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Africa.",
+      "عاصمتها هي مدينة Porto-Novo.",
+      "تحدها براً 4 دول مجاورة."
+    ],
+    "fact": "عاصمتها Porto-Novo."
+  },
+  {
+    "iso": "BLZ",
+    "name_ar": "بليز",
+    "name_en": "Belize",
+    "alt_names": [
+      "بليز",
+      "Belize",
+      "BZ"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "Central America",
+    "capital": "Belmopan",
+    "neighbours": [
+      "GTM",
+      "MEX"
+    ],
+    "lat": 17.25,
+    "lng": -88.75,
+    "area": 22966,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Central America.",
+      "عاصمتها هي مدينة Belmopan.",
+      "تحدها براً 2 دول مجاورة."
+    ],
+    "fact": "عاصمتها Belmopan."
+  },
+  {
+    "iso": "BEL",
+    "name_ar": "بلجيكا",
+    "name_en": "Belgium",
+    "alt_names": [
+      "بلجيكا",
+      "مملكة بلجيكا",
+      "Belgium",
+      "Kingdom of Belgium",
+      "BE",
+      "België",
+      "Belgie",
+      "Belgien",
+      "Belgique",
+      "Koninkrijk België",
+      "Royaume de Belgique",
+      "Königreich Belgien"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Western Europe",
+    "capital": "Brussels",
+    "neighbours": [
+      "FRA",
+      "DEU",
+      "LUX",
+      "NLD"
+    ],
+    "lat": 50.83333333,
+    "lng": 4,
+    "area": 30528,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Europe.",
+      "عاصمتها هي مدينة Brussels.",
+      "تحدها براً 4 دول مجاورة."
+    ],
+    "fact": "عاصمتها Brussels."
+  },
+  {
+    "iso": "BLR",
+    "name_ar": "بيلاروسيا",
+    "name_en": "Belarus",
+    "alt_names": [
+      "بيلاروسيا",
+      "جمهورية بيلاروسيا",
+      "Belarus",
+      "Republic of Belarus",
+      "BY",
+      "Bielaruś",
+      "Белоруссия",
+      "Республика Белоруссия"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Eastern Europe",
+    "capital": "Minsk",
+    "neighbours": [
+      "LVA",
+      "LTU",
+      "POL",
+      "RUS",
+      "UKR"
+    ],
+    "lat": 53,
+    "lng": 28,
+    "area": 207600,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Eastern Europe.",
+      "عاصمتها هي مدينة Minsk.",
+      "تحدها براً 5 دول مجاورة."
+    ],
+    "fact": "عاصمتها Minsk."
+  },
+  {
+    "iso": "BRB",
+    "name_ar": "باربادوس",
+    "name_en": "Barbados",
+    "alt_names": [
+      "باربادوس",
+      "Barbados",
+      "BB"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "Caribbean",
+    "capital": "Bridgetown",
+    "neighbours": [],
+    "lat": 13.16666666,
+    "lng": -59.53333333,
+    "area": 430,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Caribbean.",
+      "عاصمتها هي مدينة Bridgetown.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Bridgetown."
+  },
+  {
+    "iso": "BGD",
+    "name_ar": "بنغلاديش",
+    "name_en": "Bangladesh",
+    "alt_names": [
+      "بنغلاديش",
+      "جمهورية بنغلاديش الشعبية",
+      "Bangladesh",
+      "People's Republic of Bangladesh",
+      "BD",
+      "Gônôprôjatôntri Bangladesh"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Southern Asia",
+    "capital": "Dhaka",
+    "neighbours": [
+      "MMR",
+      "IND"
+    ],
+    "lat": 24,
+    "lng": 90,
+    "area": 147570,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Southern Asia.",
+      "عاصمتها هي مدينة Dhaka.",
+      "تحدها براً 2 دول مجاورة."
+    ],
+    "fact": "عاصمتها Dhaka."
+  },
+  {
+    "iso": "BHR",
+    "name_ar": "البحرين",
+    "name_en": "Bahrain",
+    "alt_names": [
+      "البحرين",
+      "مملكة البحرين",
+      "Bahrain",
+      "Kingdom of Bahrain",
+      "BH",
+      "Mamlakat al-Baḥrayn"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Western Asia",
+    "capital": "Manama",
+    "neighbours": [],
+    "lat": 26,
+    "lng": 50.55,
+    "area": 765,
+    "difficulty": "easy",
+    "is_arab_world": true,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Asia.",
+      "عاصمتها هي مدينة Manama.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Manama."
+  },
+  {
+    "iso": "BHS",
+    "name_ar": "البهاما",
+    "name_en": "Bahamas",
+    "alt_names": [
+      "البهاما",
+      "كومنولث جزر البهاما",
+      "Bahamas",
+      "Commonwealth of the Bahamas",
+      "BS"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "Caribbean",
+    "capital": "Nassau",
+    "neighbours": [],
+    "lat": 24.25,
+    "lng": -76,
+    "area": 13943,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Caribbean.",
+      "عاصمتها هي مدينة Nassau.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Nassau."
+  },
+  {
+    "iso": "AZE",
+    "name_ar": "أذربيجان",
+    "name_en": "Azerbaijan",
+    "alt_names": [
+      "أذربيجان",
+      "جمهورية أذربيجان",
+      "Azerbaijan",
+      "Republic of Azerbaijan",
+      "AZ",
+      "Azərbaycan Respublikası"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Western Asia",
+    "capital": "Baku",
+    "neighbours": [
+      "ARM",
+      "GEO",
+      "IRN",
+      "RUS",
+      "TUR"
+    ],
+    "lat": 40.5,
+    "lng": 47.5,
+    "area": 86600,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Asia.",
+      "عاصمتها هي مدينة Baku.",
+      "تحدها براً 5 دول مجاورة."
+    ],
+    "fact": "عاصمتها Baku."
+  },
+  {
+    "iso": "AUT",
+    "name_ar": "النمسا",
+    "name_en": "Austria",
+    "alt_names": [
+      "النمسا",
+      "جمهورية النمسا",
+      "Austria",
+      "Republic of Austria",
+      "AT",
+      "Osterreich",
+      "Oesterreich"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Central Europe",
+    "capital": "Vienna",
+    "neighbours": [
+      "CZE",
+      "DEU",
+      "HUN",
+      "ITA",
+      "LIE",
+      "SVK",
+      "SVN",
+      "CHE"
+    ],
+    "lat": 47.33333333,
+    "lng": 13.33333333,
+    "area": 83871,
+    "difficulty": "medium",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Central Europe.",
+      "عاصمتها هي مدينة Vienna.",
+      "تحدها براً 8 دول مجاورة."
+    ],
+    "fact": "عاصمتها Vienna."
+  },
+  {
+    "iso": "AUS",
+    "name_ar": "أستراليا",
+    "name_en": "Australia",
+    "alt_names": [
+      "أستراليا",
+      "كومونولث أستراليا",
+      "Australia",
+      "Commonwealth of Australia",
+      "AU"
+    ],
+    "continent": "Oceania",
+    "continent_ar": "أوقيانوسيا",
+    "region": "Australia and New Zealand",
+    "capital": "Canberra",
+    "neighbours": [],
+    "lat": -27,
+    "lng": 133,
+    "area": 7692024,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوقيانوسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Australia and New Zealand.",
+      "عاصمتها هي مدينة Canberra.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Canberra."
+  },
+  {
+    "iso": "HMD",
+    "name_ar": "جزيرة هيرد وجزر ماكدونالد",
+    "name_en": "Heard Island and McDonald Islands",
+    "alt_names": [
+      "جزيرة هيرد وجزر ماكدونالد",
+      "Heard Island and McDonald Islands",
+      "HM"
+    ],
+    "continent": "Antarctic",
+    "continent_ar": "Antarctic",
+    "region": "",
+    "capital": "",
+    "neighbours": [],
+    "lat": -53.1,
+    "lng": 72.51666666,
+    "area": 412,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Antarctic.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": ""
+  },
+  {
+    "iso": "NFK",
+    "name_ar": "جزيرة نورفولك",
+    "name_en": "Norfolk Island",
+    "alt_names": [
+      "جزيرة نورفولك",
+      "إقليم جزيرة نورفولك",
+      "Norfolk Island",
+      "Territory of Norfolk Island",
+      "NF",
+      "Teratri of Norf'k Ailen"
+    ],
+    "continent": "Oceania",
+    "continent_ar": "أوقيانوسيا",
+    "region": "Australia and New Zealand",
+    "capital": "Kingston",
+    "neighbours": [],
+    "lat": -29.03333333,
+    "lng": 167.95,
+    "area": 36,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوقيانوسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Australia and New Zealand.",
+      "عاصمتها هي مدينة Kingston.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Kingston."
+  },
+  {
+    "iso": "ARM",
+    "name_ar": "أرمينيا",
+    "name_en": "Armenia",
+    "alt_names": [
+      "أرمينيا",
+      "جمهورية أرمينيا",
+      "Armenia",
+      "Republic of Armenia",
+      "AM",
+      "Hayastan",
+      "Հայաստանի Հանրապետություն"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Western Asia",
+    "capital": "Yerevan",
+    "neighbours": [
+      "AZE",
+      "GEO",
+      "IRN",
+      "TUR"
+    ],
+    "lat": 40,
+    "lng": 45,
+    "area": 29743,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Western Asia.",
+      "عاصمتها هي مدينة Yerevan.",
+      "تحدها براً 4 دول مجاورة."
+    ],
+    "fact": "عاصمتها Yerevan."
+  },
+  {
+    "iso": "ARG",
+    "name_ar": "الأرجنتين",
+    "name_en": "Argentina",
+    "alt_names": [
+      "الأرجنتين",
+      "جمهورية الأرجنتين",
+      "Argentina",
+      "Argentine Republic",
+      "AR",
+      "República Argentina"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "South America",
+    "capital": "Buenos Aires",
+    "neighbours": [
+      "BOL",
+      "BRA",
+      "CHL",
+      "PRY",
+      "URY"
+    ],
+    "lat": -34,
+    "lng": -64,
+    "area": 2780400,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم South America.",
+      "عاصمتها هي مدينة Buenos Aires.",
+      "تحدها براً 5 دول مجاورة."
+    ],
+    "fact": "عاصمتها Buenos Aires."
+  },
+  {
+    "iso": "ATG",
+    "name_ar": "أنتيغوا وباربودا",
+    "name_en": "Antigua and Barbuda",
+    "alt_names": [
+      "أنتيغوا وباربودا",
+      "Antigua and Barbuda",
+      "AG"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "Caribbean",
+    "capital": "Saint John's",
+    "neighbours": [],
+    "lat": 17.05,
+    "lng": -61.8,
+    "area": 442,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Caribbean.",
+      "عاصمتها هي مدينة Saint John's.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Saint John's."
+  },
+  {
+    "iso": "AGO",
+    "name_ar": "جمهورية أنغولا",
+    "name_en": "Angola",
+    "alt_names": [
+      "جمهورية أنغولا",
+      "أنغولا",
+      "Angola",
+      "Republic of Angola",
+      "AO",
+      "República de Angola",
+      "ʁɛpublika de an'ɡɔla"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Middle Africa",
+    "capital": "Luanda",
+    "neighbours": [
+      "COG",
+      "COD",
+      "ZMB",
+      "NAM"
+    ],
+    "lat": -12.5,
+    "lng": 18.5,
+    "area": 1246700,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Middle Africa.",
+      "عاصمتها هي مدينة Luanda.",
+      "تحدها براً 4 دول مجاورة."
+    ],
+    "fact": "عاصمتها Luanda."
+  },
+  {
+    "iso": "AND",
+    "name_ar": "أندورا",
+    "name_en": "Andorra",
+    "alt_names": [
+      "أندورا",
+      "إمارة أندورا",
+      "Andorra",
+      "Principality of Andorra",
+      "AD",
+      "Principat d'Andorra"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Southern Europe",
+    "capital": "Andorra la Vella",
+    "neighbours": [
+      "FRA",
+      "ESP"
+    ],
+    "lat": 42.5,
+    "lng": 1.5,
+    "area": 468,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Southern Europe.",
+      "عاصمتها هي مدينة Andorra la Vella.",
+      "تحدها براً 2 دول مجاورة."
+    ],
+    "fact": "عاصمتها Andorra la Vella."
+  },
+  {
+    "iso": "DZA",
+    "name_ar": "الجزائر",
+    "name_en": "Algeria",
+    "alt_names": [
+      "الجزائر",
+      "الجمهورية الديمقراطية الشعبية الجزائرية",
+      "Algeria",
+      "People's Democratic Republic of Algeria",
+      "DZ",
+      "Dzayer",
+      "Algérie"
+    ],
+    "continent": "Africa",
+    "continent_ar": "أفريقيا",
+    "region": "Northern Africa",
+    "capital": "Algiers",
+    "neighbours": [
+      "TUN",
+      "LBY",
+      "NER",
+      "ESH",
+      "MRT",
+      "MLI",
+      "MAR"
+    ],
+    "lat": 28,
+    "lng": 3,
+    "area": 2381741,
+    "difficulty": "easy",
+    "is_arab_world": true,
+    "hints": [
+      "تقع هذه الدولة في قارة أفريقيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Northern Africa.",
+      "عاصمتها هي مدينة Algiers.",
+      "تحدها براً 7 دول مجاورة."
+    ],
+    "fact": "عاصمتها Algiers."
+  },
+  {
+    "iso": "ALB",
+    "name_ar": "ألبانيا",
+    "name_en": "Albania",
+    "alt_names": [
+      "ألبانيا",
+      "جمهورية ألبانيا",
+      "Albania",
+      "Republic of Albania",
+      "AL",
+      "Shqipëri",
+      "Shqipëria",
+      "Shqipnia"
+    ],
+    "continent": "Europe",
+    "continent_ar": "أوروبا",
+    "region": "Southeast Europe",
+    "capital": "Tirana",
+    "neighbours": [
+      "MNE",
+      "GRC",
+      "MKD",
+      "UNK"
+    ],
+    "lat": 41,
+    "lng": 20,
+    "area": 28748,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوروبا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Southeast Europe.",
+      "عاصمتها هي مدينة Tirana.",
+      "تحدها براً 4 دول مجاورة."
+    ],
+    "fact": "عاصمتها Tirana."
+  },
+  {
+    "iso": "AFG",
+    "name_ar": "أفغانستان",
+    "name_en": "Afghanistan",
+    "alt_names": [
+      "أفغانستان",
+      "جمهورية أففانستان الإسلامية",
+      "Afghanistan",
+      "Islamic Republic of Afghanistan",
+      "AF",
+      "Afġānistān"
+    ],
+    "continent": "Asia",
+    "continent_ar": "آسيا",
+    "region": "Southern Asia",
+    "capital": "Kabul",
+    "neighbours": [
+      "IRN",
+      "PAK",
+      "TKM",
+      "UZB",
+      "TJK",
+      "CHN"
+    ],
+    "lat": 33,
+    "lng": 65,
+    "area": 652230,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة آسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Southern Asia.",
+      "عاصمتها هي مدينة Kabul.",
+      "تحدها براً 6 دول مجاورة."
+    ],
+    "fact": "عاصمتها Kabul."
+  },
+  {
+    "iso": "ATA",
+    "name_ar": "أنتارتيكا",
+    "name_en": "Antarctica",
+    "alt_names": [
+      "أنتارتيكا",
+      "Antarctica",
+      "AQ"
+    ],
+    "continent": "Antarctic",
+    "continent_ar": "Antarctic",
+    "region": "",
+    "capital": "",
+    "neighbours": [],
+    "lat": -90,
+    "lng": 0,
+    "area": 14000000,
+    "difficulty": "easy",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Antarctic.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": ""
+  },
+  {
+    "iso": "SXM",
+    "name_ar": "سينت مارتن",
+    "name_en": "Sint Maarten",
+    "alt_names": [
+      "سينت مارتن",
+      "Sint Maarten",
+      "SX",
+      "Sint Maarten (Dutch part)"
+    ],
+    "continent": "Americas",
+    "continent_ar": "Americas",
+    "region": "Caribbean",
+    "capital": "Philipsburg",
+    "neighbours": [
+      "MAF"
+    ],
+    "lat": 18.033333,
+    "lng": -63.05,
+    "area": 34,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة Americas.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Caribbean.",
+      "عاصمتها هي مدينة Philipsburg.",
+      "تحدها براً 1 دول مجاورة."
+    ],
+    "fact": "عاصمتها Philipsburg."
+  },
+  {
+    "iso": "TUV",
+    "name_ar": "توفالو",
+    "name_en": "Tuvalu",
+    "alt_names": [
+      "توفالو",
+      "Tuvalu",
+      "TV"
+    ],
+    "continent": "Oceania",
+    "continent_ar": "أوقيانوسيا",
+    "region": "Polynesia",
+    "capital": "Funafuti",
+    "neighbours": [],
+    "lat": -8,
+    "lng": 178,
+    "area": 26,
+    "difficulty": "hard",
+    "is_arab_world": false,
+    "hints": [
+      "تقع هذه الدولة في قارة أوقيانوسيا.",
+      "تنتمي إلى المنطقة الجغرافية المعروفة باسم Polynesia.",
+      "عاصمتها هي مدينة Funafuti.",
+      "تُعد دولة جزيرة أو لا تمتلك حدوداً برية مشتركة مع دول أخرى."
+    ],
+    "fact": "عاصمتها Funafuti."
+  }
+]
