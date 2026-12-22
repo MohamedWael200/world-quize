@@ -4,6 +4,7 @@
   },
   "outputDirectory": ".",
   "routes": [
+    { "src": "/(css|js|images|img|fonts|assets|sounds|data)/(.*)", "dest": "/public/$1/$2" },
     { "src": "/(css|js|images|img|fonts|assets|sounds)/(.*)", "dest": "/public/$1/$2" },
     { "src": "/(favicon.ico|robots.txt)", "dest": "/public/$1" },
     { "src": "/(.*)", "dest": "/api/index.php" }
