@@ -2,8 +2,12 @@
   "functions": {
     "api/index.php": { "runtime": "vercel-php@0.7.4" }
   },
-  "outputDirectory": "public",
-  "rewrites": [{ "source": "/(.*)", "destination": "/api/index.php" }],
+  "outputDirectory": ".",
+  "routes": [
+    { "src": "/(css|js|images|img|fonts|assets|sounds)/(.*)", "dest": "/public/$1/$2" },
+    { "src": "/(favicon.ico|robots.txt)", "dest": "/public/$1" },
+    { "src": "/(.*)", "dest": "/api/index.php" }
+  ],
   "env": {
     "APP_ENV": "production",
     "APP_DEBUG": "false",
