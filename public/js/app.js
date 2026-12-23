@@ -2,7 +2,7 @@ import { GlobeController } from './globe.js';
 import { Map2DController } from './map.js';
 import { HintsEngine } from './hints.js';
 import { QuizEngine } from './quiz.js';
-import { FillMapEngine } from './fill-map.js';
+import { FillMapEngine, matchesSearchQuery } from './fill-map.js';
 import { StorageManager } from './storage.js';
 import { RevisionEngine } from './revision.js';
 import { StatisticsEngine } from './statistics.js';
@@ -127,6 +127,7 @@ const els = {
     statRecentActivity: document.getElementById('stat-recent-activity'),
 
     btnToggleMap: document.getElementById('btn-toggle-map-mode'),
+    btnResetView: document.getElementById('btn-reset-view'),
     btnToggleTheme: document.getElementById('btn-toggle-theme'),
     btnToggleSound: document.getElementById('btn-toggle-sound'),
 
@@ -137,6 +138,15 @@ const els = {
     badgesGrid: document.getElementById('badges-grid'),
     achievementToast: document.getElementById('achievement-toast'),
     achievementToastText: document.getElementById('achievement-toast-text'),
+    noticeToast: document.getElementById('notice-toast'),
+    noticeToastText: document.getElementById('notice-toast-text'),
+    btnNoticeClose: document.getElementById('btn-notice-close'),
+
+    appDialog: document.getElementById('app-dialog'),
+    appDialogTitle: document.getElementById('app-dialog-title'),
+    appDialogMessage: document.getElementById('app-dialog-message'),
+    appDialogCancel: document.getElementById('app-dialog-cancel'),
+    appDialogConfirm: document.getElementById('app-dialog-confirm'),
 
     quizProgressText: document.getElementById('quiz-progress-text'),
     quizStreakText: document.getElementById('quiz-streak-text'),
@@ -159,6 +169,7 @@ const els = {
     fillScore: document.getElementById('fill-score'),
     fillActiveLabel: document.getElementById('fill-active-label'),
     btnFillHint: document.getElementById('btn-fill-hint'),
+    fillAnswerCard: document.getElementById('fill-answer-card'),
     fillGuessForm: document.getElementById('fill-guess-form'),
     fillGuessInput: document.getElementById('fill-guess-input'),
     fillSuggestionsBox: document.getElementById('fill-suggestions-box'),
@@ -167,35 +178,99 @@ const els = {
     fillFeedbackBox: document.getElementById('fill-feedback-box'),
     fillSearchNames: document.getElementById('fill-search-names'),
     fillNameBank: document.getElementById('fill-name-bank'),
-    fillPlacedList: document.getElementById('fill-placed-list')
+    fillPlacedList: document.getElementById('fill-placed-list'),
+    fillSummaryCard: document.getElementById('fill-summary-card'),
+    fillSummaryScore: document.getElementById('fill-summary-score'),
+    fillSummaryCompleted: document.getElementById('fill-summary-completed'),
+    fillSummaryMistakes: document.getElementById('fill-summary-mistakes'),
+    fillSummaryAccuracy: document.getElementById('fill-summary-accuracy'),
+    btnFillRetry: document.getElementById('btn-fill-retry'),
+    btnFillSummaryHome: document.getElementById('btn-fill-summary-home')
 };
+
+const mapState = {
+    lockedColors: new Map(),
+    map2dReady: false,
+    autoRotate: true,
+    nameBankKey: '',
+    placedListKey: ''
+};
+
+function syncColorsTo(controller) {
+    controller.resetColors();
+    for (const [iso, color] of mapState.lockedColors.entries()) {
+        controller.setCountryColor(iso, color);
+    }
+}
 
 const mapProxy = {
     setCountryColor(iso, color) {
-        globe.setCountryColor(iso, color);
-        map2d.setCountryColor(iso, color);
+        if (!color) {
+            mapState.lockedColors.delete(iso);
+        } else {
+            mapState.lockedColors.set(iso, color);
+        }
+        if (state.mapMode === '3d' && globe.isInitialized()) {
+            globe.setCountryColor(iso, color);
+        } else if (mapState.map2dReady) {
+            map2d.setCountryColor(iso, color);
+        }
+    },
+    clearCountryColor(iso) {
+        mapState.lockedColors.delete(iso);
+        if (state.mapMode === '3d' && globe.isInitialized()) {
+            globe.clearCountryColor(iso);
+        } else if (mapState.map2dReady) {
+            map2d.clearCountryColor(iso);
+        }
     },
     flashCountry(iso, color, durationMs) {
-        globe.flashCountry(iso, color, durationMs);
-        map2d.flashCountry(iso, color, durationMs);
+        if (state.mapMode === '3d' && globe.isInitialized()) {
+            globe.flashCountry(iso, color, durationMs);
+        } else if (mapState.map2dReady) {
+            map2d.flashCountry(iso, color, durationMs);
+        }
     },
     resetColors() {
-        globe.resetColors();
-        map2d.resetColors();
+        mapState.lockedColors.clear();
+        if (state.mapMode === '3d' && globe.isInitialized()) {
+            globe.resetColors();
+        } else if (mapState.map2dReady) {
+            map2d.resetColors();
+        }
     },
-    focusCountry(lat, lng, alt) {
-        globe.focusCountry(lat, lng, alt);
-        map2d.focusCountry(lat, lng, alt);
+    focusCountry(lat, lng, alt, opts) {
+        if (state.mapMode === '3d' && globe.isInitialized()) {
+            globe.focusCountry(lat, lng, alt, opts);
+        } else if (mapState.map2dReady) {
+            map2d.focusCountry(lat, lng, alt, opts);
+        }
+    },
+    resetView(opts) {
+        if (state.mapMode === '3d' && globe.isInitialized()) {
+            globe.resetView(opts);
+        } else if (mapState.map2dReady) {
+            map2d.resetView(opts);
+        }
+    },
+    cancelCameraAnimation() {
+        if (globe.isInitialized()) globe.cancelCameraAnimation();
+        if (mapState.map2dReady) map2d.cancelCameraAnimation();
     },
     setAutoRotate(enabled) {
-        globe.setAutoRotate(enabled);
-        map2d.setAutoRotate(enabled);
+        mapState.autoRotate = Boolean(enabled);
+        if (state.mapMode === '3d' && globe.isInitialized()) {
+            globe.setAutoRotate(enabled);
+        } else if (mapState.map2dReady) {
+            map2d.setAutoRotate(enabled);
+        }
     }
 };
 
 const globe = new GlobeController(els.globeContainer, {
     onHover: handleHover,
-    onClick: handleCountryClick
+    onClick: handleCountryClick,
+    onContextLost: () => switchMapView('2d')
 });
 
 const map2d = new Map2DController(els.map2dContainer, {
@@ -208,6 +283,59 @@ let revisionEngine = new RevisionEngine(storage, []);
 let statsEngine = new StatisticsEngine(storage, []);
 let quizEngine = null;
 let fillEngine = null;
+
+let noticeTimer = null;
+let dialogResolver = null;
+let dialogPrevFocus = null;
+
+function showNoticeToast(message, durationMs = 3400) {
+    if (!els.noticeToast || !els.noticeToastText) return;
+    els.noticeToastText.textContent = message;
+    els.noticeToast.classList.remove('hidden');
+    clearTimeout(noticeTimer);
+    noticeTimer = setTimeout(() => {
+        els.noticeToast.classList.add('hidden');
+    }, durationMs);
+}
+
+function closeConfirmDialog(result = false) {
+    if (!els.appDialog) return;
+    els.appDialog.classList.add('hidden');
+    const resolve = dialogResolver;
+    dialogResolver = null;
+    if (dialogPrevFocus && typeof dialogPrevFocus.focus === 'function') {
+        dialogPrevFocus.focus({ preventScroll: true });
+    }
+    dialogPrevFocus = null;
+    if (resolve) resolve(result);
+}
+
+function showConfirmDialog({
+    title = 'تأكيد الإجراء',
+    message = '',
+    confirmText = 'تأكيد',
+    cancelText = 'إلغاء',
+    destructive = false
+} = {}) {
+    if (!els.appDialog) return Promise.resolve(false);
+    if (dialogResolver) closeConfirmDialog(false);
+
+    dialogPrevFocus = document.activeElement;
+    els.appDialogTitle.textContent = title;
+    els.appDialogMessage.textContent = message;
+    els.appDialogConfirm.textContent = confirmText;
+    els.appDialogCancel.textContent = cancelText;
+    els.appDialogConfirm.className = destructive
+        ? 'btn-touch px-4 py-2 rounded-xl bg-rose-500 hover:bg-rose-400 text-sm font-extrabold text-white'
+        : 'btn-touch px-4 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-sm font-extrabold text-slate-950';
+
+    els.appDialog.classList.remove('hidden');
+    requestAnimationFrame(() => els.appDialogConfirm?.focus({ preventScroll: true }));
+
+    return new Promise(resolve => {
+        dialogResolver = resolve;
+    });
+}
 
 function showAchievementToast(badge) {
     if (!els.achievementToast) return;
@@ -310,9 +438,12 @@ function onReward({ country, points, streak = 0, mode = 'quiz' }) {
 }
 
 function recordMistake(iso, entry = {}) {
-    storage.get().progress.totalWrong += 1;
+    const p = storage.get().progress;
+    p.totalWrong = (Number.isFinite(p.totalWrong) ? p.totalWrong : 0) + 1;
+    p.currentStreak = 0;
     storage.save();
     revisionEngine.recordMistake(iso, entry);
+    renderGamificationHud();
 }
 
 function renderRevisionScreen() {
@@ -435,24 +566,35 @@ function showScreen(name) {
     els.screenStats?.classList.toggle('active', name === 'stats');
 
     if (name === 'home') {
-        quizEngine?.stopTimer();
+        quizEngine?.stop();
+        mapProxy.cancelCameraAnimation();
         mapProxy.resetColors();
         mapProxy.setAutoRotate(true);
         els.selectedBadge.classList.add('hidden');
         mountMapIn(els.homeMapSlot);
+        if (globe.isInitialized()) globe.setActive(state.mapMode === '3d');
+        mapProxy.resetView({ durationMs: 500, resumeAutoRotate: true });
         renderGamificationHud();
     } else if (name === 'quiz') {
+        mapProxy.cancelCameraAnimation();
         mapProxy.setAutoRotate(false);
         mountMapIn(els.playMapSlot);
+        if (globe.isInitialized()) globe.setActive(state.mapMode === '3d');
     } else if (name === 'fill') {
-        quizEngine?.stopTimer();
+        quizEngine?.stop();
+        mapProxy.cancelCameraAnimation();
         mapProxy.setAutoRotate(false);
         mountMapIn(els.fillMapSlot);
+        if (globe.isInitialized()) globe.setActive(state.mapMode === '3d');
     } else if (name === 'revision') {
-        quizEngine?.stopTimer();
+        quizEngine?.stop();
+        mapProxy.cancelCameraAnimation();
+        if (globe.isInitialized()) globe.setActive(false);
         renderRevisionScreen();
     } else if (name === 'stats') {
-        quizEngine?.stopTimer();
+        quizEngine?.stop();
+        mapProxy.cancelCameraAnimation();
+        if (globe.isInitialized()) globe.setActive(false);
         renderStatisticsScreen();
     }
 }
@@ -490,8 +632,20 @@ function handleCountryClick(props) {
             fillEngine.submitDroppedCountry(tappedIso, props.iso);
             return;
         }
-        fillEngine.selectCountry(props.iso);
-        els.fillGuessInput?.focus();
+        const clickedIso = String(props.iso || '').toUpperCase();
+        const isMobile = GlobeController.detectMobile();
+        fillEngine.selectCountry(clickedIso, {
+            onFocusComplete: ({ cancelled } = {}) => {
+                if (cancelled || state.screen !== 'fill' || fillEngine?.activeIso !== clickedIso) return;
+                if (isMobile) {
+                    // Never force-open virtual keyboard mid/after camera transition on mobile;
+                    // gently bring the answer card into view so both globe and input remain usable.
+                    els.fillAnswerCard?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+                } else {
+                    els.fillGuessInput?.focus({ preventScroll: true });
+                }
+            }
+        });
         return;
     }
     els.selectedBadge.textContent = `تم اختيار: ${props.name_ar || props.name_en} (${props.iso})`;
@@ -569,14 +723,13 @@ function renderFillMcq(options = []) {
 
 function renderFillSuggestions(query = '') {
     if (!els.fillSuggestionsBox || !fillEngine) return;
-    const q = query.trim().toLowerCase();
-    if (!q) {
+    if (!query.trim()) {
         els.fillSuggestionsBox.classList.add('hidden');
         return;
     }
     const matches = (fillEngine.pool || [])
         .filter(c => !fillEngine.completed.has(c.iso))
-        .filter(c => (c.name_ar || '').toLowerCase().includes(q) || (c.name_en || '').toLowerCase().includes(q))
+        .filter(c => matchesSearchQuery(c, query))
         .slice(0, 6);
     if (!matches.length) {
         els.fillSuggestionsBox.classList.add('hidden');
@@ -584,27 +737,34 @@ function renderFillSuggestions(query = '') {
     }
     els.fillSuggestionsBox.classList.remove('hidden');
     els.fillSuggestionsBox.innerHTML = '';
+    const frag = document.createDocumentFragment();
     for (const c of matches) {
         const btn = document.createElement('button');
         btn.type = 'button';
         btn.className = 'px-3 py-1 rounded-lg text-xs font-bold bg-amber-400/15 text-amber-200 border border-amber-400/35 hover:bg-amber-400/25 transition';
         btn.textContent = c.name_ar;
-        btn.addEventListener('click', () => {
+        btn.addEventListener('mousedown', e => {
+            e.preventDefault();
             els.fillGuessInput.value = c.name_ar;
             els.fillSuggestionsBox.classList.add('hidden');
             fillEngine.submitGuess(c.name_ar);
         });
-        els.fillSuggestionsBox.appendChild(btn);
+        frag.appendChild(btn);
     }
+    els.fillSuggestionsBox.appendChild(frag);
 }
 
 function renderFillNameBank(pool = [], completedMap = new Map()) {
     if (!els.fillNameBank) return;
-    const q = state.fillSearchQuery.trim().toLowerCase();
+    const q = state.fillSearchQuery.trim();
+    const cacheKey = `${pool.length}|${pool[0]?.iso || ''}|${Array.from(completedMap.keys()).join(',')}|${q}|${state.tappedNameIso || ''}`;
+    if (mapState.nameBankKey === cacheKey) return;
+    mapState.nameBankKey = cacheKey;
+
     const available = pool
         .filter(c => !completedMap.has(c.iso))
-        .filter(c => !q || (c.name_ar || '').toLowerCase().includes(q) || (c.name_en || '').toLowerCase().includes(q));
-    els.fillNameBank.innerHTML = '';
+        .filter(c => matchesSearchQuery(c, q));
+    const frag = document.createDocumentFragment();
     for (const c of available.slice(0, 120)) {
         const chip = document.createElement('button');
         chip.type = 'button';
@@ -629,16 +789,27 @@ function renderFillNameBank(pool = [], completedMap = new Map()) {
                 fillEngine.submitGuess(c.name_ar, fillEngine.activeIso);
             } else {
                 state.tappedNameIso = state.tappedNameIso === c.iso ? null : c.iso;
+                if (els.fillActiveLabel) {
+                    els.fillActiveLabel.textContent = state.tappedNameIso
+                        ? `تم اختيار: ${c.name_ar} — اضغط على موقعها على الخريطة`
+                        : 'اضغط على أي دولة على الخريطة لإدخال اسمها';
+                }
                 renderFillNameBank(pool, completedMap);
             }
         });
-        els.fillNameBank.appendChild(chip);
+        frag.appendChild(chip);
     }
+    els.fillNameBank.innerHTML = '';
+    els.fillNameBank.appendChild(frag);
 }
 
 function renderFillPlacedList(completedMap = new Map()) {
     if (!els.fillPlacedList) return;
-    els.fillPlacedList.innerHTML = '';
+    const cacheKey = `${completedMap.size}|${Array.from(completedMap.keys()).join(',')}`;
+    if (mapState.placedListKey === cacheKey) return;
+    mapState.placedListKey = cacheKey;
+
+    const frag = document.createDocumentFragment();
     for (const iso of completedMap.keys()) {
         const c = state.countriesByIso.get(iso);
         if (!c) continue;
@@ -647,8 +818,10 @@ function renderFillPlacedList(completedMap = new Map()) {
         tag.className = 'px-2.5 py-1 rounded-lg text-xs font-bold bg-emerald-500/20 text-emerald-200 border border-emerald-400/40 hover:bg-rose-500/20 transition';
         tag.textContent = `${c.name_ar} ×`;
         tag.addEventListener('click', () => fillEngine?.removePlacedCountry(iso));
-        els.fillPlacedList.appendChild(tag);
+        frag.appendChild(tag);
     }
+    els.fillPlacedList.innerHTML = '';
+    els.fillPlacedList.appendChild(frag);
 }
 
 function handleFillState(payload) {
@@ -660,6 +833,7 @@ function handleFillState(payload) {
     els.fillScore.textContent = payload.score;
 
     if (payload.event === 'started') {
+        els.fillSummaryCard?.classList.add('hidden');
         els.fillActiveLabel.textContent = 'اضغط على أي دولة على الخريطة لإدخال اسمها';
         setFillHint(null);
         setFillFeedback(null);
@@ -679,17 +853,32 @@ function handleFillState(payload) {
         els.fillSuggestionsBox?.classList.add('hidden');
         renderFillMcq([]);
         setFillFeedback(payload.feedback, 'success');
-        if (payload.country?.iso) {
+        if (!payload.alreadyAwarded && payload.country?.iso) {
             revisionEngine.recordCorrect(payload.country.iso, {
-                usedHint: (fillEngine?.hintsByIso?.get(payload.country.iso) || 0) > 0,
+                usedHint: Boolean(payload.usedManualHint),
                 mode: 'fill'
             });
         }
-    } else if (payload.event === 'wrong' || payload.event === 'already_completed') {
+    } else if (payload.event === 'wrong' || payload.event === 'already_completed' || payload.event === 'no_selection') {
         setFillFeedback(payload.feedback, payload.event === 'wrong' ? 'error' : 'warning');
         if (payload.hint) setFillHint(payload.hint);
     } else if (payload.event === 'removed') {
+        els.fillSummaryCard?.classList.add('hidden');
         setFillFeedback('تمت إزالة الدولة من القائمة الموضوعة.', 'neutral');
+    } else if (payload.event === 'completed') {
+        els.fillActiveLabel.textContent = 'اكتملت جميع دول هذه الجولة! أحسنت!';
+        els.fillGuessInput.value = '';
+        els.fillSuggestionsBox?.classList.add('hidden');
+        renderFillMcq([]);
+        if (els.fillSummaryScore) els.fillSummaryScore.textContent = payload.score;
+        if (els.fillSummaryCompleted) els.fillSummaryCompleted.textContent = `${payload.correct} / ${payload.total}`;
+        if (els.fillSummaryMistakes) els.fillSummaryMistakes.textContent = payload.mistakes;
+        if (els.fillSummaryAccuracy) els.fillSummaryAccuracy.textContent = `${payload.accuracy}%`;
+        els.fillSummaryCard?.classList.remove('hidden');
+        els.fillSummaryCard?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        if (typeof confetti === 'function') {
+            confetti({ particleCount: 110, spread: 80, origin: { y: 0.55 } });
+        }
     }
 
     renderFillNameBank(payload.pool, payload.completedMap);
@@ -722,21 +911,14 @@ function handleQuizState(payload) {
         setFeedbackText(payload.feedback, 'success');
         if (payload.country?.iso) {
             revisionEngine.recordCorrect(payload.country.iso, {
-                usedHint: (quizEngine?.hintsShown || 0) > 0,
+                usedHint: Boolean(payload.usedManualHint),
                 mode: 'quiz'
             });
         }
         if (typeof confetti === 'function') confetti({ particleCount: 65, spread: 65, origin: { y: 0.65 } });
     } else if (payload.event === 'wrong') {
         setFeedbackText(payload.feedback, 'error');
-        const currentTarget = quizEngine?.getCurrentCountry();
-        if (currentTarget?.iso) {
-            revisionEngine.recordMistake(currentTarget.iso, {
-                attempts: quizEngine?.attempts || 1,
-                usedHint: (quizEngine?.hintsShown || 0) > 0,
-                mode: 'quiz'
-            });
-        }
+        // Mistake is already recorded once inside QuizEngine.handleWrong -> onRevisionAdd -> recordMistake
         if (payload.hint) setHintText(payload.hint);
     } else if (payload.event === 'revealed') {
         setFeedbackText(payload.feedback, 'warning');
@@ -751,9 +933,12 @@ function handleQuizState(payload) {
             region: quizEngine.region,
             score: payload.score,
             correct: payload.correctCount,
-            total: payload.total
+            total: payload.total,
+            isRevision: Boolean(quizEngine.isRevision)
         });
-        storage.clearUnfinishedSession();
+        if (!quizEngine.isRevision && storage.get().unfinishedSession?.mode === 'quiz') {
+            storage.clearUnfinishedSession();
+        }
     }
 }
 
@@ -768,13 +953,31 @@ function switchMapView(targetMode) {
     state.mapMode = targetMode;
     storage.updateSettings({ mapMode: targetMode });
     if (targetMode === '2d') {
+        if (!mapState.map2dReady && state.geojson) {
+            map2d.init(state.geojson);
+            mapState.map2dReady = true;
+        }
+        if (globe.isInitialized()) globe.setActive(false);
         els.globeContainer.classList.add('hidden');
         els.map2dContainer.classList.remove('hidden');
         els.btnToggleMap.textContent = '🌐 كرة 3D';
+        if (mapState.map2dReady) syncColorsTo(map2d);
     } else {
         els.map2dContainer.classList.add('hidden');
         els.globeContainer.classList.remove('hidden');
         els.btnToggleMap.textContent = '🗺️ خريطة 2D';
+        if (!globe.isInitialized() && state.geojson) {
+            try {
+                globe.init(state.geojson);
+            } catch {
+                switchMapView('2d');
+                return;
+            }
+        }
+        const mapVisible = state.screen === 'home' || state.screen === 'quiz' || state.screen === 'fill';
+        globe.setActive(mapVisible);
+        globe.setAutoRotate(mapState.autoRotate);
+        syncColorsTo(globe);
         globe.resize();
     }
 }
@@ -827,16 +1030,35 @@ async function bootstrap() {
             onRevisionAdd: (iso, entry) => recordMistake(iso, { ...entry, mode: 'fill' }),
             onReward: r => onReward({ ...r, mode: 'fill' }),
             onAutoSave: session => {
-                storage.saveUnfinishedSession({ mode: 'fill', ...session });
+                if (!fillEngine?.isRevision && !fillEngine?.isCompleted) {
+                    storage.saveUnfinishedSession({ mode: 'fill', ...session });
+                }
+            },
+            onComplete: summary => {
+                storage.recordActivity({
+                    mode: 'fill',
+                    region: summary.region,
+                    score: summary.score,
+                    correct: summary.correct,
+                    total: summary.total,
+                    mistakes: summary.mistakes
+                });
+                if (!summary.isRevision && storage.get().unfinishedSession?.mode === 'fill') {
+                    storage.clearUnfinishedSession();
+                }
             }
         });
 
-        map2d.init(state.geojson);
-        try {
-            globe.init(state.geojson);
-            if (state.mapMode === '2d') switchMapView('2d');
-        } catch {
+        // Lazy-initialize only the active map renderer to avoid unnecessary GPU/DOM work on startup
+        if (state.mapMode === '2d') {
             switchMapView('2d');
+        } else {
+            try {
+                globe.init(state.geojson);
+                switchMapView('3d');
+            } catch {
+                switchMapView('2d');
+            }
         }
     } catch (err) {
         console.error(err);
@@ -856,17 +1078,45 @@ els.btnStartQuiz.addEventListener('click', () => {
         enableTimer: els.selectDifficulty.value === 'hard'
     });
 });
-els.btnRetryQuiz.addEventListener('click', () => { if (state.lastQuizConfig) startQuizSession(state.lastQuizConfig); });
+els.btnRetryQuiz.addEventListener('click', () => {
+    if (!state.lastQuizConfig) return;
+    if (state.lastQuizConfig.isRevision) {
+        const queue = revisionEngine.getPrioritizedQueue({ region: state.lastQuizConfig.region }).map(x => x.country);
+        if (!queue.length) {
+            showScreen('revision');
+            return;
+        }
+        startQuizSession({
+            region: state.lastQuizConfig.region,
+            difficulty: state.lastQuizConfig.difficulty,
+            questionCount: queue.length,
+            enableTimer: false,
+            customQueue: queue,
+            isRevision: true
+        });
+        return;
+    }
+    startQuizSession(state.lastQuizConfig);
+});
 els.btnRequestHint.addEventListener('click', () => quizEngine?.requestManualHint());
 
 // Fill Map triggers
-els.btnStartFill.addEventListener('click', () => {
+els.btnStartFill.addEventListener('click', async () => {
     const region = els.selectRegion.value;
     const difficulty = els.selectDifficulty.value;
     storage.updateSettings({ region, difficulty });
     const saved = storage.get().unfinishedSession;
     const canResume = saved && saved.mode === 'fill' && saved.region === region && saved.difficulty === difficulty && Object.keys(saved.completed || {}).length > 0;
-    const resumeSession = canResume && confirm('يوجد جلسة غير مكتملة لنفس المنطقة والمستوى. هل تريد استكمالها؟') ? saved : null;
+    let resumeSession = null;
+    if (canResume) {
+        const shouldResume = await showConfirmDialog({
+            title: 'استكمال الجلسة السابقة',
+            message: 'يوجد جلسة غير مكتملة لنفس المنطقة والمستوى. هل تريد استكمالها أم البدء من جديد؟',
+            confirmText: 'استكمال',
+            cancelText: 'جلسة جديدة'
+        });
+        resumeSession = shouldResume ? saved : null;
+    }
     showScreen('fill');
     fillEngine.start({ region, difficulty, savedSession: resumeSession });
 });
@@ -874,8 +1124,25 @@ els.btnStartFill.addEventListener('click', () => {
 els.fillGuessForm.addEventListener('submit', e => {
     e.preventDefault();
     const val = els.fillGuessInput.value.trim();
-    if (val && fillEngine) fillEngine.submitGuess(val);
+    if (!val || !fillEngine) return;
+    els.fillSuggestionsBox?.classList.add('hidden');
+    fillEngine.submitGuess(val);
 });
+els.btnFillRetry?.addEventListener('click', () => {
+    if (!fillEngine) return;
+    if (fillEngine.isRevision) {
+        const queue = revisionEngine.getPrioritizedQueue({ region: fillEngine.region }).map(x => x.country);
+        if (queue.length) {
+            fillEngine.start({ region: fillEngine.region, difficulty: fillEngine.difficulty, customPool: queue, isRevision: true });
+        } else {
+            showScreen('revision');
+        }
+    } else {
+        storage.clearUnfinishedSession();
+        fillEngine.start({ region: fillEngine.region, difficulty: fillEngine.difficulty });
+    }
+});
+els.btnFillSummaryHome?.addEventListener('click', () => showScreen('home'));
 els.fillGuessInput.addEventListener('input', e => renderFillSuggestions(e.target.value));
 els.btnFillHint.addEventListener('click', () => fillEngine?.requestHintForActive());
 els.fillSearchNames.addEventListener('input', e => {
@@ -913,48 +1180,65 @@ els.btnOpenStats?.addEventListener('click', () => showScreen('stats'));
 els.btnStatsHome?.addEventListener('click', () => showScreen('home'));
 
 els.btnRevisionQuiz?.addEventListener('click', () => {
+    if (state.screen === 'quiz' && quizEngine?.active && quizEngine?.isRevision) return;
     const region = els.selectRegion?.value || 'world';
     const queue = revisionEngine.getPrioritizedQueue({ region }).map(x => x.country);
     if (!queue.length) {
-        alert('لا توجد دول مستحقة للمراجعة في هذه المنطقة حالياً.');
+        showNoticeToast('لا توجد دول مستحقة للمراجعة في هذه المنطقة حالياً.');
         return;
     }
-    showScreen('quiz');
-    quizEngine.start({
+    const config = {
         region,
         difficulty: els.selectDifficulty?.value || 'medium',
         questionCount: queue.length,
-        enableTimer: false
-    });
-    quizEngine.queue = queue;
-    quizEngine.currentIndex = 0;
-    quizEngine.prepareQuestion();
+        enableTimer: false,
+        customQueue: queue,
+        isRevision: true
+    };
+    state.lastQuizConfig = config;
+    showScreen('quiz');
+    quizEngine.start(config);
 });
 
 els.btnRevisionFill?.addEventListener('click', () => {
     const region = els.selectRegion?.value || 'world';
     const queue = revisionEngine.getPrioritizedQueue({ region }).map(x => x.country);
     if (!queue.length) {
-        alert('لا توجد دول مستحقة للمراجعة في هذه المنطقة حالياً.');
+        showNoticeToast('لا توجد دول مستحقة للمراجعة في هذه المنطقة حالياً.');
         return;
     }
     showScreen('fill');
-    fillEngine.start({ region, difficulty: els.selectDifficulty?.value || 'medium' });
-    fillEngine.pool = queue;
-    fillEngine.poolByIso = new Map(queue.map(c => [String(c.iso || '').toUpperCase(), c]));
-    fillEngine.emit('started');
+    fillEngine.start({
+        region,
+        difficulty: els.selectDifficulty?.value || 'medium',
+        customPool: queue,
+        isRevision: true
+    });
 });
 
-els.btnResetProgress?.addEventListener('click', () => {
-    if (confirm('هل أنت متأكد من مسح كل التقدم والشارات والإحصائيات؟')) {
-        storage.resetAll();
-        mapProxy.resetColors();
-        renderGamificationHud();
-        renderRevisionScreen();
-        renderStatisticsScreen();
-        els.selectedBadge.textContent = 'تمت إعادة ضبط التقدم بنجاح.';
-        els.selectedBadge.classList.remove('hidden');
-    }
+els.btnResetProgress?.addEventListener('click', async () => {
+    const confirmed = await showConfirmDialog({
+        title: 'إعادة ضبط التقدم',
+        message: 'هل أنت متأكد من مسح كل التقدم والشارات والإحصائيات؟ لا يمكن التراجع عن هذا الإجراء.',
+        confirmText: 'نعم، امسح الكل',
+        cancelText: 'إلغاء',
+        destructive: true
+    });
+    if (!confirmed) return;
+    storage.resetAll();
+    mapProxy.resetColors();
+    renderGamificationHud();
+    renderRevisionScreen();
+    renderStatisticsScreen();
+    showNoticeToast('تمت إعادة ضبط التقدم بنجاح.');
+});
+
+// In-app dialog & notice handlers
+els.btnNoticeClose?.addEventListener('click', () => els.noticeToast?.classList.add('hidden'));
+els.appDialogConfirm?.addEventListener('click', () => closeConfirmDialog(true));
+els.appDialogCancel?.addEventListener('click', () => closeConfirmDialog(false));
+els.appDialog?.addEventListener('click', e => {
+    if (e.target === els.appDialog) closeConfirmDialog(false);
 });
 
 // Navigation & toggles
@@ -964,6 +1248,9 @@ els.btnHome.addEventListener('click', () => showScreen('home'));
 els.btnSummaryHome.addEventListener('click', () => showScreen('home'));
 
 els.btnToggleMap.addEventListener('click', () => switchMapView(state.mapMode === '3d' ? '2d' : '3d'));
+els.btnResetView?.addEventListener('click', () => {
+    mapProxy.resetView({ durationMs: 550, resumeAutoRotate: state.screen === 'home' });
+});
 els.btnToggleTheme.addEventListener('click', () => {
     state.theme = state.theme === 'dark' ? 'light' : 'dark';
     storage.updateSettings({ theme: state.theme });
@@ -975,18 +1262,29 @@ els.btnToggleSound.addEventListener('click', () => {
     applySavedSettings();
 });
 
-document.addEventListener('mousemove', e => {
+els.mapWrapper.addEventListener('pointermove', e => {
+    if (e.pointerType === 'touch' || els.tooltip.style.opacity === '0') return;
     const rect = els.mapWrapper.getBoundingClientRect();
     els.tooltip.style.left = `${e.clientX - rect.left + 12}px`;
     els.tooltip.style.top = `${e.clientY - rect.top + 12}px`;
-});
+}, { passive: true });
+
+els.mapWrapper.addEventListener('pointerleave', () => {
+    els.tooltip.style.opacity = '0';
+}, { passive: true });
 
 document.addEventListener('keydown', e => {
     const tag = (e.target?.tagName || '').toLowerCase();
     const isTyping = tag === 'input' || tag === 'textarea' || tag === 'select';
 
-    if (e.key === 'Escape' && state.screen !== 'home') {
-        showScreen('home');
+    if (e.key === 'Escape') {
+        if (dialogResolver) {
+            closeConfirmDialog(false);
+            return;
+        }
+        if (state.screen !== 'home') {
+            showScreen('home');
+        }
         return;
     }
 
@@ -999,4 +1297,21 @@ document.addEventListener('keydown', e => {
         els.fillSearchNames?.focus();
     }
 });
+
+document.addEventListener('focusin', e => {
+    const target = e.target;
+    if (!target || !['INPUT', 'SELECT', 'TEXTAREA'].includes(target.tagName)) return;
+
+    mapProxy.setAutoRotate(false);
+
+    // Reset horizontal page drift without touching globe camera zoom
+    if (window.scrollX !== 0) {
+        window.scrollTo({ left: 0, top: window.scrollY, behavior: 'auto' });
+    }
+
+    requestAnimationFrame(() => {
+        target.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'smooth' });
+    });
+});
+
 bootstrap();

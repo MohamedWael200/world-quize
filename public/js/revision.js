@@ -1,3 +1,5 @@
+import { matchesRegion } from './regions.js';
+
 export class RevisionEngine {
     constructor(storageManager, countries = []) {
         this.storage = storageManager;
@@ -23,25 +25,29 @@ export class RevisionEngine {
         if (!cleanIso) return;
 
         const rev = this.getMap();
-        const prev = rev[cleanIso] || {
-            iso: cleanIso,
-            mistakes: 0,
-            attempts: 0,
-            hintsUsed: 0,
-            correctStreak: 0,
-            mastered: false,
-            ease: 2.0,
-            intervalDays: 1,
-            nextReviewAt: Date.now(),
-            lastMode: mode
-        };
+        const prev = (rev[cleanIso] && typeof rev[cleanIso] === 'object' && !Array.isArray(rev[cleanIso]))
+            ? rev[cleanIso]
+            : {
+                iso: cleanIso,
+                mistakes: 0,
+                attempts: 0,
+                hintsUsed: 0,
+                correctStreak: 0,
+                mastered: false,
+                ease: 2.0,
+                intervalDays: 1,
+                nextReviewAt: Date.now(),
+                lastMode: mode
+            };
 
-        prev.mistakes += 1;
-        prev.attempts += Math.max(1, attempts);
-        if (usedHint) prev.hintsUsed += 1;
+        prev.iso = cleanIso;
+        prev.mistakes = (Number.isFinite(prev.mistakes) ? prev.mistakes : 0) + 1;
+        prev.attempts = (Number.isFinite(prev.attempts) ? prev.attempts : 0) + Math.max(1, Number(attempts) || 1);
+        if (usedHint) prev.hintsUsed = (Number.isFinite(prev.hintsUsed) ? prev.hintsUsed : 0) + 1;
         prev.correctStreak = 0;
         prev.mastered = false;
-        prev.ease = Math.max(1.3, Number((prev.ease - 0.2).toFixed(2)));
+        const baseEase = Number.isFinite(prev.ease) ? prev.ease : 2.0;
+        prev.ease = Math.max(1.3, Number((baseEase - 0.2).toFixed(2)));
         prev.intervalDays = 1;
         prev.nextReviewAt = Date.now(); // Due immediately
         prev.lastReviewedAt = Date.now();
@@ -58,18 +64,18 @@ export class RevisionEngine {
         const cleanIso = String(iso || '').toUpperCase();
         const rev = this.getMap();
         const entry = rev[cleanIso];
-        if (!entry) return;
+        if (!entry || typeof entry !== 'object') return;
 
-        entry.correctStreak = (entry.correctStreak || 0) + 1;
+        entry.correctStreak = (Number.isFinite(entry.correctStreak) ? entry.correctStreak : 0) + 1;
         entry.lastReviewedAt = Date.now();
         entry.lastMode = mode;
 
+        const ease = Number.isFinite(entry.ease) ? entry.ease : 2.0;
         if (usedHint) {
-            // Hint reduces interval growth
             entry.intervalDays = Math.max(1, entry.correctStreak);
         } else {
             const factor = entry.correctStreak === 1 ? 1 : entry.correctStreak === 2 ? 3 : 7;
-            entry.intervalDays = Math.round(factor * (entry.ease / 2.0));
+            entry.intervalDays = Math.round(factor * (ease / 2.0));
         }
 
         // Requires at least 3 consecutive clean successes (no hints) to be considered mastered
@@ -84,18 +90,18 @@ export class RevisionEngine {
         const rev = this.getMap();
 
         return Object.values(rev)
-            .filter(entry => includeMastered || !entry.mastered)
+            .filter(entry => entry && typeof entry === 'object' && (includeMastered || !entry.mastered))
             .map(entry => {
-                const country = this.byIso.get(entry.iso);
+                const iso = String(entry.iso || '').toUpperCase();
+                const country = this.byIso.get(iso);
                 if (!country) return null;
-                if (region === 'arab' && !country.is_arab_world) return null;
-                if (region !== 'world' && region !== 'arab' && country.continent !== region) return null;
+                if (!matchesRegion(country, region)) return null;
 
-                const isDue = (entry.nextReviewAt || 0) <= now;
+                const isDue = (Number(entry.nextReviewAt) || 0) <= now;
                 const dueBoost = isDue ? 1000 : 0;
-                const mistakeScore = (entry.mistakes || 0) * 35;
-                const hintPenalty = (entry.hintsUsed || 0) * 10;
-                const masteryPenalty = (entry.correctStreak || 0) * 25;
+                const mistakeScore = (Number(entry.mistakes) || 0) * 35;
+                const hintPenalty = (Number(entry.hintsUsed) || 0) * 10;
+                const masteryPenalty = (Number(entry.correctStreak) || 0) * 25;
                 const priority = dueBoost + mistakeScore + hintPenalty - masteryPenalty;
 
                 return { entry, country, isDue, priority };
@@ -105,10 +111,10 @@ export class RevisionEngine {
     }
 
     getMasteredCount() {
-        return Object.values(this.getMap()).filter(e => e.mastered).length;
+        return Object.values(this.getMap()).filter(e => e && e.mastered).length;
     }
 
     getNeedsRevisionCount() {
-        return Object.values(this.getMap()).filter(e => !e.mastered).length;
+        return Object.values(this.getMap()).filter(e => e && !e.mastered).length;
     }
 }

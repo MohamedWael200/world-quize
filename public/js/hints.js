@@ -1,3 +1,5 @@
+import { getContinentAr, getSubregionAr } from './regions.js';
+
 export class HintsEngine {
     constructor(overrides = {}) {
         this.overrides = overrides || {};
@@ -35,9 +37,11 @@ export class HintsEngine {
         const cleanHints = rawHints.filter(h => !HintsEngine.containsCountryName(h, country));
 
         // Ensure at least 4 progressive hints without leaking the name
+        const continentAr = getContinentAr(country);
+        const subregionAr = getSubregionAr(country.region);
         const fallbackPool = [
-            `تقع هذه الدولة ضمن نطاق ${country.continent_ar || country.continent || 'العالم'}.`,
-            country.region ? `تندرج تحت الإقليم الفرعي: ${country.region}.` : 'تتميز بموقع جغرافي محدد على الخريطة.',
+            `تقع هذه الدولة ضمن نطاق ${continentAr}.`,
+            subregionAr ? `تندرج تحت الإقليم الفرعي: ${subregionAr}.` : 'تتميز بموقع جغرافي محدد على الخريطة.',
             (country.neighbours && country.neighbours.length)
                 ? `لها حدود برية مع ${country.neighbours.length} دول مجاورة.`
                 : 'لا تشترك في حدود برية مع دول أخرى (دولة جزيرة أو ذات حدود بحرية).',

@@ -1,13 +1,4 @@
-const REGION_LABELS = {
-    world: 'العالم',
-    arab: 'الوطن العربي',
-    Africa: 'أفريقيا',
-    Asia: 'آسيا',
-    Europe: 'أوروبا',
-    'North America': 'أمريكا الشمالية',
-    'South America': 'أمريكا الجنوبية',
-    Oceania: 'أوقيانوسيا'
-};
+import { matchesRegion, REGION_LABELS } from './regions.js';
 
 export class StatisticsEngine {
     constructor(storageManager, countries = []) {
@@ -31,18 +22,18 @@ export class StatisticsEngine {
         const accuracy = totalAnswers > 0 ? Math.round((totalCorrect / totalAnswers) * 100) : 0;
 
         const studiedCount = Object.keys(completedCountries).length;
-        const masteredCount = Object.values(revision).filter(r => r.mastered).length;
-        const needsRevisionCount = Object.values(revision).filter(r => !r.mastered).length;
+        const masteredCount = Object.values(revision).filter(r => r && r.mastered).length;
+        const needsRevisionCount = Object.values(revision).filter(r => r && !r.mastered).length;
 
-        const continents = ['Africa', 'Asia', 'Europe', 'North America', 'South America', 'Oceania'];
+        const continents = ['Africa', 'Asia', 'Europe', 'North America', 'South America', 'Oceania', 'Antarctic'];
         const continentStats = continents.map(cont => {
-            const pool = this.countries.filter(c => c.continent === cont);
+            const pool = this.countries.filter(c => matchesRegion(c, cont));
             const done = pool.filter(c => Boolean(completedCountries[c.iso])).length;
             const pct = pool.length ? Math.round((done / pool.length) * 100) : 0;
             return { key: cont, label: REGION_LABELS[cont] || cont, done, total: pool.length, pct };
         });
 
-        const arabPool = this.countries.filter(c => c.is_arab_world);
+        const arabPool = this.countries.filter(c => matchesRegion(c, 'arab'));
         const arabDone = arabPool.filter(c => Boolean(completedCountries[c.iso])).length;
         const arabStats = {
             key: 'arab',
@@ -53,9 +44,10 @@ export class StatisticsEngine {
         };
 
         const allRegions = [arabStats, ...continentStats].filter(r => r.total > 0);
-        const sortedByPct = [...allRegions].sort((a, b) => b.pct - a.pct);
+        const hasAnyProgress = allRegions.some(r => r.done > 0);
+        const sortedByPct = hasAnyProgress ? [...allRegions].sort((a, b) => b.pct - a.pct) : [];
         const strongestRegion = sortedByPct[0] || null;
-        const weakestRegion = sortedByPct[sortedByPct.length - 1] || null;
+        const weakestRegion = sortedByPct.length > 1 ? sortedByPct[sortedByPct.length - 1] : null;
 
         return {
             xp: progress.xp || 0,
@@ -88,12 +80,13 @@ export class StatisticsEngine {
 
         const rows = items.map((item, idx) => {
             const y = idx * (barHeight + gap) + 6;
-            const width = Math.max(2, item.pct);
+            const fillPct = item.pct > 0 ? Math.max(2, item.pct) : 0;
+            const barWidth = (350 * fillPct) / 100;
             return `
-                <text x="590" y="${y + 18}" text-anchor="end" fill="#cbd5e1" font-size="13" font-family="Cairo, sans-serif">${item.label}</text>
-                <rect x="70" y="${y}" width="370" height="${barHeight}" rx="8" fill="rgba(148,163,184,0.16)" />
-                <rect x="${70 + (370 - (370 * width) / 100)}" y="${y}" width="${(370 * width) / 100}" height="${barHeight}" rx="8" fill="#facc15" />
-                <text x="15" y="${y + 18}" text-anchor="start" fill="#facc15" font-size="12" font-weight="700" font-family="Cairo, sans-serif">${item.pct}%</text>
+                <text x="590" y="${y + 18}" text-anchor="end" fill="var(--chart-label, #cbd5e1)" font-size="13" font-weight="600" font-family="Cairo, sans-serif">${item.label}</text>
+                <rect x="75" y="${y}" width="350" height="${barHeight}" rx="8" fill="var(--chart-track, rgba(148,163,184,0.18))" />
+                ${barWidth > 0 ? `<rect x="${75 + (350 - barWidth)}" y="${y}" width="${barWidth}" height="${barHeight}" rx="8" fill="var(--chart-bar, #facc15)" />` : ''}
+                <text x="65" y="${y + 18}" text-anchor="end" fill="var(--chart-value, #facc15)" font-size="12" font-weight="700" font-family="Cairo, sans-serif">${item.pct}%</text>
             `;
         }).join('');
 
